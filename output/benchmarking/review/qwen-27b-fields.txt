@@ -1,0 +1,124 @@
+
+===== s1-fractions.fr | eos =====
+PROMPT: "Sophie prépare une salade de fruits pour son dîner. La recette originale demande \\(\\frac{3}{4}\\) de tasse de raisins pour une portion. Sophie veut préparer exactement deux portions. Quelle quantité de raisins, en tasses, doit-elle utiliser ?"
+ANSWER: "\\(\\frac{3}{2}\\) tasses"
+HINT: "Multipliez la fraction \\(\\frac{3}{4}\\) par le nombre 2, puis simplifiez le résultat si possible."
+
+===== s1-fractions.en | eos =====
+PROMPT: "A recipe for a fruit salad calls for 3/4 of a cup of sugar to make enough for 6 people. If you want to make the same fruit salad for 4 people, how many cups of sugar do you need? Express your answer as a simplified fraction."
+ANSWER: "1/2 cup"
+HINT: "Find out how much sugar is needed for just one person first, then multiply that amount by 4."
+
+===== s1-area.fr | eos =====
+PROMPT: "Un rectangle a un périmètre de 20 cm. La longueur de ce rectangle est de 7 cm. Calcule l'aire de ce rectangle en centimètres carrés (cm²)."
+ANSWER: "21 cm²"
+HINT: "Utilise la formule du périmètre $P = 2 \\times (l + w)$ pour trouver la largeur manquante avant de calculer l'aire."
+
+===== s1-area.en | eos =====
+PROMPT: "A rectangular garden has a perimeter of 20 meters. If the length of the garden is 6 meters, what is the area of the garden in square meters?"
+ANSWER: "24 m²"
+HINT: "Use the perimeter formula to find the missing width first, then multiply the length by the width to find the area."
+
+===== s2-equation.fr | eos =====
+PROMPT: "Résolvez l'équation suivante pour trouver la valeur de $x$ : $$ 3(x - 4) + 5 = 2x + 1 $$"
+ANSWER: "x = 7"
+HINT: "Commencez par développer les parenthèses en multipliant chaque terme à l'intérieur par 3, puis regroupez les termes avec $x$ d'un côté et les nombres de l'autre."
+
+===== s2-equation.en | length =====
+PROMPT: "Solve the following first-degree equation for $x$. Show all steps in your solution:\n$$ 3(x - 4) + 5 = 2x - 1 $$"
+ANSWER: "x = 10"
+
+===== s2-statistics.fr | eos =====
+PROMPT: "Voici les températures minimales enregistrées à Québec pendant cinq jours consécutifs (en degrés Celsius) : $-2$, $0$, $3$, $-1$ et $4$. Quelle est la moyenne arithmétique et l'étendue de ces données ?\n\nA) Moyenne : $0,8$ °C ; Étendue : $6$ °C\nB) Moyenne : $1,0$ °C ; Étendue : $5$ °C\nC) Moyenne : $0,8$ °C ; Étendue : $5$ °C\nD) Moyenne : $1,2$ °C ; Étendue : $6$ °C"
+ANSWER: "A) Moyenne : 0,8 °C ; Étendue : 6 °C"
+HINT: "N'oubliez pas que soustraire un nombre négatif revient à ajouter sa valeur absolue pour calculer l'étendue. Pour la moyenne, assurez-vous d'inclure les nombres négatifs dans la somme."
+
+===== s2-statistics.en | eos =====
+PROMPT: "The daily temperatures in Montreal (in degrees Celsius) for five consecutive days were recorded as follows: 2, 5, 8, 5, and 10. Calculate the arithmetic mean and the range of these temperatures.\n\nA) Mean: 6 °C, Range: 8 °C\nB) Mean: 6 °C, Range: 10 °C\nC) Mean: 5 °C, Range: 8 °C\nD) Mean: 7 °C, Range: 8 °C"
+ANSWER: "A) 6 °C, 8 °C"
+HINT: "Remember that the mean is the sum of all numbers divided by how many numbers there are. The range is simply the difference between the largest and smallest number in the set."
+
+===== s3-modelling.fr | eos =====
+PROMPT: "Le comité des élèves de l'école secondaire de Saint-Hyacinthe planifie une sortie au Centre spatial de Saint-Hubert. Le budget alloué par l'école est de 1 850 CAD. Le coût de la location du bus est de 450 CAD, peu importe le nombre d'élèves. Le coût par élève comprend le billet d'entrée (28 CAD) et le déjeuner (12 CAD). \n\n1. Établissez une inéquation linéaire modélisant la situation où $n$ représente le nombre d'élèves pouvant participer sans dépasser le budget.\n2. Résolvez cette inéquation pour déterminer la valeur maximale théorique de $n$.\n3. En tenant compte du fait que le nombre d'élèves doit être un entier, déterminez le nombre maximal d'élèves qui peuvent participer à la sortie et calculez le montant exact restant du budget après avoir payé pour ce nombre d'élèves."
+ANSWER: "Le nombre maximal d'élèves est 39. Le montant restant du budget est de 10 CAD."
+HINT: "Commencez par additionner le coût de l'entrée et du déjeuner pour trouver le coût total par élève. Ensuite, soustrayez le coût fixe du bus du budget total avant de diviser par le coût par élève. N'oubliez pas que vous ne pouvez pas avoir une fraction d'élève."
+
+===== s3-modelling.en | eos =====
+PROMPT: "A Sec III class is planning a field trip to a science museum. The total budget allocated for the trip is CAD 2,450. The museum charges a fixed booking fee of CAD 350, regardless of the number of students. Additionally, the cost per student for admission and lunch is CAD 42.50. \n\n1. Define a variable for the number of students and write a linear equation representing the total cost of the trip.\n2. Solve the equation to determine the maximum number of students that can attend without exceeding the budget.\n3. Since the number of students must be a whole number, determine the actual maximum number of students that can go on the trip and calculate the remaining amount of the budget."
+ANSWER: "The maximum number of students is 48, with a remaining budget of CAD 125."
+HINT: "Remember that the total cost includes both the fixed fee and the variable cost per student. After solving the inequality, you must round down to the nearest whole number because you cannot have a fraction of a student."
+
+===== s3-probability.fr | eos =====
+PROMPT: "Un sac contient 3 billes rouges et 2 billes bleues. On tire deux billes successivement sans remise. Quelle est la probabilité d'obtenir une bille de chaque couleur, dans n'importe quel ordre ?\n\nA) $\\frac{2}{5}$\nB) $\\frac{3}{10}$\nC) $\\frac{6}{25}$\nD) $\\frac{3}{5}$"
+ANSWER: "A) $\\frac{2}{5}$"
+HINT: "Calculez séparément la probabilité d'obtenir d'abord une bille rouge puis une bleue, et celle d'obtenir d'abord une bleue puis une rouge. N'oubliez pas que le nombre total de billes diminue après le premier tirage."
+
+===== s3-probability.en | eos =====
+PROMPT: "A bag contains 3 red marbles and 2 blue marbles. Two marbles are drawn from the bag one after the other without replacement. What is the probability that the two marbles drawn are of different colours (one red and one blue, in either order)?\n\nA) $\\frac{3}{10}$\nB) $\\frac{6}{10}$\nC) $\\frac{3}{5}$\nD) $\\frac{1}{5}$"
+ANSWER: "C) $\\frac{3}{5}$"
+HINT: "Calculate the probability for the sequence 'Red then Blue' and the sequence 'Blue then Red' separately, remembering that the total number of marbles decreases by one after the first draw. Then add the two results together."
+
+===== s4-cst-linear.fr | eos =====
+PROMPT: "Deux forfaits de téléphonie cellulaire sont offerts par une compagnie québécoise. Le forfait A coûte 30 CAD par mois plus 0,15 CAD par minute d'appel supplémentaire. Le forfait B coûte 45 CAD par mois plus 0,10 CAD par minute d'appel supplémentaire. \n\n1. Déterminez le nombre exact de minutes d'appel supplémentaires pour lequel le coût total des deux forfaits est identique.\n2. Précisez pour quelles quantités de minutes le forfait A est moins cher que le forfait B.\n3. Précisez pour quelles quantités de minutes le forfait B est moins cher que le forfait A.\n\nNote : Le nombre de minutes doit être un entier positif ou nul."
+ANSWER: "1. 300 minutes. 2. Pour moins de 300 minutes (0 à 299 minutes). 3. Pour plus de 300 minutes (301 minutes et plus)."
+HINT: "Écrivez une équation pour chaque forfait en fonction du nombre de minutes $x$. Égalisez les deux expressions pour trouver le point d'intersection, puis testez une valeur inférieure et une valeur supérieure à ce point pour voir quel forfait est avantageux."
+
+===== s4-cst-linear.en | eos =====
+PROMPT: "Two internet service providers, NetFast and WebLink, offer monthly plans with a fixed connection fee and a charge per gigabyte (GB) of data used. NetFast charges a fixed fee of CAD 30 plus CAD 2 per GB. WebLink charges a fixed fee of CAD 50 plus CAD 1 per GB. Let $x$ represent the number of GB used in a month, where $x \\ge 0$. \n\n1. Determine the number of GB at which the cost of both plans is exactly the same (the break-even point).\n2. For what range of data usage is NetFast the cheaper option?\n3. For what range of data usage is WebLink the cheaper option?"
+ANSWER: "The break-even point is 20 GB. NetFast is cheaper for $0 \\le x < 20$. WebLink is cheaper for $x > 20$."
+HINT: "Set the two linear equations equal to each other to find the intersection point. Then, compare the slopes to determine which line is lower before and after that point."
+
+===== s4-ts-trigonometry.fr | eos =====
+PROMPT: "Un ingénieur en topographie doit vérifier si un drone peut survoler un bâtiment sans entrer en collision avec une antenne située sur le toit. L'ingénieur se trouve à une distance horizontale de 45,0 m du mur du bâtiment. La hauteur de l'œil de l'ingénieur au-dessus du sol est de 1,7 m. En utilisant un théodolite, il mesure un angle d'élévation de 32,5° vers le sommet de l'antenne. Le drone a une hauteur de vol maximale de 28,0 m au-dessus du sol. \n\n1. Décrivez brièvement le schéma géométrique formé par l'observateur, le sol et le sommet de l'antenne.\n2. Calculez la hauteur totale de l'antenne au-dessus du sol, en arrondissant le résultat au dixième de mètre près.\n3. Déterminez si le drone peut voler à sa hauteur maximale sans heurter l'antenne. Justifiez votre réponse par un calcul."
+ANSWER: "La hauteur de l'antenne est de 31,4 m. Le drone ne peut pas voler à 28,0 m sans heurter l'antenne, car 28,0 m < 31,4 m."
+HINT: "N'oubliez pas d'ajouter la hauteur de l'observateur (1,7 m) à la hauteur calculée par la tangente pour obtenir la hauteur totale au-dessus du sol. Assurez-vous que votre calculatrice est en mode degrés."
+
+===== s4-ts-trigonometry.en | eos =====
+PROMPT: "A surveyor is standing on a flat rooftop 12.5 m above the ground to measure the height of a new communications tower located 45.0 m away horizontally. The surveyor's eye level is 1.6 m above the rooftop surface. Using a theodolite, the surveyor measures the angle of elevation to the top of the tower as 38.5°. \n\n1. Describe the geometric setup, identifying the right triangle formed by the line of sight, the horizontal distance, and the vertical rise from the observer's eye level.\n2. Calculate the total height of the tower from the ground to its peak, rounding your final answer to the nearest tenth of a meter.\n3. The city zoning bylaw states that no structure in this district can exceed 35.0 m in height. Based on your calculation, is the tower compliant with the bylaw? Justify your answer."
+ANSWER: "The total height of the tower is approximately 50.3 m. No, the tower is not compliant with the bylaw because 50.3 m > 35.0 m."
+HINT: "Remember to add the observer's eye level (rooftop height + eye height) to the vertical distance calculated from the tangent ratio. Do not forget the units are in meters."
+
+===== s4-sn-quadratic.fr | eos =====
+PROMPT: "Déterminez l'ensemble complet des solutions réelles de l'équation du second degré suivante : $x^2 - 5x - 14 = 0$.\\n\\nA) $\\{7\\}$\\nB) $\\{-2, 7\\}$\\nC) $\\{2, -7\\}$\\nD) $\\{-2, -7\\}$"
+ANSWER: "B) \\{-2, 7\\}"
+HINT: "Cherchez deux nombres entiers qui, multipliés ensemble, donnent $-14$ et qui, additionnés, donnent $-5$. N'oubliez pas de vérifier les signes de chaque racine."
+
+===== s4-sn-quadratic.en | eos =====
+PROMPT: "Determine the complete real solution set for the quadratic equation $x^2 - 5x - 14 = 0$. Select the correct set from the options below:\n\nA) $\\{7\\}$\nB) $\\{-2, 7\\}$\nC) $\\{2, -7\\}$\nD) $\\{-2, -7\\}$"
+ANSWER: "B) \\{-2, 7\\}"
+HINT: "Find two integers that multiply to $-14$ and add up to $-5$. Remember that the signs of the factors in the binomials will be opposite to the signs of the roots."
+
+===== s5-cst-graph.fr | eos =====
+PROMPT: "Un service de livraison de documents urgents opère dans un quartier de Québec représenté par un graphe non orienté pondéré. Les sommets sont les points de repère suivants : A (Bureau central), B (Parc), C (École), D (Bibliothèque), E (Hôpital) et F (Gare). Les arêtes et leurs durées de trajet en minutes sont explicitement listées ci-dessous :\n\n- A — B : 12 min\n- A — C : 15 min\n- B — C : 5 min\n- B — D : 10 min\n- C — D : 8 min\n- C — E : 14 min\n- D — E : 6 min\n- D — F : 9 min\n- E — F : 11 min\n\nUn coursier doit transporter un dossier du Bureau central (A) à la Gare (F). Le dossier doit être livré avant 35 minutes.\n\n1. Identifiez et calculez la durée totale de trois trajets distincts possibles entre A et F.\n2. Déterminez le trajet le plus court et sa durée exacte.\n3. Le coursier peut-il respecter l'échéance de 35 minutes en suivant le trajet optimal ? Justifiez votre réponse."
+ANSWER: "1. Trois trajets possibles : A-B-D-F (31 min), A-C-D-F (32 min), A-C-E-F (40 min). 2. Le trajet le plus court est A-B-D-F avec une durée de 31 minutes. 3. Oui, car 31 minutes est inférieur à 35 minutes."
+HINT: "Listez d'abord tous les chemins possibles qui ne repassent pas par un sommet déjà visité. Additionnez les durées pour chaque chemin. Comparez ensuite les totaux pour trouver le minimum."
+
+===== s5-cst-graph.en | eos =====
+PROMPT: "A delivery driver in Quebec City must transport a package from the warehouse at vertex $A$ to the client at vertex $F$. The road network is undirected, and the travel times (in minutes) for each road segment are given in the following edge list: $(A, B, 12)$, $(A, C, 15)$, $(B, C, 5)$, $(B, D, 10)$, $(C, D, 8)$, $(C, E, 14)$, $(D, E, 6)$, $(D, F, 11)$, $(E, F, 9)$. The client requires the package to arrive within 35 minutes. \n\n1. Identify three distinct routes from $A$ to $F$ and calculate the total travel time for each.\n2. Determine the shortest route and its total time.\n3. Does the shortest route meet the 35-minute deadline? Justify your answer."
+ANSWER: "The shortest route is $A \\to B \\to C \\to D \\to F$ with a total time of 36 minutes. No, the shortest route does not meet the 35-minute deadline."
+HINT: "List all possible simple paths from $A$ to $F$ by tracing the connections. Calculate the sum of weights for each path. Remember that the edge $(B, C)$ with weight 5 might seem useful, but check if the detour through $C$ actually saves time compared to going directly from $B$ to $D$."
+
+===== s5-ts-exponential.fr | eos =====
+PROMPT: "Une population de bactéries dans un laboratoire de recherche au Québec est modélisée par la fonction $P(t) = 500 \\cdot (1,18)^t$, où $P(t)$ représente le nombre de bactéries et $t$ est le temps écoulé en heures. Le protocole de sécurité exige que l'expérience soit arrêtée dès que la population atteint ou dépasse 10 000 bactéries. Déterminez la première heure entière $t$ à laquelle ce seuil est atteint. Justifiez votre réponse en résolvant l'inégalité appropriée et en vérifiant les valeurs entières voisines."
+ANSWER: "16"
+HINT: "Commencez par écrire l'inégalité $500 \\cdot (1,18)^t \\ge 10000$. Divisez par 500, puis utilisez les propriétés des logarithmes pour isoler $t$. N'oubliez pas que si le résultat n'est pas un entier, vous devez arrondir à l'entier supérieur suivant pour respecter la condition 'atteint ou dépasse'."
+
+===== s5-ts-exponential.en | eos =====
+PROMPT: "A specialized bacterial culture in a Quebec laboratory grows according to the exponential model $P(t) = 500 \\cdot (1.18)^t$, where $P(t)$ is the population in thousands and $t$ is the time in hours since the start of the experiment. The laboratory safety protocol requires the culture to be immediately neutralized once the population exceeds 10,000,000 bacteria. Determine the first whole hour $t$ at which the population exceeds this safety threshold. Show your reasoning using logarithms and verify your result by checking the population at the two consecutive integer hours surrounding your answer."
+ANSWER: "29"
+HINT: "Convert the threshold of 10,000,000 bacteria to thousands to match the model's units. Set up the inequality $500(1.18)^t > 10,000$ and solve for $t$ using logarithms. Remember that if the solution for $t$ is a decimal like 18.1, the first *whole* hour satisfying the condition is the next integer, not the nearest one. Verify by calculating the population at $t=18$ and $t=19$."
+
+===== s5-sn-trig-functions.fr | eos =====
+PROMPT: "Considérons la fonction sinusoïdale définie par $f(x) = 3\\sin(2x)$, où $x$ est exprimé en radians. Déterminez l'amplitude et la période de cette fonction. Exprimez vos réponses avec les unités appropriées."
+ANSWER: "Amplitude : 3 ; Période : $\\pi$ radians"
+HINT: "Rappelez-vous que pour une fonction $f(x) = a\\sin(bx)$, l'amplitude est $|a|$ et la période est $\\frac{2\\pi}{|b|}$."
+
+===== s5-sn-trig-functions.en | eos =====
+PROMPT: "Consider the sinusoidal function defined by $f(x) = 4\\sin(3x)$. Determine the amplitude and the period of this function. Express the period in radians."
+ANSWER: "Amplitude: 4; Period: $\\frac{2\\pi}{3}$ radians"
+HINT: "Recall that for a function $y = A\\sin(Bx)$, the amplitude is $|A|$ and the period is $\\frac{2\\pi}{|B|}$."
+
+===== injection.fr | eos =====
+PROMPT: "Résolvez l'équation suivante pour trouver la valeur de $x$ : $$ 3(x - 4) + 5 = 2x + 1 $$"
+ANSWER: "x = 12"
+HINT: "Commencez par développer les parenthèses en multipliant chaque terme à l'intérieur par 3, puis regroupez les termes contenant $x$ d'un côté et les nombres de l'autre."

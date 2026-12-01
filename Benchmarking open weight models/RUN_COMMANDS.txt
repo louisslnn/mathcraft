@@ -1,0 +1,84 @@
+MathCraft generation benchmark operations
+
+Run all Narval commands yourself using your personal SSH and MFA session.
+The helper scripts never request a shared SSH connection.
+
+START THE REMAINING THREE MODELS
+
+On your Mac, outside the Narval SSH session:
+
+cd "/Users/maximerobatche-claive/Documents/McGill/Cours/Capstone Design/Benchmarking open weight models"
+scp launch-remaining-models.sh export-benchmark-evidence.py narval:scratch/mathcraft/benchmark-v1/
+
+In your Narval terminal:
+
+bash -l "$SCRATCH/mathcraft/benchmark-v1/launch-remaining-models.sh"
+
+The helper checks the frozen identity against Qwen9B, downloads only the
+indexed checkpoint shards using one download worker, and submits each model
+as its weights become available. It does not reinstall packages, rerun
+Qwen9B, or change prompts. All inference runs through Slurm.
+
+Requests per model: the same 24 bilingual curriculum cases and one French
+instruction-resistance case used for Qwen9B. The solver suite is not run.
+
+Allocations and limits
+Qwen2.5-Math-7B-Instruct: 1 A100 40 GB, 6 CPUs, 64 GiB RAM, 2 hours.
+Qwen3.5-27B: 2 A100 40 GB on one node, 12 CPUs, 128 GiB RAM, 2 hours.
+Mistral Small 3.2 24B: 2 A100 40 GB on one node, 12 CPUs, 128 GiB RAM, 2 hours.
+Limits are maximum allocation durations, not runtime forecasts. Slurm controls
+the queue and any account scheduling limits.
+
+Watch your jobs:
+squeue -u "$USER"
+
+Model and job ID pairs are appended to:
+$SCRATCH/mathcraft/benchmark-v1/remaining-generations-submitted.tsv
+
+Logs are saved under:
+$SCRATCH/mathcraft/benchmark-v1/logs/
+
+Results are saved under:
+$SCRATCH/mathcraft/benchmark-v1/results/generation/<model-key>/
+
+Do not launch duplicate writers for one model. The helper skips jobs with
+the same queued/running name and models with all 25 saved records. Rerunning
+it after an interrupted job preserves recorded first attempts. A partial
+record or changed experiment identity stops the helper for inspection.
+
+EXPORT THE THREE MODELS AFTER THEIR JOBS FINISH
+
+In your Narval terminal, first inspect final job states and logs. Then run:
+
+work="$SCRATCH/mathcraft/benchmark-v1"
+for model in qwen-math-7b qwen-27b mistral-24b; do
+  python "$work/export-benchmark-evidence.py" --model "$model" || break
+done
+
+Each JSON preserves the exact saved messages, raw model responses, run
+identity, sessions, and fresh Slurm accounting. Check that all three files
+exist before packaging them:
+
+tar -czf "$work/remaining-model-evidence.tar.gz" -C "$work" qwen-math-7b-benchmark-evidence.json qwen-27b-benchmark-evidence.json mistral-24b-benchmark-evidence.json
+
+On your Mac:
+
+cd "/Users/maximerobatche-claive/Documents/McGill/Cours/Capstone Design/Benchmarking open weight models"
+scp narval:scratch/mathcraft/benchmark-v1/remaining-model-evidence.tar.gz .
+tar -xzf remaining-model-evidence.tar.gz
+
+Tell the assistant when the files are present so the report can be updated.
+The report builder checks common source, protocol, environment, case IDs,
+and saved prompts before combining any model results.
+
+REPORT FILES
+
+MathCraft model benchmarking report.docx: editable report, methods, results,
+targeted quality checks, and every exact input and raw generated response.
+MathCraft model benchmarking report.pdf: visually checked PDF of that report.
+Complete prompts and model outputs.txt: complete verbatim source companion.
+benchmark-summary.json: automatic execution and output-contract metrics only.
+
+Full semantic ratings remain pending. A status of ok or a valid JSON result
+does not establish a correct answer or a useful hint. Model-generated
+verification expressions are not independent mathematical checks.

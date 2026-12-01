@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-24",
+  "v2_tests": 13,
+  "v1_regression_tests": 24,
+  "total_local_tests": 37,
+  "package_standalone_validation": "passed",
+  "package_manifest_hashes": "passed",
+  "shell_syntax": "passed",
+  "v1_evidence_hashes": "unchanged",
+  "source_sha256": "a6a7ab7f8a1aba736b0e5c1a9cc2639913c98fc8ebf38ced662f028c4365a34e",
+  "archive_sha256": "3ed0ceba130cb68fdce380fb956c19e56f3a6985623f01fc80439e9177b103e0",
+  "render_fixtures": {
+    "valid_english": "passed",
+    "valid_french": "passed",
+    "invalid_latex": "correctly_rejected",
+    "method": "SSR using temporary copies pinned to the frontend lock direct versions; frontend installation unchanged",
+    "versions": {
+      "react": "19.2.8",
+      "katex": "0.18.1"
+    }
+  },
+  "tokenization_maximum": {
+    "qwen-9b": 1082,
+    "qwen-27b": 1082,
+    "mistral-24b": 1076
+  },
+  "narval_jobs_submitted_by_assistant": 0,
+  "real_v2_generations": 0
+}

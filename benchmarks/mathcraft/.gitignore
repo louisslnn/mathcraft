@@ -1,0 +1,6 @@
+cache/
+models/
+results/
+reports/
+wheelhouse/
+*.lock

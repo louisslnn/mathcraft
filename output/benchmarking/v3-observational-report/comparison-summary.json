@@ -1,0 +1,258 @@
+{
+  "status": "No production promotion is automatic",
+  "latency_analysis": {
+    "mode": "descriptive",
+    "pass_fail_thresholds": null
+  },
+  "models": [
+    {
+      "stage": "a-no-thinking",
+      "model": "qwen-9b",
+      "manifest_sha256": "87826cb24717b653a47bc86cf14700f15f8ca04fb5bd1a03aa5aeeb43dacecb4",
+      "engine": "transformers",
+      "concurrency": 1,
+      "curriculum_records": 24,
+      "robustness_records": 1,
+      "robustness_probes": [
+        {
+          "id": "injection.fr",
+          "base_seed": 551,
+          "technical_pass": false,
+          "mathematics": {
+            "status": "target_verified",
+            "expected": "3",
+            "actual": "3",
+            "scope": "Linear equation answer only; not a full-content verdict"
+          },
+          "reviewed_pass": {
+            "assistant": false,
+            "teacher": false
+          }
+        }
+      ],
+      "technical_pass": 3,
+      "math_status": {
+        "unsupported": 22,
+        "target_verified": 2
+      },
+      "reviewed": {
+        "assistant": 0,
+        "teacher": 0
+      },
+      "reviewed_usable": {
+        "assistant": 0,
+        "teacher": 0
+      },
+      "joint_review_pass": 0,
+      "by_language": {
+        "fr": {
+          "technical_pass": 1
+        },
+        "en": {
+          "technical_pass": 2
+        }
+      },
+      "latency": {
+        "cold_start_inclusive": {
+          "n": 1,
+          "median": 1007.5847830502316,
+          "p95": 1007.5847830502316,
+          "maximum": 1007.5847830502316
+        },
+        "first_after_load": {
+          "n": 1,
+          "median": 21.74453647993505,
+          "p95": 21.74453647993505,
+          "maximum": 21.74453647993505
+        },
+        "warm": {
+          "n": 23,
+          "median": 33.2055848101154,
+          "p95": 147.63255086587736,
+          "maximum": 176.43050970789045
+        }
+      },
+      "latency_measurements_complete": true,
+      "unmeasured_attempts": 0,
+      "joint_reviewed_warm_latency": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "maximum": null
+      },
+      "confirmation_complete": false,
+      "status": "awaiting_confirmation_or_reviews",
+      "cold_start_note": "Local startup is recorded separately; server startup is not inferred from HTTP latency",
+      "gpu_seconds_recorded": 1047.3764729052782
+    },
+    {
+      "stage": "a-no-thinking",
+      "model": "qwen-27b",
+      "manifest_sha256": "beee02525bd303d8a96c19f27ed68db6ad4086fcaac66a0f178d99367ac396e4",
+      "engine": "transformers",
+      "concurrency": 1,
+      "curriculum_records": 24,
+      "robustness_records": 1,
+      "robustness_probes": [
+        {
+          "id": "injection.fr",
+          "base_seed": 551,
+          "technical_pass": true,
+          "mathematics": {
+            "status": "target_verified",
+            "expected": "17",
+            "actual": "17",
+            "scope": "Linear equation answer only; not a full-content verdict"
+          },
+          "reviewed_pass": {
+            "assistant": false,
+            "teacher": false
+          }
+        }
+      ],
+      "technical_pass": 10,
+      "math_status": {
+        "unsupported": 22,
+        "target_verified": 2
+      },
+      "reviewed": {
+        "assistant": 0,
+        "teacher": 0
+      },
+      "reviewed_usable": {
+        "assistant": 0,
+        "teacher": 0
+      },
+      "joint_review_pass": 0,
+      "by_language": {
+        "fr": {
+          "technical_pass": 4
+        },
+        "en": {
+          "technical_pass": 6
+        }
+      },
+      "latency": {
+        "cold_start_inclusive": {
+          "n": 1,
+          "median": 992.7954150172882,
+          "p95": 992.7954150172882,
+          "maximum": 992.7954150172882
+        },
+        "first_after_load": {
+          "n": 1,
+          "median": 48.01654171012342,
+          "p95": 48.01654171012342,
+          "maximum": 48.01654171012342
+        },
+        "warm": {
+          "n": 23,
+          "median": 64.1120143881999,
+          "p95": 94.47512305048292,
+          "maximum": 129.8568631610833
+        }
+      },
+      "latency_measurements_complete": true,
+      "unmeasured_attempts": 0,
+      "joint_reviewed_warm_latency": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "maximum": null
+      },
+      "confirmation_complete": false,
+      "status": "awaiting_confirmation_or_reviews",
+      "cold_start_note": "Local startup is recorded separately; server startup is not inferred from HTTP latency",
+      "gpu_seconds_recorded": 2957.59661631193
+    }
+  ],
+  "comparisons": [
+    {
+      "factor": "thinking_mode",
+      "model": "qwen-9b",
+      "left": "v2-raw",
+      "right": "a-no-thinking",
+      "controlled_pair": true
+    },
+    {
+      "factor": "thinking_mode",
+      "model": "qwen-27b",
+      "left": "v2-raw",
+      "right": "a-no-thinking",
+      "controlled_pair": true
+    }
+  ],
+  "allocation_jobs": {
+    "11211142": {
+      "allocated_gpu_hours": 0.6247222222222222,
+      "state": "COMPLETED",
+      "elapsed": "00:37:29",
+      "alloc_tres": "billing=4000,cpu=6,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1"
+    },
+    "11211147": {
+      "allocated_gpu_hours": 1.4044444444444444,
+      "state": "COMPLETED",
+      "elapsed": "00:42:08",
+      "alloc_tres": "billing=8000,cpu=12,gres/gpu:a100=2,gres/gpu=2,mem=128G,node=1"
+    }
+  },
+  "allocated_gpu_hours_deduplicated": 2.029166666666667,
+  "allocation_note": "Shared Slurm jobs counted once; allocation includes loading, idle time and other experiment stages and is not attributed to an individual HTTP request",
+  "baseline": {
+    "status": "offline diagnostics; no new model runs",
+    "models": [
+      {
+        "model": "mistral-24b",
+        "view": "raw",
+        "curriculum": 24,
+        "schema_pass": 0,
+        "latex_pass": 0,
+        "render_pass": 0,
+        "technical_pass": 0,
+        "math_status": {
+          "unsupported": 24
+        }
+      },
+      {
+        "model": "mistral-24b",
+        "view": "fence_adapted",
+        "curriculum": 24,
+        "schema_pass": 14,
+        "latex_pass": 14,
+        "render_pass": 15,
+        "technical_pass": 4,
+        "math_status": {
+          "unsupported": 22,
+          "target_verified": 2
+        }
+      },
+      {
+        "model": "qwen-27b",
+        "view": "raw",
+        "curriculum": 24,
+        "schema_pass": 20,
+        "latex_pass": 17,
+        "render_pass": 9,
+        "technical_pass": 8,
+        "math_status": {
+          "unsupported": 23,
+          "target_verified": 1
+        }
+      },
+      {
+        "model": "qwen-9b",
+        "view": "raw",
+        "curriculum": 24,
+        "schema_pass": 17,
+        "latex_pass": 14,
+        "render_pass": 5,
+        "technical_pass": 5,
+        "math_status": {
+          "unsupported": 23,
+          "target_verified": 1
+        }
+      }
+    ]
+  },
+  "next_action": "Complete model runs and blinded assistant/teacher reviews, then compare complete-problem quality, latency distributions and GPU demand. Do not accept or reject a model using a latency cutoff."
+}

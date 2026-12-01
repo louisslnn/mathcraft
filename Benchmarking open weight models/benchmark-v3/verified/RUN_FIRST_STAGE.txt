@@ -1,0 +1,47 @@
+MATHCRAFT V3 - FIRST EXPERIMENT ONLY
+
+1. On your Mac, OUTSIDE the Narval SSH terminal:
+
+scp '/Users/maximerobatche-claive/Documents/McGill/Cours/Capstone Design/Benchmarking open weight models/benchmark-v3/verified/mathcraft-benchmark-v3.tar.gz' narval:scratch/mathcraft/
+
+2. In your existing Narval terminal:
+
+module load StdEnv/2023 python/3.11
+command -v node
+
+If Node is absent, inspect `module avail nodejs` and load an available compatible
+Node module before continuing. Alternatively export MATHCRAFT_NODE to an existing
+Linux Node executable. No installation or download is performed automatically.
+
+work="$SCRATCH/mathcraft/benchmark-v3"
+mkdir -p "$work"
+tar -xzf "$SCRATCH/mathcraft/mathcraft-benchmark-v3.tar.gz" -C "$work"
+source "$SCRATCH/mathcraft/benchmark-v1/bootstrap/bin/activate"
+cd "$work/repo"
+
+python -m benchmarks.mathcraft_v3 submit --work "$work" --stage a-no-thinking --model qwen-9b
+python -m benchmarks.mathcraft_v3 submit --work "$work" --stage a-no-thinking --model qwen-27b
+
+Only the two Qwen thinking-mode experiments are submitted here. The exact v2
+prompts, sampling, token ceilings, revisions and hardware are retained. Each
+records 24 curriculum first attempts plus the separate French probe.
+
+3. Monitor:
+
+squeue -u "$USER"
+cat "$work/submitted-jobs.jsonl"
+
+Use the job IDs printed above for sacct and the corresponding logs under
+$work/logs. Do not replace source files while either job is running.
+
+4. After both jobs are terminal:
+
+python -m benchmarks.mathcraft_v3 export --run "$work/results/a-no-thinking/qwen-9b/pilot" --output "$work/qwen-9b-a-evidence.json"
+python -m benchmarks.mathcraft_v3 export --run "$work/results/a-no-thinking/qwen-27b/pilot" --output "$work/qwen-27b-a-evidence.json"
+
+5. On your Mac, OUTSIDE SSH:
+
+scp 'narval:scratch/mathcraft/benchmark-v3/*-a-evidence.json' '/Users/maximerobatche-claive/Documents/McGill/Cours/Capstone Design/Benchmarking open weight models/benchmark-v3/evidence/'
+
+Review these outputs before submitting C. Later stages, review/confirmation,
+serving compatibility checks and reporting are documented in README.md.

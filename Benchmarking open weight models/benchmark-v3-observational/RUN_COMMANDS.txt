@@ -1,0 +1,70 @@
+MATHCRAFT - OBSERVATIONAL LATENCY CAMPAIGN
+
+This first run submits only two Qwen no-thinking jobs (25 attempts each).
+Generation settings are unchanged except thinking is disabled relative to v2.
+Latency is descriptive; no 15-second or 30-second acceptance test is applied.
+The 900-second per-request and seven-hour allocation ceilings remain resource
+limits, not performance criteria. Raw completion and quality failures are kept.
+If you already ran Stage A using the previous package, do not rerun it only to
+remove the latency criteria: the updated analysis can reuse that v3 evidence.
+
+ON YOUR MAC, OUTSIDE SSH:
+
+scp '/Users/maximerobatche-claive/Documents/McGill/Cours/Capstone Design/Benchmarking open weight models/benchmark-v3-observational/mathcraft-benchmark-v3-observational.tar.gz' narval:scratch/mathcraft/
+ssh narval
+
+IN YOUR NARVAL TERMINAL:
+
+squeue -u "$USER"
+
+If a previous Stage A run is already active or completed, keep that evidence
+instead of duplicating it. Otherwise continue with the new isolated campaign:
+
+work="$SCRATCH/mathcraft/benchmark-v3-observational"
+mkdir -p "$work"
+tar -xzf "$SCRATCH/mathcraft/mathcraft-benchmark-v3-observational.tar.gz" -C "$work"
+bash -l "$work/launch-first-stage.sh"
+
+The launcher checks Node and the rendering dependencies before requesting GPUs.
+If Node is missing, inspect module avail nodejs, load a compatible available
+module and rerun the launcher. You can also export MATHCRAFT_NODE to an existing
+Linux Node executable. No installation or model download is performed.
+
+MONITOR:
+
+squeue -u "$USER"
+cat "$work/submitted-jobs.jsonl"
+ls -lt "$work/logs"
+
+Use the printed job IDs with sacct. A pending job may not have an output log yet.
+Do not re-extract or change source while a campaign job is running.
+
+AFTER BOTH JOBS ARE TERMINAL, IN NARVAL:
+
+module load StdEnv/2023 python/3.11
+source "$SCRATCH/mathcraft/benchmark-v1/bootstrap/bin/activate"
+work="$SCRATCH/mathcraft/benchmark-v3-observational"
+cd "$work/repo"
+python -m benchmarks.mathcraft_v3 export --run "$work/results/a-no-thinking/qwen-9b/pilot" --output "$work/qwen-9b-a-observational-evidence.json"
+python -m benchmarks.mathcraft_v3 export --run "$work/results/a-no-thinking/qwen-27b/pilot" --output "$work/qwen-27b-a-observational-evidence.json"
+
+ON YOUR MAC, OUTSIDE SSH:
+
+mkdir -p '/Users/maximerobatche-claive/Documents/McGill/Cours/Capstone Design/Benchmarking open weight models/benchmark-v3-observational/evidence'
+scp 'narval:scratch/mathcraft/benchmark-v3-observational/*-a-observational-evidence.json' '/Users/maximerobatche-claive/Documents/McGill/Cours/Capstone Design/Benchmarking open weight models/benchmark-v3-observational/evidence/'
+
+Tell the assistant the two evidence files are downloaded. We will compare
+quality, completion, tokens/s, generated-token demand, GPU time and latency
+distributions against v2 before launching subsequent stages.
+
+LATER STAGES (NOT SUBMITTED BY THIS LAUNCHER):
+C: Qwen 9B, Qwen 27B and Mistral 24B return content only; application code owns
+   metadata, option labels and final JSON assembly. Compare against A/v2.
+D: Ordinary versus schema-constrained output on the same compatible serving
+   engine, with prompts and sampling otherwise held fixed.
+E: Compare ordinary output on that engine with the Transformers C configuration;
+   these comparisons reuse C and D-plain runs rather than add another task.
+Confirmation: repeat two selected configurations across base seeds 551/552/553
+   (72 curriculum outputs and three separate probes per configuration).
+Independent teacher and assistant reviews remain separate. No model is accepted
+or rejected because it crosses a preset latency threshold.

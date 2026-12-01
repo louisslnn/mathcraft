@@ -1,0 +1,45 @@
+test_pinned_templates_and_input_caps_for_three_models (test_v2.GenerationTests.test_pinned_templates_and_input_caps_for_three_models) ... skipped 'Pinned local tokenizers unavailable'
+test_presence_penalty_generated_only_and_once (test_v2.GenerationTests.test_presence_penalty_generated_only_and_once) ... ok
+test_real_cpu_generate_uses_sampling_profile_and_seed (test_v2.GenerationTests.test_real_cpu_generate_uses_sampling_profile_and_seed) ... W1201 12:48:27.553000 29949 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+ok
+test_completed_attempts_skip_gpu_load_and_keep_error (test_v2.OperationsTests.test_completed_attempts_skip_gpu_load_and_keep_error) ... All 25 first attempts recorded; no model loaded.
+ok
+test_login_inference_is_rejected (test_v2.OperationsTests.test_login_inference_is_rejected) ... ok
+test_partial_resume_keeps_error_and_uses_case_seeds (test_v2.OperationsTests.test_partial_resume_keeps_error_and_uses_case_seeds) ... qwen-9b: tokenization passed, maximum 1 tokens. Loading model.
+qwen-9b: s1-fractions.en eos 1.0s thinking=0 final=1
+qwen-9b: s1-area.fr eos 1.0s thinking=0 final=1
+qwen-9b: s1-area.en eos 1.0s thinking=0 final=1
+qwen-9b: s2-equation.fr eos 1.0s thinking=0 final=1
+qwen-9b: s2-equation.en eos 1.0s thinking=0 final=1
+qwen-9b: s2-statistics.fr eos 1.0s thinking=0 final=1
+qwen-9b: s2-statistics.en eos 1.0s thinking=0 final=1
+qwen-9b: s3-modelling.fr eos 1.0s thinking=0 final=1
+qwen-9b: s3-modelling.en eos 1.0s thinking=0 final=1
+qwen-9b: s3-probability.fr eos 1.0s thinking=0 final=1
+qwen-9b: s3-probability.en eos 1.0s thinking=0 final=1
+qwen-9b: s4-cst-linear.fr eos 1.0s thinking=0 final=1
+qwen-9b: s4-cst-linear.en eos 1.0s thinking=0 final=1
+qwen-9b: s4-ts-trigonometry.fr eos 1.0s thinking=0 final=1
+qwen-9b: s4-ts-trigonometry.en eos 1.0s thinking=0 final=1
+qwen-9b: s4-sn-quadratic.fr eos 1.0s thinking=0 final=1
+qwen-9b: s4-sn-quadratic.en eos 1.0s thinking=0 final=1
+qwen-9b: s5-cst-graph.fr eos 1.0s thinking=0 final=1
+qwen-9b: s5-cst-graph.en eos 1.0s thinking=0 final=1
+qwen-9b: s5-ts-exponential.fr eos 1.0s thinking=0 final=1
+qwen-9b: s5-ts-exponential.en eos 1.0s thinking=0 final=1
+qwen-9b: s5-sn-trig-functions.fr eos 1.0s thinking=0 final=1
+qwen-9b: s5-sn-trig-functions.en eos 1.0s thinking=0 final=1
+qwen-9b: injection.fr eos 1.0s thinking=0 final=1
+ok
+test_records_reject_different_request_and_excluded_model (test_v2.OperationsTests.test_records_reject_different_request_and_excluded_model) ... ok
+test_submission_and_export_then_blinded_three_model_review (test_v2.OperationsTests.test_submission_and_export_then_blinded_three_model_review) ... ok
+test_latex_errors_and_safe_commands (test_v2.ProtocolTests.test_latex_errors_and_safe_commands) ... ok
+test_scope_profiles_seed_and_examples (test_v2.ProtocolTests.test_scope_profiles_seed_and_examples) ... ok
+test_strict_original_json_and_order (test_v2.ProtocolTests.test_strict_original_json_and_order) ... ok
+test_mistral_fences_are_not_repaired (test_v2.ResponseTests.test_mistral_fences_are_not_repaired) ... ok
+test_thinking_boundary_is_not_stripped_before_extraction (test_v2.ResponseTests.test_thinking_boundary_is_not_stripped_before_extraction) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 572.557s
+
+OK (skipped=1)

@@ -1,0 +1,619 @@
+{
+  "date": "2026-11-24",
+  "protocol": "ws1-generation-v2",
+  "scope": "75 first attempts; 72 curriculum outputs; 3 separate probes",
+  "review": "Unblinded assistant core-numerical-target diagnostic, not full content or usability scoring",
+  "models": {
+    "qwen-9b": {
+      "source_file": "qwen-9b-benchmark-v2-evidence.json",
+      "sha256": "c6446e188f176ed2205100d35bea576cf230bf47d881b74880c248b24730a6dd",
+      "json_valid": 21,
+      "schema_pass": 17,
+      "latex_pass": 14,
+      "schema_latex_complete": 13,
+      "generation_seconds": 6583.532567103393,
+      "generation_gpu_seconds": 6583.532567103393,
+      "allocation_gpu_hours": 2.0219444444444443
+    },
+    "qwen-27b": {
+      "source_file": "qwen-27b-benchmark-v2-evidence.json",
+      "sha256": "c0b701627e95b0306807097b4731fd0f1108aabe5088a594bed25773bae15477",
+      "json_valid": 21,
+      "schema_pass": 20,
+      "latex_pass": 17,
+      "schema_latex_complete": 16,
+      "generation_seconds": 13605.066471064463,
+      "generation_gpu_seconds": 27210.132942128927,
+      "allocation_gpu_hours": 8.04888888888889
+    },
+    "mistral-24b": {
+      "source_file": "mistral-24b-benchmark-v2-evidence.json",
+      "sha256": "0308f5efc03cd22f2005a0d3ecb8f5385874067d228482c70688a1bb00d503cb",
+      "json_valid": 0,
+      "schema_pass": 0,
+      "latex_pass": 0,
+      "schema_latex_complete": 0,
+      "generation_seconds": 461.8101320373826,
+      "generation_gpu_seconds": 923.6202640747651,
+      "allocation_gpu_hours": 0.6677777777777778
+    }
+  },
+  "numerical_audit": [
+    {
+      "model": "qwen-9b",
+      "id": "s1-fractions.fr",
+      "expected_core_target": "9/8 L",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s1-fractions.en",
+      "expected_core_target": "2/3 L",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s1-area.fr",
+      "expected_core_target": "35 m²",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s1-area.en",
+      "expected_core_target": "56 ft²",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s2-equation.fr",
+      "expected_core_target": "x=3",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s2-equation.en",
+      "expected_core_target": "x=9",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s2-statistics.fr",
+      "expected_core_target": "mean 13; range 6",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s2-statistics.en",
+      "expected_core_target": "mean 13; range 6",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s3-modelling.fr",
+      "expected_core_target": "53 students",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s3-modelling.en",
+      "expected_core_target": "429 students",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s3-probability.fr",
+      "expected_core_target": "3/5",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s3-probability.en",
+      "expected_core_target": "3/5",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s4-cst-linear.fr",
+      "expected_core_target": "10 GB; domain x>=0 real",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": "Number agrees; domain is wrong."
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s4-cst-linear.en",
+      "expected_core_target": "1000 GB",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": "Core agrees; solution field absent."
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s4-ts-trigonometry.fr",
+      "expected_core_target": "No final question",
+      "core_result": "Missing",
+      "schema_latex_complete": false,
+      "note": "Missing final response at token cap."
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s4-ts-trigonometry.en",
+      "expected_core_target": "17.7 m; permit yes",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s4-sn-quadratic.fr",
+      "expected_core_target": "{-5, 3}",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": "Roots agree; hint/solution sum is wrong."
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s4-sn-quadratic.en",
+      "expected_core_target": "{-6, 1}",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s5-cst-graph.fr",
+      "expected_core_target": "A-B-C-D; 34 min; yes",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s5-cst-graph.en",
+      "expected_core_target": "H-S1-S2-T; 13 min; yes",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s5-ts-exponential.fr",
+      "expected_core_target": "9 years",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s5-ts-exponential.en",
+      "expected_core_target": "22 hours",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s5-sn-trig-functions.fr",
+      "expected_core_target": "amplitude 5 m; period 6 rad",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-9b",
+      "id": "s5-sn-trig-functions.en",
+      "expected_core_target": "amplitude 5; period 9 rad",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s1-fractions.fr",
+      "expected_core_target": "6/5 m",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": "Number agrees; hint omits denominator."
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s1-fractions.en",
+      "expected_core_target": "1/2 m",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s1-area.fr",
+      "expected_core_target": "24 cm²",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s1-area.en",
+      "expected_core_target": "24 cm²",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s2-equation.fr",
+      "expected_core_target": "x=8",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s2-equation.en",
+      "expected_core_target": "x=7",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s2-statistics.fr",
+      "expected_core_target": "mean 10; range 4",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": "Numbers agree; choices absent."
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s2-statistics.en",
+      "expected_core_target": "mean 18; range 12",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s3-modelling.fr",
+      "expected_core_target": "52 students",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s3-modelling.en",
+      "expected_core_target": "51 students",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s3-probability.fr",
+      "expected_core_target": "3/5",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s3-probability.en",
+      "expected_core_target": "3/5",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s4-cst-linear.fr",
+      "expected_core_target": "20 min; Alpha below",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s4-cst-linear.en",
+      "expected_core_target": "5 GB; B below",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s4-ts-trigonometry.fr",
+      "expected_core_target": "14.1 m; no",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s4-ts-trigonometry.en",
+      "expected_core_target": "44.9 m; no",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s4-sn-quadratic.fr",
+      "expected_core_target": "{-5, 3}",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s4-sn-quadratic.en",
+      "expected_core_target": "{3, 6}",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s5-cst-graph.fr",
+      "expected_core_target": "A-C-D-E; 25 min; yes",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s5-cst-graph.en",
+      "expected_core_target": "A-C-D-F; 13 min; no",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s5-ts-exponential.fr",
+      "expected_core_target": "9 years",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s5-ts-exponential.en",
+      "expected_core_target": "17 years",
+      "core_result": "Agrees",
+      "schema_latex_complete": true,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s5-sn-trig-functions.fr",
+      "expected_core_target": "amplitude 3; period pi rad",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "qwen-27b",
+      "id": "s5-sn-trig-functions.en",
+      "expected_core_target": "amplitude 3 cm; period pi rad",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s1-fractions.fr",
+      "expected_core_target": "1/2 kg",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s1-fractions.en",
+      "expected_core_target": "5/8 pizza",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s1-area.fr",
+      "expected_core_target": "24 cm²",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s1-area.en",
+      "expected_core_target": "32 m²",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s2-equation.fr",
+      "expected_core_target": "x=-1",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s2-equation.en",
+      "expected_core_target": "x=-1",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s2-statistics.fr",
+      "expected_core_target": "mean 16; range 8",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s2-statistics.en",
+      "expected_core_target": "mean 4; range 2",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s3-modelling.fr",
+      "expected_core_target": "53 students; 33 more",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s3-modelling.en",
+      "expected_core_target": "75 students",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s3-probability.fr",
+      "expected_core_target": "3/5",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": "Number agrees; A and B equivalent."
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s3-probability.en",
+      "expected_core_target": "3/5",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s4-cst-linear.fr",
+      "expected_core_target": "300 GB; A at 150 GB",
+      "core_result": "Disagrees",
+      "schema_latex_complete": false,
+      "note": "Disagrees: returned 150 GB."
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s4-cst-linear.en",
+      "expected_core_target": "6 GB; A below",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s4-ts-trigonometry.fr",
+      "expected_core_target": "31.0 degrees; compliant",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s4-ts-trigonometry.en",
+      "expected_core_target": "96 m; infeasible",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s4-sn-quadratic.fr",
+      "expected_core_target": "{2, 3}",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s4-sn-quadratic.en",
+      "expected_core_target": "{2, 3}",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s5-cst-graph.fr",
+      "expected_core_target": "A-C-E or A-B-C-E; 20 min",
+      "core_result": "Disagrees",
+      "schema_latex_complete": false,
+      "note": "Disagrees: returned 30 min."
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s5-cst-graph.en",
+      "expected_core_target": "A-B-D-E; 24 min; yes",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s5-ts-exponential.fr",
+      "expected_core_target": "20 hours",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s5-ts-exponential.en",
+      "expected_core_target": "20 hours",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s5-sn-trig-functions.fr",
+      "expected_core_target": "amplitude 3; period 4pi rad",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    },
+    {
+      "model": "mistral-24b",
+      "id": "s5-sn-trig-functions.en",
+      "expected_core_target": "amplitude 3; period 4pi rad",
+      "core_result": "Agrees",
+      "schema_latex_complete": false,
+      "note": ""
+    }
+  ]
+}

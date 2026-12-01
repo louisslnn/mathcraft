@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-22",
+  "status": "narval_cpu_and_tokenizer_preflight_passed_gpu_pending",
+  "python": "3.12.14",
+  "source_sha256": "be8c6c29fae00f78bc7951ef8670ed9d751758d3b9062d366a34574269d28f00",
+  "suite_sha256": "9739ac10b8af28f0180dd18c8458dab9afb1419ddd85937b004f8d8034ab5756",
+  "unit_tests_passed": 23,
+  "all_400_reference_answers_parse": true,
+  "tokenization": {
+    "qwen-math-7b": {
+      "max_input_tokens": 706,
+      "requests_checked": 425
+    },
+    "qwen-9b": {
+      "max_input_tokens": 737,
+      "requests_checked": 425
+    },
+    "qwen-27b": {
+      "max_input_tokens": 737,
+      "requests_checked": 425
+    },
+    "mistral-24b": {
+      "max_input_tokens": 714,
+      "requests_checked": 425
+    }
+  },
+  "generation_api_checks": "Tiny randomly initialized CPU models for Qwen2, Qwen3.5, and Mistral3; not benchmark predictions.",
+  "shell_scripts_syntax_checked": [
+    "upload.sh",
+    "inspect.sh",
+    "resolve.sh",
+    "stage.sh",
+    "check.sh",
+    "job.sh"
+  ],
+  "transfer_dry_run": "Archive includes runner, frozen data and local checker; excludes caches, model weights and credentials.",
+  "real_model_inference_completed": false,
+  "execution_policy": "User runs every Narval command manually; assistant has no shared cluster session.",
+  "staging_hardening": "Alliance wheelhouse only (--no-index), binary-only install/download, full ignore-installed dry run, no PyPI fallback; CPU validation through Slurm.",
+  "staging_guard_regression": "A simulated unavailable binary aborts before compilation, model downloads, or validation.",
+  "remote_update_status": "Updated source verified by hash be8c6c29fae00f78bc7951ef8670ed9d751758d3b9062d366a34574269d28f00 in the supplied CPU validation output.",
+  "local_runtime_versions": {
+    "transformers": "5.22.2",
+    "accelerate": "1.15.0",
+    "mistral-common": "1.12.0",
+    "tokenizers": "0.23.2",
+    "huggingface-hub": "1.33.0",
+    "pydantic": "2.14.3",
+    "pydantic-core": "2.50.4",
+    "math-verify": "0.7.0",
+    "torch": "2.15.0",
+    "numpy": "2.3.5"
+  },
+  "narval_dependency_closure": "Passed in the user-supplied offline, binary-only dry run; private environment installation subsequently succeeded in CPU job 10231009.",
+  "local_pip_check": "No broken requirements found.",
+  "narval_cpu_setup": {
+    "job_id": "10231009",
+    "requested_cpus": 2,
+    "requested_memory_gib": 8,
+    "requested_time_limit_minutes": 30,
+    "pip_check": "No broken requirements found.",
+    "suite_items": 425,
+    "reference_errors": 0,
+    "version_lock": "Written by final pip freeze command; file contents not yet inspected.",
+    "accounting_state": "Not yet read with sacct; command returned without a displayed error."
+  },
+  "narval_tokenizer_preflight": {
+    "job_id": "10232822",
+    "status": "Passed according to supplied log",
+    "suite_items": 425,
+    "reference_errors": 0,
+    "max_input_tokens": {
+      "qwen-math-7b": 706,
+      "qwen-9b": 737,
+      "qwen-27b": 737,
+      "mistral-24b": 714
+    },
+    "source_sha256": "be8c6c29fae00f78bc7951ef8670ed9d751758d3b9062d366a34574269d28f00",
+    "reported_on": "2026-11-23"
+  },
+  "narval_model_weights": "Qwen9B full download was instructed; completion has not yet been reported.",
+  "assistant_submitted_narval_jobs": 0,
+  "user_reported_narval_jobs": [
+    "10231009",
+    "10232822"
+  ]
+}

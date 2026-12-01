@@ -1,0 +1,33 @@
+test_all_official_templates_return_ids_and_disable_qwen_thinking (test_adapters.AdapterTests.test_all_official_templates_return_ids_and_disable_qwen_thinking) ... skipped 'Pinned tokenizers not staged locally'
+test_backend_initialization_checks_residency_without_dispatch_metadata (test_adapters.AdapterTests.test_backend_initialization_checks_residency_without_dispatch_metadata)
+Exercise the constructor that failed on Narval, with simulated CUDA devices. ... W1201 12:48:27.553000 29950 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+ok
+test_tiny_cpu_model_exercises_real_generate_api (test_adapters.AdapterTests.test_tiny_cpu_model_exercises_real_generate_api) ... ok
+test_tiny_qwen35_and_mistral_bf16_text_generation (test_adapters.AdapterTests.test_tiny_qwen35_and_mistral_bf16_text_generation) ... skipped 'Pinned configurations not staged locally'
+test_corrupt_middle_or_terminated_line_is_not_discarded (test_benchmark.PersistenceTests.test_corrupt_middle_or_terminated_line_is_not_discarded) ... ok
+test_full_final_line_is_kept_and_newline_repaired (test_benchmark.PersistenceTests.test_full_final_line_is_kept_and_newline_repaired) ... ok
+test_partial_tail_recovery_preserves_complete_records (test_benchmark.PersistenceTests.test_partial_tail_recovery_preserves_complete_records) ... ok
+test_resume_keeps_first_attempt_including_errors (test_benchmark.PersistenceTests.test_resume_keeps_first_attempt_including_errors) ... qwen-9b: smoke eos 0.10s
+ok
+test_blinded_audit_and_no_fabricated_passes (test_benchmark.ReviewReportTests.test_blinded_audit_and_no_fabricated_passes) ... ok
+test_campaigns_merge_without_double_counting (test_benchmark.ReviewReportTests.test_campaigns_merge_without_double_counting) ... ok
+test_stale_review_is_rejected (test_benchmark.ReviewReportTests.test_stale_review_is_rejected) ... ok
+test_contract_pass_does_not_mean_math_is_correct (test_benchmark.ScoringTests.test_contract_pass_does_not_mean_math_is_correct) ... ok
+test_incomplete_roots_wrong_arithmetic_and_equivalence (test_benchmark.ScoringTests.test_incomplete_roots_wrong_arithmetic_and_equivalence) ... ok
+test_intermediate_numbers_not_accepted_as_final (test_benchmark.ScoringTests.test_intermediate_numbers_not_accepted_as_final) ... ok
+test_legacy_evaluator_rejects_python_code (test_benchmark.ScoringTests.test_legacy_evaluator_rejects_python_code) ... ok
+test_malformed_final_box_does_not_fall_back_to_an_earlier_answer (test_benchmark.ScoringTests.test_malformed_final_box_does_not_fall_back_to_an_earlier_answer) ... ok
+test_malformed_json_and_duplicate_keys_fail (test_benchmark.ScoringTests.test_malformed_json_and_duplicate_keys_fail) ... ok
+test_multiple_choice_contract_and_drift (test_benchmark.ScoringTests.test_multiple_choice_contract_and_drift) ... ok
+test_uncertainty_and_truncation_never_pass_usability (test_benchmark.ScoringTests.test_uncertainty_and_truncation_never_pass_usability) ... ok
+test_units_and_named_answers_remain_unsupported (test_benchmark.ScoringTests.test_units_and_named_answers_remain_unsupported) ... ok
+test_frozen_counts_pairing_and_audit (test_benchmark.SuiteTests.test_frozen_counts_pairing_and_audit) ... ok
+test_no_overlap_and_no_gold_in_messages (test_benchmark.SuiteTests.test_no_overlap_and_no_gold_in_messages) ... ok
+test_translations_paired_by_source_index (test_benchmark.SuiteTests.test_translations_paired_by_source_index) ... ok
+test_missing_binary_stops_before_compilation_downloads_or_checks (test_staging.StagingTests.test_missing_binary_stops_before_compilation_downloads_or_checks) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 523.913s
+
+OK (skipped=2)
+Already complete; no model loaded.
