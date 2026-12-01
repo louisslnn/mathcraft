@@ -1,0 +1,6 @@
+# Entire offline environment: standard-environment local-version wheel suffixes
+# such as +computecanada satisfy these public-version pins.
+torch==2.14.1
+numpy==2.3.3
+-r requirements-inference.txt
+-r requirements-scoring.txt

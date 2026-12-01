@@ -1,0 +1,20 @@
+{
+  "version": "ws1-pilot-v1",
+  "seed": 551,
+  "dtype": "bfloat16",
+  "do_sample": false,
+  "batch_size": 1,
+  "generation_max_input_tokens": 1000,
+  "generation_max_new_tokens": 3072,
+  "solver_max_input_tokens": 2048,
+  "solver_max_new_tokens": 2048,
+  "common_context": 4096,
+  "generation_timeout_seconds": 900,
+  "solver_timeout_seconds": 600,
+  "curriculum_source": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+  "datasets": {
+    "gsm8k": {"repo": "openai/gsm8k", "revision": "740312add88f781978c0658806c59bc2815b9866", "file": "main/test-00000-of-00001.parquet", "license": "MIT"},
+    "math500": {"repo": "HuggingFaceH4/MATH-500", "revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be", "file": "test.jsonl", "license": "See upstream MATH/PRM800K terms; no dataset license declared in this card"},
+    "mgsm": {"repo": "juletxara/mgsm", "revision": "b2f13d426afe3be8d69a7e739b36724db8b66bbc", "license": "CC-BY-SA-4.0"}
+  }
+}

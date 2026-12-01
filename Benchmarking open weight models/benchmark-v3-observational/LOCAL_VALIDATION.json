@@ -1,0 +1,31 @@
+{
+  "source_sha256": "c50e9455e7680ec4291b41533c78312d6e6ff3ac088cf014ebfac657452b1a26",
+  "generation_configurations_unchanged": 11,
+  "renderer": {
+    "ready": true,
+    "node": "v22.14.0",
+    "versions": {
+      "react": "19.2.8",
+      "react-dom": "19.2.8",
+      "react-markdown": "10.1.0",
+      "remark-math": "6.0.0",
+      "rehype-katex": "7.0.1",
+      "katex": "0.18.1",
+      "rehype-katex/katex": "0.16.47"
+    }
+  },
+  "render_pass": true,
+  "latency_analysis": {
+    "mode": "descriptive",
+    "pass_fail_thresholds": null
+  },
+  "archive_sha256": "3cb79132b6b2ae95ff2501d893503ff5bda765021dedaea5ed257be557265ad0",
+  "verified_members": 851,
+  "unit_tests": {
+    "run": 38,
+    "passed": 36,
+    "skipped": 2,
+    "skip_reason": "Optional torch/transformers inference dependencies unavailable in the current local test environment"
+  },
+  "narval_runs": "not submitted by assistant"
+}

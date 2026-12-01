@@ -1,0 +1,12 @@
+# Install torch and numpy from Narval's compatible Alliance wheelhouse first.
+# Versions selected from maxrbc's Narval wheel catalogue on 2026-11-22.
+# The full dependency closure must pass an offline dry run before installation.
+transformers==5.22.2
+accelerate==1.15.0
+mistral-common==1.12.0
+huggingface-hub==1.33.0
+safetensors==0.8.0
+tokenizers==0.23.2
+# Keep Pydantic aligned with the available precompiled Core wheel.
+pydantic==2.14.3
+pydantic-core==2.50.4

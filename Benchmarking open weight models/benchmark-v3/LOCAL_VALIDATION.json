@@ -1,0 +1,26 @@
+{
+  "source_sha256": "44ab06d1bbeda43e5387f3b2deafa89e0c63bd3f673c4ee0ca9746b11dd1a722",
+  "renderer": {
+    "ready": true,
+    "node": "v22.14.0",
+    "versions": {
+      "react": "19.2.8",
+      "react-dom": "19.2.8",
+      "react-markdown": "10.1.0",
+      "remark-math": "6.0.0",
+      "rehype-katex": "7.0.1",
+      "katex": "0.18.1",
+      "rehype-katex/katex": "0.16.47"
+    }
+  },
+  "render_pass": true,
+  "pilot_requests": 25,
+  "archive_sha256": "0a1736ddc38739fa6deba33dc97260606f42dc1fb557ab35f87c0f336a5ef7fb",
+  "archive_bytes": 3291145,
+  "verified_members": 846,
+  "transfer_tests": "37 tests: 36 passed, tokenizer-cache test skipped because cache is intentionally excluded",
+  "local_tests": "37 passed including all pinned-tokenizer cases",
+  "v2_regression": "13 passed",
+  "live_narval_runs": "not executed",
+  "teacher_reviews": "pending"
+}

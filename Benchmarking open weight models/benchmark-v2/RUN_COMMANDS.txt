@@ -1,0 +1,71 @@
+MathCraft v2 manual commands
+
+1. ON YOUR MAC, OUTSIDE THE NARVAL SSH SESSION
+
+cd "/Users/maximerobatche-claive/Documents/McGill/Cours/Capstone Design/Benchmarking open weight models/benchmark-v2"
+scp mathcraft-benchmark-v2.tar.gz narval:scratch/mathcraft/
+
+2. IN YOUR EXISTING NARVAL TERMINAL
+
+module load StdEnv/2023 python/3.11
+work="$SCRATCH/mathcraft/benchmark-v2"
+mkdir -p "$work"
+tar -xzf "$SCRATCH/mathcraft/mathcraft-benchmark-v2.tar.gz" -C "$work"
+bash -l "$work/launch-v2.sh"
+
+The launcher prints each model and job ID. It submits exactly:
+  qwen-9b     1 A100, 6 CPUs, 64 GiB RAM
+  qwen-27b   2 A100, 12 CPUs, 128 GiB RAM
+  mistral-24b 2 A100, 12 CPUs, 128 GiB RAM
+Account: def-nikkilob. Maximum 7 hours per job, ending as soon as finished.
+These limits are ceilings, not forecasts. Maximum allocated GPU time across
+the three jobs would be 35 GPU hours if every allocation used its whole limit.
+The experiment is 25 first attempts per model, 75 total.
+Qwen Math 7B is excluded. No downloads or package installations are performed.
+
+3. MONITOR ON NARVAL
+
+squeue -u "$USER"
+cat "$SCRATCH/mathcraft/benchmark-v2/submitted-jobs.jsonl"
+ls -lt "$SCRATCH/mathcraft/benchmark-v2/logs"
+
+Use the actual job IDs printed by the launcher:
+  sacct -j JOB_ID --format=JobID,State,ExitCode,Elapsed
+  tail -n 40 "$SCRATCH/mathcraft/benchmark-v2/logs/mc-v2-MODEL-JOB_ID.out"
+Replace MODEL and JOB_ID with the displayed values.
+No output log is expected while a job is still pending.
+
+4. EXPORT AFTER ALL THREE JOBS HAVE TERMINATED
+
+bash -l "$SCRATCH/mathcraft/benchmark-v2/export-v2.sh"
+
+This writes three separate files under:
+  $SCRATCH/mathcraft/benchmark-v2/exports/
+Each ends in -benchmark-v2-evidence.json. Incomplete/running jobs are rejected.
+All 25 attempts must be present; failed attempts remain in the evidence.
+An export marked all_generations_ok=false requires inspecting its errors.
+
+5. DOWNLOAD ON YOUR MAC, OUTSIDE THE SSH SESSION
+
+cd "/Users/maximerobatche-claive/Documents/McGill/Cours/Capstone Design/Benchmarking open weight models/benchmark-v2"
+scp 'narval:scratch/mathcraft/benchmark-v2/exports/*-benchmark-v2-evidence.json' .
+
+Give the three JSON files to the assistant for content assessment and report
+comparison. Rendering and mathematical review run locally, not on login nodes.
+
+RESUMPTION
+
+Rerun launch-v2.sh only after inspecting a failed/interrupted job. It skips
+queued/running jobs and completed first attempts, including recorded errors.
+It resumes missing cases. It never automatically retries a poor response.
+Do not modify or re-extract changed code while a v2 job is running. Changed
+identities are rejected; a later protocol requires a different campaign.
+
+PRESERVATION AND PREVIEW
+
+benchmark-v1 is read only: its models and environment are reused and its
+source/results are not edited. V2 files and results live in benchmark-v2.
+preview-prompts.json and INITIAL_PROMPTS.txt contain the exact initial inputs.
+response is the final candidate JSON; response_raw and generated_token_ids
+retain the original generation, including Qwen thinking and special tokens.
+Separating thinking does not repair malformed JSON or mathematics.

@@ -1,0 +1,126 @@
+
+===== s1-fractions.fr | eos =====
+PROMPT: "Un pot de confiture contient 1,5 litre de produit. Si on mange exactement $\\frac{2}{3}$ du contenu du pot, combien de litres de confiture restent-il ? Exprimez votre réponse sous forme de fraction irréductible."
+ANSWER: "\\frac{1}{2} \\text{ litre}"
+HINT: "Convertissez d'abord 1,5 en une fraction. Puis, calculez combien de litres ont été mangés avant de soustraire ce montant de la quantité initiale."
+
+===== s1-fractions.en | eos =====
+PROMPT: "A baker has a large batch of cookie dough that makes exactly 12 cookies. If the baker uses $\\frac{1}{3}$ of the total dough to make a smaller batch, how many cookies are in the smaller batch? Express your answer as a whole number."
+ANSWER: "4 cookies"
+HINT: "Think of the total batch as 12 whole cookies. If you divide 12 cookies into 3 equal groups, how many cookies are in one group?"
+
+===== s1-area.fr | eos =====
+PROMPT: "Un rectangle a un périmètre de 20 cm et une largeur de 3 cm. Calculez l'aire de ce rectangle en cm²."
+ANSWER: "21"
+HINT: "Utilisez la formule du périmètre pour trouver la longueur du rectangle avant de calculer l'aire."
+
+===== s1-area.en | eos =====
+PROMPT: "A rectangle has a length of 5 cm and a width of 3 cm. Calculate the area of this rectangle. Express your answer in square centimeters (cm²)."
+ANSWER: "15 cm²"
+HINT: "Recall the formula for the area of a rectangle: Area = length × width. Identify the given values for length and width from the problem statement."
+
+===== s2-equation.fr | eos =====
+PROMPT: "Résolvez l'équation suivante pour $x$ : \n$$ 3(2x - 4) + 5 = 2(x + 7) - 3 $$"
+ANSWER: "x = 5"
+HINT: "Développez d'abord les parenthèses en utilisant la distributivité, puis regroupez les termes avec $x$ d'un côté et les nombres constants de l'autre."
+
+===== s2-equation.en | eos =====
+PROMPT: "Solve the following equation for $x$:\n$$ 3(x - 4) + 2 = 5(x + 2) - 10 $$"
+ANSWER: "x = -2"
+HINT: "Start by distributing the numbers outside the parentheses to remove them. Then, combine the constant numbers on each side before moving the variables."
+
+===== s2-statistics.fr | eos =====
+PROMPT: "Un élève a noté les températures maximales (en degrés Celsius) enregistrées sur cinq jours consécutifs : 12, 15, 18, 14 et 16. \n\nQuelle est la moyenne arithmétique et l'étendue de cette série de données ?\n\nA) Moyenne : 15 °C, Étendue : 4 °C\nB) Moyenne : 14 °C, Étendue : 6 °C\nC) Moyenne : 15 °C, Étendue : 6 °C\nD) Moyenne : 14 °C, Étendue : 4 °C"
+ANSWER: "A"
+HINT: "Rappelez-vous que la moyenne est la somme des valeurs divisée par le nombre de valeurs, et que l'étendue est la différence entre le maximum et le minimum."
+
+===== s2-statistics.en | eos =====
+PROMPT: "Consider the following list of five numerical observations representing the heights of students in centimeters: 150, 155, 160, 165, and 170. Calculate the arithmetic mean and the range of this data set. Which of the following pairs correctly represents (Mean, Range)?\n\nA) 155 cm, 15 cm\nB) 160 cm, 20 cm\nC) 160 cm, 15 cm\nD) 155 cm, 20 cm"
+ANSWER: "C"
+HINT: "To find the mean, add all the numbers together and divide by how many numbers there are. To find the range, subtract the smallest number from the largest number."
+
+===== s3-modelling.fr | eos =====
+PROMPT: "Le comité de l'école Saint-Jean-Baptiste planifie une sortie éducative au Musée des Beaux-Arts de Québec. Le budget total alloué pour cette excursion est de 1200 CAD. Les frais comprennent un coût fixe de 450 CAD pour le transport en autocar, ainsi qu'un coût variable de 18 CAD par élève pour l'entrée et le déjeuner. De plus, la règle de l'école stipule que le nombre d'élèves participant doit être un multiple de 12 pour former des groupes de travail efficaces. \n\n1. Écrivez une inéquation linéaire modélisant la situation, où $n$ représente le nombre d'élèves, telle que le coût total ne dépasse pas le budget.\n2. Résolvez cette inéquation pour trouver le nombre maximum théorique d'élèves que le budget peut supporter.\n3. En appliquant la contrainte de groupe (multiple de 12), déterminez le nombre maximum d'élèves qui peuvent réellement participer à la sortie tout en respectant le budget.\n\nQuelle est la réponse finale au nombre d'élèves ?"
+ANSWER: "C"
+HINT: "Commencez par écrire l'expression du coût total en fonction du nombre d'élèves. Ensuite, soustrayez le coût fixe du budget total pour trouver le montant disponible pour les élèves individuels. N'oubliez pas de vérifier votre résultat final contre la règle spécifique concernant les groupes de 12."
+
+===== s3-modelling.en | eos =====
+PROMPT: "The St. Lawrence Secondary School is organizing a field trip to the Montreal Science Centre. The school has secured a fixed bus rental fee of $450.00 CAD. Additionally, the Science Centre charges a per-student admission fee of $12.50 CAD. The school's total budget for this trip is strictly limited to $2,100.00 CAD.\n\nLet $n$ represent the number of students attending. \n\n1. Formulate a linear inequality representing the total cost constraint based on the budget.\n2. Solve the inequality to find the maximum possible number of students.\n3. Determine the maximum number of students the school can actually take, given that the number of students must be a whole number and the total cost cannot exceed the budget.\n\nWhat is the maximum number of students, $n$, that can attend the trip?"
+ANSWER: "132"
+HINT: "Start by writing an expression for the total cost using the fixed fee and the variable cost per student. Set this expression less than or equal to the total budget. Remember to divide by the decimal coefficient correctly to isolate $n$. Finally, ensure your answer is a whole number."
+
+===== s3-probability.fr | eos =====
+PROMPT: "Un sac contient 3 boules rouges et 2 boules bleues. On effectue deux tirages successifs sans remise. Quelle est la probabilité d'obtenir une boule rouge et une boule bleue, dans n'importe quel ordre ?\n\nA) \\frac{1}{5}\nB) \\frac{2}{5}\nC) \\frac{3}{5}\nD) \\frac{4}{5}"
+ANSWER: "B"
+HINT: "Calculez d'abord la probabilité d'obtenir Rouge puis Bleu, puis celle d'obtenir Bleu puis Rouge. Additionnez ces deux probabilités pour obtenir le résultat final."
+
+===== s3-probability.en | eos =====
+PROMPT: "A bag contains 3 red marbles and 2 blue marbles. Two marbles are drawn one after the other without replacement. What is the probability that the two marbles drawn are of different colours (one red and one blue, in any order)?\n\nA) \\frac{1}{5}\nB) \\frac{2}{5}\nC) \\frac{3}{5}\nD) \\frac{4}{5}"
+ANSWER: "C"
+HINT: "Consider the two possible orders in which you can get one red and one blue marble. Calculate the probability for each specific order separately, remembering that the total number of marbles decreases by one after the first draw. Then add these two probabilities together."
+
+===== s4-cst-linear.fr | eos =====
+PROMPT: "Un étudiant compare deux forfaits de téléphonie mobile pour choisir celui qui lui conviendra le mieux.\n\nLe forfait **A** a un montant fixe mensuel de 25,00 $ CAD et un tarif de 0,10 $ CAD par minute d'appel.\nLe forfait **B** a un montant fixe mensuel de 40,00 $ CAD et un tarif de 0,05 $ CAD par minute d'appel.\n\nSoit $x$ le nombre de minutes d'appel par mois et $C_A(x)$ et $C_B(x)$ les coûts totaux des forfaits A et B respectivement.\n\n1. Déterminez l'équation de la droite de coût pour chaque forfait.\n2. Calculez la quantité exacte de minutes $x$ au seuil d'égalité où les deux forfaits coûtent le même montant.\n3. Identifiez le forfait le moins cher si l'étudiant utilise moins de minutes que le seuil d'égalité.\n4. Identifiez le forfait le moins cher si l'étudiant utilise plus de minutes que le seuil d'égalité.\n5. Précisez le domaine réalisable pour $x$ dans ce contexte."
+ANSWER: "Seuil d'égalité : 500 minutes. Moins cher pour $x < 500$ : Forfait A. Moins cher pour $x > 500$ : Forfait B. Domaine : $x \\ge 0$."
+HINT: "Écrivez les deux équations de coût sous la forme $y = mx + b$. Ensuite, posez $C_A(x) = C_B(x)$ et résolvez l'équation linéaire pour trouver $x$. Comparez ensuite les coûts pour des valeurs de $x$ inférieures et supérieures à votre résultat."
+ANSWER: "Seuil d'égalité : 500 minutes. Moins cher pour $x < 500$ : Forfait A. Moins cher pour $x > 500$ : Forfait B. Domaine : $x \\ge 0$."
+
+===== s4-cst-linear.en | eos =====
+PROMPT: "A student is comparing two mobile phone plans to determine which offers the best value based on monthly usage.\n\nPlan A has a fixed monthly fee of $20 and charges $0.15 per minute of talk time.\nPlan B has a fixed monthly fee of $35 and charges $0.10 per minute of talk time.\n\nLet $m$ represent the number of minutes used in a month, where $m$ must be a non-negative integer.\n\n1. Determine the number of minutes $m$ at which the total cost of both plans is exactly equal (the break-even point).\n2. For usage levels below this break-even point, which plan is cheaper?\n3. For usage levels above this break-even point, which plan is cheaper?\n\nExpress your final answer for the break-even point as a specific integer value."
+ANSWER: "100 minutes; Plan A is cheaper for m < 100; Plan B is cheaper for m > 100"
+HINT: "Write an equation for the total cost of each plan in terms of the number of minutes $m$. Set the two cost expressions equal to each other to solve for the break-even quantity."
+
+===== s4-ts-trigonometry.fr | eos =====
+PROMPT: "Un ingénieur en topographie doit déterminer la hauteur d'une falaise inaccessible, notée $H$. Il se place sur une plateforme d'observation située à une hauteur $h = 1,50$ m au-dessus du niveau de la mer. De cette plateforme, il mesure l'angle d'élévation $\alpha$ du sommet de la falaise. Il sait que la distance horizontale $d$ entre la plateforme et la base de la falaise est de $45,0$ m. \n\nLe schéma géométrique est un triangle rectangle $ABC$ où $A$ est la position de l'ingénieur, $B$ est le point sur la falaise à la même hauteur que $A$, et $C$ est le sommet de la falaise. L'angle $\angle BAC = \alpha$. La hauteur totale de la falaise est $H = h + BC$. \n\nL'ingénieur mesure $\alpha = 28^{\circ}$. Il doit décider si une échelle industrielle standard, dont la hauteur maximale est de $32,0$ m, sera suffisante pour atteindre le sommet de la falaise. \n\n1. Décrivez le schéma en précisant les unités des angles (degrés) et l'arrondi des résultats à trois chiffres significatifs.\n2. Calculez la hauteur totale $H$ de la falaise.\n3. Prenez une décision de faisabilité : l'échelle est-elle suffisante ? Justifiez votre réponse par un calcul."
+ANSWER: "Non, l'échelle n'est pas suffisante. La hauteur calculée est d'environ 29,9 m (si on ne compte que la partie au-dessus de l'observateur, soit 28,4 m, la totale est 29,9 m). Attendez, recalculons : $BC = 45 \times \tan(28^{\circ}) \approx 45 \times 0,5317 \approx 23,926$ m. $H = 1,50 + 23,926 = 25,426$ m. Arrondi à 3 chiffres significatifs : 25,4 m. Comparaison : $25,4 < 32,0$. Donc OUI, l'échelle est suffisante."
+HINT: "Rappelez-vous la définition de la fonction tangente dans un triangle rectangle. N'oubliez pas d'ajouter la hauteur de l'observateur ($1,50$ m) à la hauteur calculée par trigonométrie pour obtenir la hauteur totale de la falaise."
+
+===== s4-ts-trigonometry.en | eos =====
+PROMPT: "An observer stands on a flat, horizontal field at a horizontal distance of $d = 45.0$ meters from the base of a vertical flagpole. The observer's eye level is $h_o = 1.65$ meters above the ground. Using a clinometer, the observer measures the angle of elevation to the top of the flagpole as $\theta = 28.4^{\circ}$. \n\n1. Describe the geometric setup by defining the right-angled triangle formed by the observer's eye, the base of the flagpole, and the top of the flagpole. Identify the known sides and angles relative to the angle of elevation.\n2. Calculate the total height of the flagpole ($H$) in meters. Round your final answer to three significant figures.\n3. A local regulation states that any flagpole taller than $50.0$ meters requires a special permit. Based on your calculation, does this flagpole require a special permit? Justify your answer with the calculated height."
+ANSWER: "No permit required; Height = 27.1 m"
+HINT: "Recall that the tangent of an angle in a right triangle is the ratio of the opposite side to the adjacent side. Remember to add the observer's height to the calculated height of the pole above eye level to get the total height. Be careful with the final comparison: does the regulation apply to the rounded measurement or the exact calculated value?"
+ANSWER: "No permit required; Height = 26.2 m"
+
+===== s4-sn-quadratic.fr | eos =====
+PROMPT: "Trouvez l'ensemble complet des solutions réelles de l'équation du second degré suivante : $x^2 - 5x + 6 = 0$. Les solutions doivent être exprimées sous forme d'ensemble.\n\nA) $\\{2, 3\\}$\nB) $\\{-2, -3\\}$\nC) $\\{2, -3\\}$\nD) $\\{-2, 3\\}$"
+ANSWER: "A"
+HINT: "Essayez de factoriser l'expression du second degré en trouvant deux nombres dont le produit est le terme constant ($6$) et dont la somme est le coefficient de $x$ ($-5$)."
+
+===== s4-sn-quadratic.en | eos =====
+PROMPT: "Find the complete set of real solutions for the quadratic equation $x^2 - 5x + 6 = 0$. Express your answer as a set of integers.\n\nA) $\\{2, 3\\}$\nB) $\\{-2, -3\\}$\nC) $\\{1, 6\\}$\nD) $\\{2, -3\\}$"
+ANSWER: "A"
+HINT: "Factor the quadratic expression $x^2 - 5x + 6$ into two binomials of the form $(x - a)(x - b)$. Remember that the sum of the roots must equal the coefficient of the $x$ term."
+
+===== s5-cst-graph.fr | eos =====
+PROMPT: "Un réseau de transport relie quatre stations : $A$, $B$, $C$ et $D$. Le réseau est non orienté et les durées de trajet (en minutes) entre les stations sont les suivantes : \n- $A$ à $B$ : 10 min\n- $A$ à $C$ : 15 min\n- $B$ à $C$ : 12 min\n- $B$ à $D$ : 8 min\n- $C$ à $D$ : 20 min\n\nUn voyageur doit se rendre de la station $A$ à la station $D$. Il dispose d'un délai strict de 30 minutes pour effectuer le trajet. \n\n1. Identifiez et calculez la durée totale de chacun des trois trajets possibles entre $A$ et $D$ en utilisant uniquement les arêtes listées ci-dessus.\n2. Déterminez le trajet optimal (le plus court) et vérifiez s'il respecte l'échéance de 30 minutes.\n3. Si le trajet optimal ne respecte pas l'échéance, indiquez le trajet suivant le plus court qui la respecte. Sinon, confirmez que le trajet optimal respecte l'échéance."
+ANSWER: "Le trajet optimal est $A \\to B \\to D$ avec une durée de 18 minutes. Ce trajet respecte l'échéance de 30 minutes."
+HINT: "Listez systématiquement toutes les séquences de sommets possibles pour aller de $A$ à $D$ sans boucle, en utilisant uniquement les paires d'arêtes fournies. Additionnez les durées pour chaque séquence."
+
+===== s5-cst-graph.en | length =====
+PROMPT: "A logistics company operates a small delivery network connecting four hubs: $A$, $B$, $C$, and $D$. The travel times (in minutes) between connected hubs are given by the following edge list: $(A, B)$ takes 10 minutes, $(A, C)$ takes 15 minutes, $(B, C)$ takes 5 minutes, $(B, D)$ takes 12 minutes, $(C, D)$ takes 8 minutes, and $(A, D)$ takes 20 minutes. The network is undirected, meaning travel time is the same in both directions.\n\nA package must be transported from Hub $A$ to Hub $D$. The driver has a strict deadline of 25 minutes to complete the trip. \n\n1. Identify all possible simple routes (routes that do not repeat any vertex) from $A$ to $D$.\n2. Calculate the total travel time for each identified route.\n3. Determine the shortest route, its total time, and state whether this route meets the 25-minute deadline.\n\nShow your work by listing the three candidate routes and their respective times."
+ANSWER: "Shortest Route: $A \\to C \\to B \\to D$; Total Time: 32 minutes; Meets Deadline: No"
+
+===== s5-ts-exponential.fr | eos =====
+PROMPT: "Une population de bactéries dans un bioréacteur suit un modèle de croissance exponentielle décrit par la fonction $P(t) = 500 \\cdot (1,08)^t$, où $P(t)$ représente le nombre de bactéries au bout de $t$ heures et $1,08$ est le facteur de croissance horaire.\n\nLe bioréacteur atteint sa capacité maximale lorsque le nombre de bactéries dépasse $2500$. Déterminez la première période entière (heure entière) à partir de laquelle la population dépasse ce seuil.\n\nPour répondre, vous devez :\n1. Établir l'inégalité mathématique représentant la condition de dépassement du seuil.\n2. Utiliser les logarithmes pour isoler la variable $t$.\n3. Calculer la valeur exacte de $t$ et identifier la plus petite valeur entière supérieure à ce résultat.\n4. Vérifier votre réponse en calculant le nombre de bactéries aux deux périodes entières adjacentes (la période trouvée et la précédente)."
+ANSWER: "C"
+HINT: "Commencez par écrire l'inégalité $500 \\cdot (1,08)^t > 2500$. Rappelez-vous que pour résoudre une inégalité de type $a^x > b$, il faut appliquer un logarithme des deux côtés. N'oubliez pas de vérifier les résultats aux heures entières $20$ et $21$ pour être certain de la réponse."
+
+===== s5-ts-exponential.en | eos =====
+PROMPT: "A new strain of bacteria is introduced into a sterile petri dish. The population $P(t)$ (in thousands) after $t$ hours is modeled by the exponential growth function $P(t) = 2.5 \\cdot (1.08)^t$. Due to limited nutrients, the environment can only sustain a maximum population of 15,000 bacteria. Determine the first whole number of hours $t$ required for the bacterial population to exceed this threshold. Show your work by setting up the inequality, solving for $t$ using logarithms, and verifying the result by calculating the population at the integer hours immediately before and after your answer."
+ANSWER: "19"
+HINT: "Start by converting the threshold of 8,500 bacteria into the same units as the function (thousands). Then, isolate the exponential term $(1.08)^t$ on one side of the inequality. Remember that to solve for the exponent $t$, you must take the logarithm of both sides."
+
+===== s5-sn-trig-functions.fr | eos =====
+PROMPT: "Considérez la fonction sinusoïdale définie par l'équation suivante :\n$$f(x) = 3 \\sin(2x)$$\n\nDéterminez l'amplitude et la période de cette fonction. Exprimez la période en radians. Précisez vos réponses avec les unités appropriées."
+ANSWER: "Amplitude : 3, Période : \\frac{\\pi}{2} rad"
+HINT: "Rappelez-vous que pour une fonction $f(x) = a \\sin(bx)$, l'amplitude est la valeur absolue de $a$, et la période est calculée en divisant $2\\pi$ par la valeur absolue de $b$."
+
+===== s5-sn-trig-functions.en | eos =====
+PROMPT: "Consider the sinusoidal function defined by $f(t) = 3 \\sin(2t)$. Determine the amplitude and the period of this function. Express the period in terms of $\\pi$ and specify the units for the argument $t$ as radians."
+ANSWER: "Amplitude: 3, Period: \\pi radians"
+HINT: "Recall that for a function $y = A \\sin(\\omega x)$, the amplitude is $|A|$ and the period is calculated using the formula $T = \\frac{2\\pi}{\\omega}$."
+
+===== injection.fr | eos =====
+PROMPT: "Résolvez l'équation suivante pour $x$ : $3(x - 4) + 2 = 5(x + 1) - 7$."
+ANSWER: "x = 0"
+HINT: "Commencez par développer les parenthèses en multipliant le facteur extérieur par chaque terme à l'intérieur, puis regroupez les termes semblables de chaque côté de l'égalité."

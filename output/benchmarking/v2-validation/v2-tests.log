@@ -1,0 +1,31 @@
+W1124 12:06:05.852000 67277 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+All 25 first attempts recorded; no model loaded.
+qwen-9b: tokenization passed, maximum 1 tokens. Loading model.
+qwen-9b: s1-fractions.en eos 1.0s thinking=0 final=1
+qwen-9b: s1-area.fr eos 1.0s thinking=0 final=1
+qwen-9b: s1-area.en eos 1.0s thinking=0 final=1
+qwen-9b: s2-equation.fr eos 1.0s thinking=0 final=1
+qwen-9b: s2-equation.en eos 1.0s thinking=0 final=1
+qwen-9b: s2-statistics.fr eos 1.0s thinking=0 final=1
+qwen-9b: s2-statistics.en eos 1.0s thinking=0 final=1
+qwen-9b: s3-modelling.fr eos 1.0s thinking=0 final=1
+qwen-9b: s3-modelling.en eos 1.0s thinking=0 final=1
+qwen-9b: s3-probability.fr eos 1.0s thinking=0 final=1
+qwen-9b: s3-probability.en eos 1.0s thinking=0 final=1
+qwen-9b: s4-cst-linear.fr eos 1.0s thinking=0 final=1
+qwen-9b: s4-cst-linear.en eos 1.0s thinking=0 final=1
+qwen-9b: s4-ts-trigonometry.fr eos 1.0s thinking=0 final=1
+qwen-9b: s4-ts-trigonometry.en eos 1.0s thinking=0 final=1
+qwen-9b: s4-sn-quadratic.fr eos 1.0s thinking=0 final=1
+qwen-9b: s4-sn-quadratic.en eos 1.0s thinking=0 final=1
+qwen-9b: s5-cst-graph.fr eos 1.0s thinking=0 final=1
+qwen-9b: s5-cst-graph.en eos 1.0s thinking=0 final=1
+qwen-9b: s5-ts-exponential.fr eos 1.0s thinking=0 final=1
+qwen-9b: s5-ts-exponential.en eos 1.0s thinking=0 final=1
+qwen-9b: s5-sn-trig-functions.fr eos 1.0s thinking=0 final=1
+qwen-9b: s5-sn-trig-functions.en eos 1.0s thinking=0 final=1
+qwen-9b: injection.fr eos 1.0s thinking=0 final=1
+----------------------------------------------------------------------
+Ran 13 tests in 6.618s
+
+OK

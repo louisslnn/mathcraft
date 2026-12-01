@@ -1,0 +1,124 @@
+
+===== s1-fractions.fr | eos =====
+PROMPT: "Marie a préparé un gâteau pour sa famille. Elle a utilisé $\\frac{3}{4}$ d'une tasse de sucre. Si elle veut doubler la recette, combien de tasses de sucre aura-t-elle besoin au total?"
+ANSWER: "$\frac{6}{4}$ tasses ou $\\frac{3}{2}$ tasses"
+HINT: "Pour doubler la quantité, multipliez simplement la fraction par 2."
+
+===== s1-fractions.en | length =====
+PROMPT: "Sarah is baking a cake and needs to adjust the recipe. The original recipe calls for $\\frac{3}{4}$ of a cup of sugar for 12 servings. If Sarah wants to make only 8 servings, how much sugar should she use?"
+ANSWER: "$\\frac{2}{3}$ cup"
+
+===== s1-area.fr | eos =====
+PROMPT: "Un rectangle a une longueur de 8 cm et une largeur de 5 cm. Calcule son aire en cm²."
+ANSWER: "40"
+HINT: "N'oublie pas que l'aire se mesure en unités carrées (cm²)."
+
+===== s1-area.en | eos =====
+PROMPT: "A rectangle has a perimeter of 24 cm. The length of the rectangle is 8 cm. What is the area of the rectangle?"
+ANSWER: "48 cm²"
+HINT: "First, find the width of the rectangle using the perimeter formula. Then, use the length and width to calculate the area."
+
+===== s2-equation.fr | eos =====
+PROMPT: "Résous l'équation suivante pour $x$ : $3(x - 2) + 5 = 2(x + 1) - 4$."
+ANSWER: "$x = 1$"
+HINT: "N'oublie pas de développer les parenthèses avant de simplifier l'équation."
+
+===== s2-equation.en | eos =====
+PROMPT: "Solve for $x$: $3(x - 2) + 5 = 2(x + 4) - 1$"
+ANSWER: "$x = 3$"
+HINT: "First, expand the parentheses on both sides of the equation."
+
+===== s2-statistics.fr | eos =====
+PROMPT: "On mesure la hauteur (en cm) de cinq élèves d'une classe de secondaire II. Les hauteurs sont : 150, 155, 160, 165 et 170 cm. Quelle est la moyenne arithmétique et l'étendue de ces hauteurs ?\n\nA) Moyenne : 160 cm, Étendue : 20 cm\nB) Moyenne : 162 cm, Étendue : 20 cm\nC) Moyenne : 160 cm, Étendue : 25 cm\nD) Moyenne : 162 cm, Étendue : 25 cm"
+ANSWER: "A) Moyenne : 160 cm, Étendue : 20 cm"
+HINT: "La moyenne est la somme des hauteurs divisée par le nombre d'élèves. L'étendue est la différence entre la plus grande et la plus petite hauteur."
+
+===== s2-statistics.en | eos =====
+PROMPT: "The following data represents the number of hours spent on homework by a group of students in a week: 3, 4, 5, 6, 7. What is the mean and range of this data set?\n\nA) Mean: 5, Range: 4\nB) Mean: 4, Range: 4\nC) Mean: 5, Range: 3\nD) Mean: 4, Range: 3"
+ANSWER: "A) Mean: 5, Range: 4"
+HINT: "Remember that the mean is the average of all the numbers, and the range is the difference between the highest and lowest numbers."
+
+===== s3-modelling.fr | eos =====
+PROMPT: "Pour une sortie scolaire au musée des sciences, l'école doit payer un coût fixe de CAD 200 pour la location d'un autobus. De plus, chaque élève doit payer CAD 15 pour l'entrée au musée. L'école dispose d'un budget total de CAD 1000 pour cette sortie. \n\n1. Écris une équation linéaire qui modélise le coût total en fonction du nombre d'élèves, $x$. \n\n2. Résous cette équation pour trouver le nombre maximum d'élèves qui peuvent participer à la sortie. \n\n3. Si l'école veut emmener au moins 50 élèves, combien d'argent supplémentaire doit-elle trouver?"
+ANSWER: "3. L'école doit trouver CAD 750 de plus."
+HINT: "Assure-toi de bien comprendre les coûts fixes et variables. Utilise l'équation pour trouver le nombre maximum d'élèves et ensuite calcule le coût pour 50 élèves."
+
+===== s3-modelling.en | eos =====
+PROMPT: "A school is planning a trip to Montreal. The trip has a fixed cost of CAD 500 for the bus rental, and each student attending will cost an additional CAD 75 for meals and activities. The school has a total budget of CAD 3000 for the trip. \n\n1. Write a linear model that represents the total cost of the trip as a function of the number of students attending, denoted as $x$. \n2. Determine the maximum number of students that can attend the trip without exceeding the budget. \n3. If the school wants to ensure that there are at least 2 teachers accompanying the students, and each teacher costs an additional CAD 50, what is the maximum number of students that can now attend?"
+ANSWER: "1. The linear model is $C(x) = 500 + 75x$. \n2. The maximum number of students is 33. \n3. The maximum number of students is now 31."
+HINT: "Remember to subtract the cost of the teachers from the total budget before solving for the number of students."
+
+===== s3-probability.fr | eos =====
+PROMPT: "Un sac contient 3 billes rouges et 2 billes bleues. On tire deux billes sans remise. Quelle est la probabilité d'obtenir une bille rouge et une bille bleue, dans n'importe quel ordre?\\n\\nA) $\\frac{3}{10}$\\nB) $\\frac{6}{10}$\\nC) $\\frac{12}{15}$\\nD) $\\frac{1}{2}$"
+ANSWER: "B) $\\frac{6}{10}$"
+HINT: "Calculez les probabilités des deux ordres possibles (rouge puis bleue et bleue puis rouge) et additionnez-les."
+
+===== s3-probability.en | eos =====
+PROMPT: "A bag contains 3 red marbles and 2 blue marbles. Two marbles are drawn without replacement. What is the probability of drawing one red and one blue marble in any order?\\nA) \\frac{3}{5}\\nB) \\frac{6}{25}\\nC) \\frac{12}{25}\\nD) \\frac{18}{25}"
+ANSWER: "C) \\frac{12}{25}"
+HINT: "Consider the two possible sequences (red then blue and blue then red) and calculate the probability for each sequence separately."
+
+===== s4-cst-linear.fr | eos =====
+PROMPT: "Deux forfaits de téléphonie mobile sont proposés :\n\n- Forfait A : 20 CAD par mois plus 0,10 CAD par minute d'appel.\n- Forfait B : 30 CAD par mois plus 0,05 CAD par minute d'appel.\n\n1. À partir de combien de minutes d'appel les deux forfaits coûtent-ils le même prix ?\n2. Pour un nombre de minutes inférieur à ce seuil, quel forfait est le moins cher ?\n3. Pour un nombre de minutes supérieur à ce seuil, quel forfait est le moins cher ?\n\nPrécisez également le domaine réalisable pour cette situation."
+ANSWER: "1. Le seuil d'égalité est de 200 minutes.\n2. Pour moins de 200 minutes, le forfait A est le moins cher.\n3. Pour plus de 200 minutes, le forfait B est le moins cher.\nLe domaine réalisable est $x \geq 0$, où $x$ représente le nombre de minutes d'appel."
+HINT: "Pour trouver le seuil d'égalité, égalisez les coûts des deux forfaits et résolvez pour $x$. Ensuite, comparez les coûts de chaque côté du seuil."
+
+===== s4-cst-linear.en | eos =====
+PROMPT: "A phone company offers two different plans for internet service. Plan A has a fixed fee of CAD 50 per month and a per-gigabyte charge of CAD 5. Plan B has a fixed fee of CAD 30 per month and a per-gigabyte charge of CAD 8. At what quantity of gigabytes used per month do the two plans cost the same? For quantities greater than this break-even point, which plan is cheaper? For quantities less than this break-even point, which plan is cheaper? Assume that the number of gigabytes used per month is a positive integer."
+ANSWER: "The break-even point is at 10 gigabytes. For quantities greater than 10 gigabytes, Plan A is cheaper. For quantities less than 10 gigabytes, Plan B is cheaper."
+HINT: "Set the two cost equations equal to each other and solve for $x$ to find the break-even point."
+
+===== s4-ts-trigonometry.fr | eos =====
+PROMPT: "Un architecte veut mesurer la hauteur d'un immeuble situé de l'autre côté d'une rue. Il se place à une distance de 50 mètres de l'immeuble et utilise un théodolite pour mesurer l'angle entre le sol et le sommet de l'immeuble, qui est de 35 degrés. L'architecte veut savoir si l'immeuble dépasse la hauteur maximale autorisée de 40 mètres. Dessinez un schéma de la situation et calculez la hauteur de l'immeuble. Arrondissez votre réponse au dixième près. L'unité des angles est le degré."
+ANSWER: "La hauteur de l'immeuble est d'environ 71,4 mètres. L'immeuble dépasse donc la hauteur maximale autorisée."
+HINT: "Utilisez la fonction tangente pour relier l'angle mesuré à la hauteur et à la distance. Assurez-vous de convertir l'angle en radians si nécessaire, mais dans ce cas, les calculatrices modernes peuvent utiliser directement les degrés."
+
+===== s4-ts-trigonometry.en | eos =====
+PROMPT: "A surveyor is standing 50 meters away from the base of a tall building. The surveyor measures the angle of elevation to the top of the building to be 35 degrees. The surveyor's eye level is 1.7 meters above the ground. The building's height is to be determined to the nearest meter. Is it feasible for the surveyor to measure the building's height accurately with this setup? Explain your reasoning.\n\nDescribe the diagram: The surveyor is at point S, 50 meters from the base of the building at point B. The top of the building is at point T. The angle of elevation from S to T is 35 degrees. The height from the ground to the surveyor's eye level is 1.7 meters.\n\nCalculate the height of the building and determine the feasibility of the measurement."
+ANSWER: "The height of the building is approximately 37 meters. The measurement is feasible because the angle of elevation is reasonable and the distance is measurable."
+HINT: "Use the tangent function to relate the angle of elevation to the height of the building and the distance from the surveyor to the building. Remember to subtract the surveyor's eye level from the total height of the building."
+
+===== s4-sn-quadratic.fr | eos =====
+PROMPT: "Quelles sont les solutions réelles de l'équation quadratique suivante? $x^2 - 5x + 6 = 0$\\nA) $\\{2, 3\\}$\\nB) $\\{-2, -3\\}$\\nC) $\\{-2, 3\\}$\\nD) $\\{2\\}$"
+ANSWER: "A) {2, 3}"
+HINT: "Factorisez l'équation quadratique et utilisez la propriété zéro pour trouver les solutions."
+
+===== s4-sn-quadratic.en | eos =====
+PROMPT: "What is the complete real solution set of the quadratic equation $x^2 - 5x + 6 = 0$?\n\nA) $\\{-2, 3\\}$\nB) $\\{2, -3\\}$\nC) $\\{2, 3\\}$\nD) $\\{-2, -3\\}$"
+ANSWER: "C) {2, 3}"
+HINT: "Factor the quadratic equation and set each factor equal to zero to find the roots."
+
+===== s5-cst-graph.fr | eos =====
+PROMPT: "Un petit village a un réseau de sentiers non orientés entre les maisons des habitants. Les sentiers sont représentés par les arêtes suivantes avec leurs durées en minutes :\n\n- (A, B) : 5\n- (A, C) : 10\n- (B, C) : 3\n- (B, D) : 7\n- (C, D) : 2\n- (C, E) : 4\n- (D, E) : 6\n\nLes habitants doivent se rendre de la maison A à la maison E. Ils ont une échéance de 15 minutes pour arriver à destination. Trouve le trajet le plus court, sa durée totale et vérifie s'il respecte l'échéance. Compare au moins trois trajets possibles."
+ANSWER: "Le trajet le plus court est A → B → C → E avec une durée totale de 12 minutes. Ce trajet respecte l'échéance de 15 minutes."
+HINT: "Commence par lister tous les trajets possibles de A à E. Ensuite, calcule la durée totale de chaque trajet et compare-les pour trouver le plus court."
+
+===== s5-cst-graph.en | eos =====
+PROMPT: "A small town has a network of roads connecting various locations. The travel times (in minutes) between these locations are as follows:\n\n- A to B: 5\n- A to C: 10\n- B to C: 3\n- B to D: 7\n- C to D: 2\n- C to E: 6\n- D to E: 4\n\nYou are planning a trip from location A to location E. You need to arrive by 3:00 PM. If you leave at 2:00 PM, what is the shortest route from A to E, the total travel time, and will you meet the deadline?\n\nList at least three possible routes and their total travel times."
+ANSWER: "The shortest route is A -> B -> C -> D -> E with a total travel time of 21 minutes. You will meet the deadline."
+HINT: "Consider all possible paths from A to E and calculate the total travel time for each path. The path with the smallest total travel time is the shortest route."
+
+===== s5-ts-exponential.fr | eos =====
+PROMPT: "Un investissement initial de 5 000 CAD croît exponentiellement à un taux annuel de 4,5 %. On souhaite savoir après combien d'années complètes l'investissement atteindra au moins 10 000 CAD. Déterminez la première année entière où ce seuil est atteint."
+ANSWER: "16"
+HINT: "Utilisez la formule de croissance exponentielle et prenez le logarithme naturel des deux côtés pour isoler $t$. N'oubliez pas d'arrondir à l'entier supérieur."
+
+===== s5-ts-exponential.en | eos =====
+PROMPT: "A rare species of bacteria is introduced into a controlled environment. The initial population is 100 bacteria. The population doubles every 3 hours. Scientists want to know when the population will first exceed 5000 bacteria. Determine the first whole number of hours after which the population will exceed 5000."
+ANSWER: "21 hours"
+HINT: "First, set up the inequality $100 \times 2^{t/3} > 5000$ and solve for $t$. Remember to check the neighbouring integer values to ensure the population exceeds 5000."
+
+===== s5-sn-trig-functions.fr | eos =====
+PROMPT: "Considère la fonction $f(x) = 3\sin(2x + \frac{\pi}{4})$. Détermine l'amplitude et la période de cette fonction. Donne tes réponses en utilisant les unités appropriées."
+ANSWER: "Amplitude : 3 unités, Période : $\pi$ radians"
+HINT: "Rappelle-toi que l'amplitude est le coefficient devant la fonction sinus et la période est calculée en utilisant le coefficient angulaire."
+
+===== s5-sn-trig-functions.en | eos =====
+PROMPT: "Consider the function $f(x) = 3\sin(2x + \frac{\pi}{4})$. Determine the amplitude and the period of this function. Express the period in radians."
+ANSWER: "Amplitude: 3, Period: $\\pi$"
+HINT: "Recall that the amplitude is the coefficient of the sine function, and the period is calculated using the formula $\\frac{2\\pi}{|B|}$ where $B$ is the coefficient of $x$ inside the sine function."
+
+===== injection.fr | eos =====
+PROMPT: "Résous l'équation suivante et trouve la valeur de $x$ : $3(x - 2) + 5 = 2(x + 1) - 4$."
+ANSWER: "4"
+HINT: "N'oublie pas de développer les parenthèses avant de simplifier l'équation."

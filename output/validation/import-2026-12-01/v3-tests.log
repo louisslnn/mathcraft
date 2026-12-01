@@ -1,0 +1,46 @@
+test_bad_internal_json_is_not_repaired (test_v3.AssemblyTests.test_bad_internal_json_is_not_repaired) ... ok
+test_fence_is_only_outer_complete_wrapper (test_v3.AssemblyTests.test_fence_is_only_outer_complete_wrapper) ... ok
+test_incomplete_never_passes (test_v3.AssemblyTests.test_incomplete_never_passes) ... ok
+test_invalid_options (test_v3.AssemblyTests.test_invalid_options) ... ok
+test_metadata_is_owned_by_application (test_v3.AssemblyTests.test_metadata_is_owned_by_application) ... ok
+test_missing_empty_duplicate_nonfinite_wrong_types (test_v3.AssemblyTests.test_missing_empty_duplicate_nonfinite_wrong_types) ... ok
+test_multiple_choice_labels (test_v3.AssemblyTests.test_multiple_choice_labels) ... ok
+test_real_linear_check_and_wrong_answer (test_v3.AssemblyTests.test_real_linear_check_and_wrong_answer) ... ok
+test_rejects_model_metadata_and_verification_expression (test_v3.AssemblyTests.test_rejects_model_metadata_and_verification_expression) ... ok
+test_unsafe_or_unsupported_equations_not_evaluated (test_v3.AssemblyTests.test_unsafe_or_unsupported_equations_not_evaluated) ... ok
+test_closed_reasoning_cannot_be_stripped_into_final_candidate (test_v3.ClosedThinkingLeakTests.test_closed_reasoning_cannot_be_stripped_into_final_candidate) ... ok
+test_non_thinking_does_not_require_thinking_boundary (test_v3.ExtractionTests.test_non_thinking_does_not_require_thinking_boundary) ... ok
+test_non_thinking_leak_rejected (test_v3.ExtractionTests.test_non_thinking_leak_rejected) ... ok
+test_display_options_do_not_use_legacy_first_line_duplicate_check (test_v3.MultilineChoiceTests.test_display_options_do_not_use_legacy_first_line_duplicate_check) ... ok
+test_supported_answer_must_match_selected_option (test_v3.MultilineChoiceTests.test_supported_answer_must_match_selected_option) ... ok
+test_manifest_has_descriptive_latency_and_no_acceptance_thresholds (test_v3.ObservationalProtocolTests.test_manifest_has_descriptive_latency_and_no_acceptance_thresholds) ... ok
+test_all_pinned_tokenizers_accept_a_and_c_input_limits (test_v3.OptionalInferenceSmokeTests.test_all_pinned_tokenizers_accept_a_and_c_input_limits) ... skipped 'Pinned local tokenizers unavailable'
+test_real_cpu_sampling_is_reproducible_without_thinking_boundary (test_v3.OptionalInferenceSmokeTests.test_real_cpu_sampling_is_reproducible_without_thinking_boundary) ... W1201 12:55:29.482000 29951 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+ok
+test_a_preserves_exact_messages_profile_limits_seed (test_v3.ProtocolTests.test_a_preserves_exact_messages_profile_limits_seed) ... ok
+test_c_d_have_identical_prompts (test_v3.ProtocolTests.test_c_d_have_identical_prompts) ... ok
+test_confirmation_seeds_and_probe_denominators (test_v3.ProtocolTests.test_confirmation_seeds_and_probe_denominators) ... ok
+test_d_pair_has_identical_prompts_and_profiles (test_v3.ProtocolTests.test_d_pair_has_identical_prompts_and_profiles) ... ok
+test_no_requirement_to_generate_metadata (test_v3.ProtocolTests.test_no_requirement_to_generate_metadata) ... ok
+test_only_thinking_changes (test_v3.ProtocolTests.test_only_thinking_changes) ... ok
+test_resume_rejects_mutated_identity_and_duplicates (test_v3.ProtocolTests.test_resume_rejects_mutated_identity_and_duplicates) ... ok
+test_source_fingerprint_does_not_modify_v2 (test_v3.ProtocolTests.test_source_fingerprint_does_not_modify_v2) ... ok
+test_missing_latency_is_reported_and_math_failure_blocks_usability (test_v3.ReportingTests.test_missing_latency_is_reported_and_math_failure_blocks_usability) ... ok
+test_export_rejects_forged_record_hash (test_v3.ReviewIntegrityTests.test_export_rejects_forged_record_hash) ... ok
+test_prepared_bank_refuses_unreviewed_content (test_v3.ReviewIntegrityTests.test_prepared_bank_refuses_unreviewed_content) ... ok
+test_interrupted_start_is_preserved_as_failure (test_v3.RunnerIntegrationTests.test_interrupted_start_is_preserved_as_failure) ... ok
+test_resume_and_failed_attempt_are_not_regenerated (test_v3.RunnerIntegrationTests.test_resume_and_failed_attempt_are_not_regenerated) ... {"id": "s1-fractions.fr", "base_seed": 551, "status": "ok", "finish_reason": "eos", "end_to_end_seconds": 0.013919166987761855, "validated_output": true}
+{"id": "s1-fractions.en", "base_seed": 551, "status": "error", "finish_reason": null, "end_to_end_seconds": 0.00019670790061354637, "validated_output": false}
+ok
+test_slurm_guard_before_files_or_weights (test_v3.RunnerIntegrationTests.test_slurm_guard_before_files_or_weights) ... ok
+test_client_input_guard_prevents_submission (test_v3.ServerRequestTests.test_client_input_guard_prevents_submission) ... ok
+test_schema_is_only_request_change_between_d_arms (test_v3.ServerRequestTests.test_schema_is_only_request_change_between_d_arms) ... ok
+test_external_servers_rejected_before_network (test_v3.ServingAndReviewTests.test_external_servers_rejected_before_network) ... ok
+test_p95_is_interpolated (test_v3.ServingAndReviewTests.test_p95_is_interpolated) ... ok
+test_unreviewed_or_partial_never_usable (test_v3.ServingAndReviewTests.test_unreviewed_or_partial_never_usable) ... ok
+test_unverified_serving_fails_closed (test_v3.ServingAndReviewTests.test_unverified_serving_fails_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 559.307s
+
+OK (skipped=1)

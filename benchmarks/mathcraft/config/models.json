@@ -1,0 +1,9 @@
+{
+  "verified_on": "2026-11-22",
+  "models": [
+    {"key": "qwen-math-7b", "repo": "Qwen/Qwen2.5-Math-7B-Instruct", "revision": "ef9926d75ab1d54532f6a30dd5e760355eb9aa4d", "loader": "qwen2", "gpus": 1, "cpus": 6, "ram_gb": 64, "context": 4096},
+    {"key": "qwen-9b", "repo": "Qwen/Qwen3.5-9B", "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a", "loader": "qwen35", "gpus": 1, "cpus": 6, "ram_gb": 64, "context": 262144},
+    {"key": "qwen-27b", "repo": "Qwen/Qwen3.5-27B", "revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9", "loader": "qwen35", "gpus": 2, "cpus": 12, "ram_gb": 128, "context": 262144},
+    {"key": "mistral-24b", "repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506", "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43", "loader": "mistral3", "gpus": 2, "cpus": 12, "ram_gb": 128, "context": 131072}
+  ]
+}

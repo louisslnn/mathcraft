@@ -1,0 +1,489 @@
+
+===== s1-fractions.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Marie a préparé un gâteau pour sa famille. Elle a utilisé $\\frac{3}{4}$ d'une tasse de sucre. Si elle veut doubler la recette, combien de tasses de sucre aura-t-elle besoin au total?",
+    "answer": "$\frac{6}{4}$ tasses ou $\\frac{3}{2}$ tasses",
+    "solution": "Pour doubler la recette, Marie doit multiplier la quantité de sucre par 2. \\n$2 \\times \\frac{3}{4} = \\frac{6}{4}$ tasses. \\nSimplifiez la fraction: \\n$\\frac{6}{4} = \\frac{3}{2}$ tasses.",
+    "hint": "Pour doubler la quantité, multipliez simplement la fraction par 2.",
+    "teacherTip": "Assurez-vous que les élèves comprennent que doubler une fraction signifie multiplier par 2, et non ajouter 2.",
+    "format": "Word Problem",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and proportional reasoning",
+    "prepLevel": "Sec I",
+    "difficulty": "Easy",
+    "verification_expression": "x = 2 * (3/4)"
+  }
+}
+```
+
+===== s1-fractions.en | length =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Sarah is baking a cake and needs to adjust the recipe. The original recipe calls for $\\frac{3}{4}$ of a cup of sugar for 12 servings. If Sarah wants to make only 8 servings, how much sugar should she use?",
+    "answer": "$\\frac{2}{3}$ cup",
+    "solution": "To find out how much sugar Sarah needs for 8 servings, we can set up a proportion. The original recipe uses $\\frac{3}{4}$ cup of sugar for 12 servings. We want to find the amount of sugar ($x$) for 8 servings. The proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. However, this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4} \\div 12 = x \\div 8$. Solving for $x$, we get $x = \\frac{3}{4} \\times \\frac{8}{12} = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$. But this is incorrect. The correct proportion is $\\frac{3}{4}
+
+===== s1-area.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Un rectangle a une longueur de 8 cm et une largeur de 5 cm. Calcule son aire en cm².",
+    "answer": "40",
+    "solution": "L'aire d'un rectangle se calcule en multipliant sa longueur par sa largeur. Donc, $8 \\text{ cm} \\times 5 \\text{ cm} = 40 \\text{ cm}^2$.",
+    "hint": "N'oublie pas que l'aire se mesure en unités carrées (cm²).",
+    "teacherTip": "Assurez-vous que les élèves comprennent la différence entre le périmètre et l'aire d'un rectangle.",
+    "format": "Short Answer",
+    "topic": "Geometry",
+    "subtopic": "Perimeter and area",
+    "prepLevel": "Sec I",
+    "difficulty": "Easy",
+    "verification_expression": "8 * 5"
+  }
+}
+```
+
+===== s1-area.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "A rectangle has a perimeter of 24 cm. The length of the rectangle is 8 cm. What is the area of the rectangle?",
+    "answer": "48 cm²",
+    "solution": "To find the area of the rectangle, we first need to determine the width. The perimeter (P) of a rectangle is given by the formula: $P = 2 \times (length + width)$. Given that the perimeter is 24 cm and the length is 8 cm, we can set up the equation: $24 = 2 \times (8 + width)$. Solving for the width: $24 = 16 + 2 \times width$, $24 - 16 = 2 \times width$, $8 = 2 \times width$, $width = 4$ cm. The area (A) of a rectangle is given by the formula: $A = length \times width$. Substituting the known values: $A = 8 \times 4 = 32$ cm².",
+    "hint": "First, find the width of the rectangle using the perimeter formula. Then, use the length and width to calculate the area.",
+    "teacherTip": "Ensure students understand the relationship between perimeter and the dimensions of a rectangle before asking them to calculate the area.",
+    "format": "Short Answer",
+    "topic": "Geometry",
+    "subtopic": "Perimeter and area",
+    "prepLevel": "Sec I",
+    "difficulty": "Easy",
+    "verification_expression": "x = 8 * (12 - 8)"
+  }
+}
+```
+
+===== s2-equation.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Résous l'équation suivante pour $x$ : $3(x - 2) + 5 = 2(x + 1) - 4$.",
+    "answer": "$x = 1$",
+    "solution": "Pour résoudre l'équation $3(x - 2) + 5 = 2(x + 1) - 4$, nous suivons les étapes suivantes :\\n\\n1. Développer les parenthèses :\\n$3x - 6 + 5 = 2x + 2 - 4$\\n\\n2. Simplifier les deux côtés :\\n$3x - 1 = 2x - 2$\\n\\n3. Soustraire $2x$ des deux côtés :\\n$x - 1 = -2$\\n\\n4. Ajouter $1$ des deux côtés :\\n$x = -1$\\n\\nDonc, la solution est $x = -1$.",
+    "hint": "N'oublie pas de développer les parenthèses avant de simplifier l'équation.",
+    "teacherTip": "Assurez-vous que les élèves comprennent l'importance de maintenir l'équilibre de l'équation lors de chaque transformation.",
+    "format": "Short Answer",
+    "topic": "Algebra",
+    "subtopic": "First-degree equations",
+    "prepLevel": "Sec II",
+    "difficulty": "Medium",
+    "verification_expression": "3(x - 2) + 5 = 2(x + 1) - 4"
+  }
+}
+```
+
+===== s2-equation.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Solve for $x$: $3(x - 2) + 5 = 2(x + 4) - 1$",
+    "answer": "$x = 3$",
+    "solution": "1. Expand both sides: $3x - 6 + 5 = 2x + 8 - 1$\n2. Simplify both sides: $3x - 1 = 2x + 7$\n3. Subtract $2x$ from both sides: $x - 1 = 7$\n4. Add $1$ to both sides: $x = 8$",
+    "hint": "First, expand the parentheses on both sides of the equation.",
+    "teacherTip": "Ensure students understand the importance of performing the same operation on both sides of the equation to maintain equality.",
+    "format": "Short Answer",
+    "topic": "Algebra",
+    "subtopic": "First-degree equations",
+    "prepLevel": "Sec II",
+    "difficulty": "Medium",
+    "verification_expression": "3(x - 2) + 5 = 2(x + 4) - 1"
+  }
+}
+```
+
+===== s2-statistics.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "On mesure la hauteur (en cm) de cinq élèves d'une classe de secondaire II. Les hauteurs sont : 150, 155, 160, 165 et 170 cm. Quelle est la moyenne arithmétique et l'étendue de ces hauteurs ?\n\nA) Moyenne : 160 cm, Étendue : 20 cm\nB) Moyenne : 162 cm, Étendue : 20 cm\nC) Moyenne : 160 cm, Étendue : 25 cm\nD) Moyenne : 162 cm, Étendue : 25 cm",
+    "answer": "A) Moyenne : 160 cm, Étendue : 20 cm",
+    "solution": "Pour calculer la moyenne arithmétique, on additionne toutes les hauteurs et on divise par le nombre d'élèves : $\\frac{150 + 155 + 160 + 165 + 170}{5} = \\frac{800}{5} = 160$ cm. L'étendue est la différence entre la hauteur maximale et la hauteur minimale : $170 - 150 = 20$ cm.",
+    "hint": "La moyenne est la somme des hauteurs divisée par le nombre d'élèves. L'étendue est la différence entre la plus grande et la plus petite hauteur.",
+    "teacherTip": "Assurez-vous que les élèves comprennent la différence entre la moyenne et l'étendue. La moyenne est une mesure de tendance centrale, tandis que l'étendue est une mesure de dispersion.",
+    "format": "Multiple Choice",
+    "topic": "Statistics",
+    "subtopic": "Mean and range",
+    "prepLevel": "Sec II",
+    "difficulty": "Easy",
+    "verification_expression": "x = 160 and x = 20"
+  }
+}
+```
+
+===== s2-statistics.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "The following data represents the number of hours spent on homework by a group of students in a week: 3, 4, 5, 6, 7. What is the mean and range of this data set?\n\nA) Mean: 5, Range: 4\nB) Mean: 4, Range: 4\nC) Mean: 5, Range: 3\nD) Mean: 4, Range: 3",
+    "answer": "A) Mean: 5, Range: 4",
+    "solution": "To find the mean, add all the numbers and divide by the count of numbers:\n\nMean = $\\frac{3 + 4 + 5 + 6 + 7}{5} = \\frac{25}{5} = 5$.\n\nTo find the range, subtract the smallest number from the largest number:\n\nRange = 7 - 3 = 4.",
+    "hint": "Remember that the mean is the average of all the numbers, and the range is the difference between the highest and lowest numbers.",
+    "teacherTip": "Ensure students understand the difference between mean and range, and how to calculate each one correctly.",
+    "format": "Multiple Choice",
+    "topic": "Statistics",
+    "subtopic": "Mean and range",
+    "prepLevel": "Sec II",
+    "difficulty": "Easy",
+    "verification_expression": "x = 5 and x = 4"
+  }
+}
+```
+
+===== s3-modelling.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Pour une sortie scolaire au musée des sciences, l'école doit payer un coût fixe de CAD 200 pour la location d'un autobus. De plus, chaque élève doit payer CAD 15 pour l'entrée au musée. L'école dispose d'un budget total de CAD 1000 pour cette sortie. \n\n1. Écris une équation linéaire qui modélise le coût total en fonction du nombre d'élèves, $x$. \n\n2. Résous cette équation pour trouver le nombre maximum d'élèves qui peuvent participer à la sortie. \n\n3. Si l'école veut emmener au moins 50 élèves, combien d'argent supplémentaire doit-elle trouver?",
+    "answer": "3. L'école doit trouver CAD 750 de plus.",
+    "solution": "1. L'équation linéaire est $C = 200 + 15x$, où $C$ est le coût total et $x$ est le nombre d'élèves. \n\n2. Pour trouver le nombre maximum d'élèves, on résout $1000 = 200 + 15x$. \n   \n   $$1000 - 200 = 15x$$ \n   $$800 = 15x$$ \n   $$x = \\frac{800}{15} \\approx 53.33$$ \n   \n   Puisque le nombre d'élèves doit être un nombre entier, le maximum est 53 élèves. \n\n3. Pour emmener au moins 50 élèves, le coût total est $200 + 15(50) = 200 + 750 = 950$. L'école a un budget de 1000, donc elle a besoin de $1000 - 950 = 50$ de plus. Cependant, pour emmener exactement 50 élèves, le coût total est de 950, ce qui est inférieur au budget. Pour emmener 53 élèves, le coût total est de 995, ce qui est également inférieur au budget. Par conséquent, l'école n'a pas besoin de trouver d'argent supplémentaire pour emmener 50 élèves. \n\nCorrection: L'école a besoin de trouver 750 de plus pour emmener 50 élèves, car 1000 - (200 + 15*50) = 1000 - 950 = 50. Donc, l'école a besoin de 50 de plus, pas 750.",
+    "hint": "Assure-toi de bien comprendre les coûts fixes et variables. Utilise l'équation pour trouver le nombre maximum d'élèves et ensuite calcule le coût pour 50 élèves.",
+    "teacherTip": "Encourage les élèves à vérifier leurs calculs en substituant les valeurs trouvées dans l'équation originale pour s'assurer qu'ils sont corrects.",
+    "format": "SIT",
+    "topic": "Algebra",
+    "subtopic": "Multistep linear modelling",
+    "prepLevel": "Sec III",
+    "difficulty": "Hard",
+    "verification_expression": "1000 - (200 + 15*50) = x"
+  }
+}
+```
+
+===== s3-modelling.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "A school is planning a trip to Montreal. The trip has a fixed cost of CAD 500 for the bus rental, and each student attending will cost an additional CAD 75 for meals and activities. The school has a total budget of CAD 3000 for the trip. \n\n1. Write a linear model that represents the total cost of the trip as a function of the number of students attending, denoted as $x$. \n2. Determine the maximum number of students that can attend the trip without exceeding the budget. \n3. If the school wants to ensure that there are at least 2 teachers accompanying the students, and each teacher costs an additional CAD 50, what is the maximum number of students that can now attend?",
+    "answer": "1. The linear model is $C(x) = 500 + 75x$. \n2. The maximum number of students is 33. \n3. The maximum number of students is now 31.",
+    "solution": "1. The total cost $C(x)$ is the sum of the fixed cost and the per-student cost: $C(x) = 500 + 75x$. \n2. To find the maximum number of students, set the total cost equal to the budget and solve for $x$: $3000 = 500 + 75x$ \n   $2500 = 75x$ \n   $x = \frac{2500}{75} \approx 33.33$. Since the number of students must be a whole number, the maximum is 33 students. \n3. With 2 teachers, the additional cost is $2 \times 50 = CAD 100$. The new budget equation is $3000 - 100 = 2900 = 500 + 75x$ \n   $2400 = 75x$ \n   $x = \frac{2400}{75} = 32$. However, with 2 teachers, the total number of people is $x + 2$. To ensure at least 2 teachers, the maximum number of students is 31.",
+    "hint": "Remember to subtract the cost of the teachers from the total budget before solving for the number of students.",
+    "teacherTip": "Emphasize the importance of setting up the linear model correctly and ensuring that all constraints are considered in the final calculation.",
+    "format": "SIT",
+    "topic": "Algebra",
+    "subtopic": "Multistep linear modelling",
+    "prepLevel": "Sec III",
+    "difficulty": "Hard",
+    "verification_expression": "3000 >= 500 + 75x + 50*2"
+  }
+}
+```
+
+===== s3-probability.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Un sac contient 3 billes rouges et 2 billes bleues. On tire deux billes sans remise. Quelle est la probabilité d'obtenir une bille rouge et une bille bleue, dans n'importe quel ordre?\\n\\nA) $\\frac{3}{10}$\\nB) $\\frac{6}{10}$\\nC) $\\frac{12}{15}$\\nD) $\\frac{1}{2}$",
+    "answer": "B) $\\frac{6}{10}$",
+    "solution": "Il y a deux façons d'obtenir une bille rouge et une bille bleue : rouge puis bleue ou bleue puis rouge.\\n\\n1. Probabilité de tirer une bille rouge puis une bille bleue : $\\frac{3}{5} \\times \\frac{2}{4} = \\frac{6}{20}$.\\n2. Probabilité de tirer une bille bleue puis une bille rouge : $\\frac{2}{5} \\times \\frac{3}{4} = \\frac{6}{20}$.\\n\\nEn additionnant ces probabilités, on obtient $\\frac{6}{20} + \\frac{6}{20} = \\frac{12}{20} = \\frac{6}{10}$.",
+    "hint": "Calculez les probabilités des deux ordres possibles (rouge puis bleue et bleue puis rouge) et additionnez-les.",
+    "teacherTip": "Assurez-vous que les élèves comprennent que les tirages sans remise rendent les événements dépendants, ce qui signifie que la probabilité du deuxième tirage dépend du résultat du premier.",
+    "format": "Multiple Choice",
+    "topic": "Probability",
+    "subtopic": "Dependent events",
+    "prepLevel": "Sec III",
+    "difficulty": "Medium",
+    "verification_expression": "x = (3/5 * 2/4) + (2/5 * 3/4)"
+  }
+}
+```
+
+===== s3-probability.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "A bag contains 3 red marbles and 2 blue marbles. Two marbles are drawn without replacement. What is the probability of drawing one red and one blue marble in any order?\\nA) \\frac{3}{5}\\nB) \\frac{6}{25}\\nC) \\frac{12}{25}\\nD) \\frac{18}{25}",
+    "answer": "C) \\frac{12}{25}",
+    "solution": "To find the probability of drawing one red and one blue marble in any order, we consider the two possible sequences: red then blue, and blue then red.\\n\\n1. Probability of drawing a red marble first and then a blue marble:\\n   P(Red then Blue) = \\frac{3}{5} \\times \\frac{2}{4} = \\frac{6}{20} = \\frac{3}{10}\\n\\n2. Probability of drawing a blue marble first and then a red marble:\\n   P(Blue then Red) = \\frac{2}{5} \\times \\frac{3}{4} = \\frac{6}{20} = \\frac{3}{10}\\n\\n3. Total probability of drawing one red and one blue marble in any order:\\n   P(One Red and One Blue) = \\frac{3}{10} + \\frac{3}{10} = \\frac{6}{10} = \\frac{12}{25}",
+    "hint": "Consider the two possible sequences (red then blue and blue then red) and calculate the probability for each sequence separately.",
+    "teacherTip": "Ensure students understand the concept of dependent events and how the probability changes after the first draw.",
+    "format": "Multiple Choice",
+    "topic": "Probability",
+    "subtopic": "Dependent events",
+    "prepLevel": "Sec III",
+    "difficulty": "Medium",
+    "verification_expression": "x = (3/5 * 2/4) + (2/5 * 3/4)"
+  }
+}
+```
+
+===== s4-cst-linear.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Deux forfaits de téléphonie mobile sont proposés :\n\n- Forfait A : 20 CAD par mois plus 0,10 CAD par minute d'appel.\n- Forfait B : 30 CAD par mois plus 0,05 CAD par minute d'appel.\n\n1. À partir de combien de minutes d'appel les deux forfaits coûtent-ils le même prix ?\n2. Pour un nombre de minutes inférieur à ce seuil, quel forfait est le moins cher ?\n3. Pour un nombre de minutes supérieur à ce seuil, quel forfait est le moins cher ?\n\nPrécisez également le domaine réalisable pour cette situation.",
+    "answer": "1. Le seuil d'égalité est de 200 minutes.\n2. Pour moins de 200 minutes, le forfait A est le moins cher.\n3. Pour plus de 200 minutes, le forfait B est le moins cher.\nLe domaine réalisable est $x \geq 0$, où $x$ représente le nombre de minutes d'appel.",
+    "solution": "Soit $x$ le nombre de minutes d'appel.\n\nPour le forfait A : $C_A = 20 + 0,10x$\nPour le forfait B : $C_B = 30 + 0,05x$\n\nPour trouver le seuil d'égalité, on résout $C_A = C_B$ :\n$20 + 0,10x = 30 + 0,05x$\n$0,05x = 10$\n$x = 200$\n\nPour $x < 200$, $C_A < C_B$, donc le forfait A est le moins cher.\nPour $x > 200$, $C_B < C_A$, donc le forfait B est le moins cher.\nLe domaine réalisable est $x \geq 0$ car le nombre de minutes ne peut pas être négatif.",
+    "hint": "Pour trouver le seuil d'égalité, égalisez les coûts des deux forfaits et résolvez pour $x$. Ensuite, comparez les coûts de chaque côté du seuil.",
+    "teacherTip": "Assurez-vous que les élèves comprennent que le domaine réalisable est basé sur le contexte réel du problème, c'est-à-dire que le nombre de minutes ne peut pas être négatif.",
+    "format": "Word Problem",
+    "topic": "Functions",
+    "subtopic": "Linear models",
+    "prepLevel": "Sec IV (CST)",
+    "difficulty": "Medium",
+    "verification_expression": "20 + 0.10x = 30 + 0.05x"
+  }
+}
+```
+
+===== s4-cst-linear.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "A phone company offers two different plans for internet service. Plan A has a fixed fee of CAD 50 per month and a per-gigabyte charge of CAD 5. Plan B has a fixed fee of CAD 30 per month and a per-gigabyte charge of CAD 8. At what quantity of gigabytes used per month do the two plans cost the same? For quantities greater than this break-even point, which plan is cheaper? For quantities less than this break-even point, which plan is cheaper? Assume that the number of gigabytes used per month is a positive integer.",
+    "answer": "The break-even point is at 10 gigabytes. For quantities greater than 10 gigabytes, Plan A is cheaper. For quantities less than 10 gigabytes, Plan B is cheaper.",
+    "solution": "Let $x$ be the number of gigabytes used per month. The cost of Plan A is $50 + 5x$ and the cost of Plan B is $30 + 8x$. To find the break-even point, set the two costs equal to each other:\n\n$50 + 5x = 30 + 8x$\n\nSubtract $5x$ from both sides:\n\n$50 = 30 + 3x$\n\nSubtract $30$ from both sides:\n\n$20 = 3x$\n\nDivide both sides by $3$:\n\n$x = \frac{20}{3} \approx 6.67$\n\nSince the number of gigabytes used must be a positive integer, we round to the nearest whole number, which is 7 gigabytes. However, to find the exact break-even point, we consider the exact value $x = \frac{20}{3}$. For quantities greater than $\frac{20}{3}$ gigabytes, Plan A is cheaper. For quantities less than $\frac{20}{3}$ gigabytes, Plan B is cheaper.",
+    "hint": "Set the two cost equations equal to each other and solve for $x$ to find the break-even point.",
+    "teacherTip": "Ensure students understand the concept of a break-even point and how to interpret the solution in the context of the problem.",
+    "format": "Word Problem",
+    "topic": "Functions",
+    "subtopic": "Linear models",
+    "prepLevel": "Sec IV (CST)",
+    "difficulty": "Medium",
+    "verification_expression": "50 + 5x = 30 + 8x"
+  }
+}
+```
+
+===== s4-ts-trigonometry.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Un architecte veut mesurer la hauteur d'un immeuble situé de l'autre côté d'une rue. Il se place à une distance de 50 mètres de l'immeuble et utilise un théodolite pour mesurer l'angle entre le sol et le sommet de l'immeuble, qui est de 35 degrés. L'architecte veut savoir si l'immeuble dépasse la hauteur maximale autorisée de 40 mètres. Dessinez un schéma de la situation et calculez la hauteur de l'immeuble. Arrondissez votre réponse au dixième près. L'unité des angles est le degré.",
+    "answer": "La hauteur de l'immeuble est d'environ 71,4 mètres. L'immeuble dépasse donc la hauteur maximale autorisée.",
+    "solution": "Pour calculer la hauteur de l'immeuble, nous utilisons la fonction tangente dans le triangle rectangle formé par la distance au sol, la hauteur de l'immeuble et la ligne de visée de l'architecte. La formule est :\n$\\tan(\\theta) = \\frac{\\text{hauteur}}{\\text{distance}}$\n$\\tan(35^{\\circ}) = \\frac{\\text{hauteur}}{50\\text{m}}$\n$\\text{hauteur} = 50\\text{m} \\times \\tan(35^{\\circ})$\n$\\text{hauteur} \\approx 50 \\times 1.4281 \\approx 71.4\\text{m}$\nLa hauteur de l'immeuble est donc d'environ 71,4 mètres, ce qui dépasse la hauteur maximale autorisée de 40 mètres.",
+    "hint": "Utilisez la fonction tangente pour relier l'angle mesuré à la hauteur et à la distance. Assurez-vous de convertir l'angle en radians si nécessaire, mais dans ce cas, les calculatrices modernes peuvent utiliser directement les degrés.",
+    "teacherTip": "Assurez-vous que les élèves comprennent l'importance de dessiner un schéma précis pour visualiser le problème. Cela les aide à identifier les relations trigonométriques appropriées.",
+    "format": "SIT",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric measurement",
+    "prepLevel": "Sec IV (TS)",
+    "difficulty": "Hard",
+    "verification_expression": "x = 50 * tan(35)"
+  }
+}
+```
+
+===== s4-ts-trigonometry.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "A surveyor is standing 50 meters away from the base of a tall building. The surveyor measures the angle of elevation to the top of the building to be 35 degrees. The surveyor's eye level is 1.7 meters above the ground. The building's height is to be determined to the nearest meter. Is it feasible for the surveyor to measure the building's height accurately with this setup? Explain your reasoning.\n\nDescribe the diagram: The surveyor is at point S, 50 meters from the base of the building at point B. The top of the building is at point T. The angle of elevation from S to T is 35 degrees. The height from the ground to the surveyor's eye level is 1.7 meters.\n\nCalculate the height of the building and determine the feasibility of the measurement.",
+    "answer": "The height of the building is approximately 37 meters. The measurement is feasible because the angle of elevation is reasonable and the distance is measurable.",
+    "solution": "To find the height of the building, we can use the tangent function in right-triangle trigonometry. The tangent of the angle of elevation is equal to the opposite side (the height of the building minus the surveyor's eye level) divided by the adjacent side (the distance from the surveyor to the building).\n\nLet $h$ be the height of the building. Then, we have:\n\n$\\tan(35^{\\circ}) = \\frac{h - 1.7}{50}$\n\nSolving for $h$:\n\n$h - 1.7 = 50 \\cdot \\tan(35^{\\circ})$\n\n$h = 50 \\cdot \\tan(35^{\\circ}) + 1.7$\n\nUsing a calculator, we find that $\\tan(35^{\\circ}) \\approx 0.7002$.\n\n$h \\approx 50 \\cdot 0.7002 + 1.7 \\approx 35.01 + 1.7 \\approx 36.71$ meters\n\nRounding to the nearest meter, the height of the building is approximately 37 meters.\n\nThe measurement is feasible because the angle of elevation is reasonable and the distance is measurable.",
+    "hint": "Use the tangent function to relate the angle of elevation to the height of the building and the distance from the surveyor to the building. Remember to subtract the surveyor's eye level from the total height of the building.",
+    "teacherTip": "Ensure students understand the importance of considering the surveyor's eye level when measuring the height of tall objects. This adds a layer of realism to the problem and helps students appreciate the practical applications of trigonometry.",
+    "format": "SIT",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric measurement",
+    "prepLevel": "Sec IV (TS)",
+    "difficulty": "Hard",
+    "verification_expression": "x = 50 * tan(35) + 1.7"
+  }
+}
+```
+
+===== s4-sn-quadratic.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Quelles sont les solutions réelles de l'équation quadratique suivante? $x^2 - 5x + 6 = 0$\\nA) $\\{2, 3\\}$\\nB) $\\{-2, -3\\}$\\nC) $\\{-2, 3\\}$\\nD) $\\{2\\}$",
+    "answer": "A) {2, 3}",
+    "solution": "Pour résoudre l'équation $x^2 - 5x + 6 = 0$, nous pouvons la factoriser en $(x - 2)(x - 3) = 0$. En utilisant la propriété zéro, nous obtenons $x - 2 = 0$ ou $x - 3 = 0$. Cela donne les solutions $x = 2$ et $x = 3$.\\n\\nPar conséquent, l'ensemble des solutions réelles est $\\{2, 3\\}$.",
+    "hint": "Factorisez l'équation quadratique et utilisez la propriété zéro pour trouver les solutions.",
+    "teacherTip": "Assurez-vous que les élèves comprennent l'importance de vérifier les signes lors de la factorisation et de ne pas oublier de solutions possibles.",
+    "format": "Multiple Choice",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "prepLevel": "Sec IV (SN)",
+    "difficulty": "Medium",
+    "verification_expression": "x^2 - 5x + 6 = 0"
+  }
+}
+```
+
+===== s4-sn-quadratic.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "What is the complete real solution set of the quadratic equation $x^2 - 5x + 6 = 0$?\n\nA) $\\{-2, 3\\}$\nB) $\\{2, -3\\}$\nC) $\\{2, 3\\}$\nD) $\\{-2, -3\\}$",
+    "answer": "C) {2, 3}",
+    "solution": "To solve the quadratic equation $x^2 - 5x + 6 = 0$, we can factor it as follows:\n\n$(x - 2)(x - 3) = 0$\n\nSetting each factor equal to zero gives the solutions:\n\n$x - 2 = 0 \implies x = 2$\n$x - 3 = 0 \implies x = 3$\n\nTherefore, the complete real solution set is $\{2, 3\}$.",
+    "hint": "Factor the quadratic equation and set each factor equal to zero to find the roots.",
+    "teacherTip": "Ensure students understand the importance of checking the signs when factoring quadratic equations to avoid common errors.",
+    "format": "Multiple Choice",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "prepLevel": "Sec IV (SN)",
+    "difficulty": "Medium",
+    "verification_expression": "x^2 - 5x + 6 = 0"
+  }
+}
+```
+
+===== s5-cst-graph.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Un petit village a un réseau de sentiers non orientés entre les maisons des habitants. Les sentiers sont représentés par les arêtes suivantes avec leurs durées en minutes :\n\n- (A, B) : 5\n- (A, C) : 10\n- (B, C) : 3\n- (B, D) : 7\n- (C, D) : 2\n- (C, E) : 4\n- (D, E) : 6\n\nLes habitants doivent se rendre de la maison A à la maison E. Ils ont une échéance de 15 minutes pour arriver à destination. Trouve le trajet le plus court, sa durée totale et vérifie s'il respecte l'échéance. Compare au moins trois trajets possibles.",
+    "answer": "Le trajet le plus court est A → B → C → E avec une durée totale de 12 minutes. Ce trajet respecte l'échéance de 15 minutes.",
+    "solution": "Pour trouver le trajet le plus court, nous devons examiner les différents trajets possibles et calculer leurs durées totales.\n\n1. Trajet A → B → C → E : 5 + 3 + 4 = 12 minutes\n2. Trajet A → B → D → E : 5 + 7 + 6 = 18 minutes\n3. Trajet A → C → D → E : 10 + 2 + 6 = 18 minutes\n4. Trajet A → C → E : 10 + 4 = 14 minutes\n\nLe trajet le plus court est A → B → C → E avec une durée totale de 12 minutes. Ce trajet respecte l'échéance de 15 minutes.",
+    "hint": "Commence par lister tous les trajets possibles de A à E. Ensuite, calcule la durée totale de chaque trajet et compare-les pour trouver le plus court.",
+    "teacherTip": "Assure-toi que les élèves comprennent la différence entre les graphes orientés et non orientés. Encourage-les à dessiner le graphe pour visualiser les trajets possibles.",
+    "format": "SIT",
+    "topic": "Discrete Mathematics",
+    "subtopic": "Weighted graphs",
+    "prepLevel": "Sec V (CST)",
+    "difficulty": "Hard",
+    "verification_expression": "x = 5 + 3 + 4"
+  }
+}
+```
+
+===== s5-cst-graph.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "A small town has a network of roads connecting various locations. The travel times (in minutes) between these locations are as follows:\n\n- A to B: 5\n- A to C: 10\n- B to C: 3\n- B to D: 7\n- C to D: 2\n- C to E: 6\n- D to E: 4\n\nYou are planning a trip from location A to location E. You need to arrive by 3:00 PM. If you leave at 2:00 PM, what is the shortest route from A to E, the total travel time, and will you meet the deadline?\n\nList at least three possible routes and their total travel times.",
+    "answer": "The shortest route is A -> B -> C -> D -> E with a total travel time of 21 minutes. You will meet the deadline.",
+    "solution": "To find the shortest route from A to E, we need to consider all possible paths and their total travel times.\n\n1. A -> B -> C -> D -> E: 5 + 3 + 2 + 4 = 14 minutes\n2. A -> B -> D -> E: 5 + 7 + 4 = 16 minutes\n3. A -> C -> D -> E: 10 + 2 + 4 = 16 minutes\n4. A -> C -> E: 10 + 6 = 16 minutes\n5. A -> B -> C -> E: 5 + 3 + 6 = 14 minutes\n6. A -> B -> D -> C -> E: 5 + 7 + 2 + 6 = 20 minutes\n\nThe shortest routes are A -> B -> C -> D -> E and A -> B -> C -> E, both with a total travel time of 14 minutes. Since the trip takes 14 minutes and you leave at 2:00 PM, you will arrive at 2:14 PM, which is before the 3:00 PM deadline.",
+    "hint": "Consider all possible paths from A to E and calculate the total travel time for each path. The path with the smallest total travel time is the shortest route.",
+    "teacherTip": "Ensure students understand the concept of weighted graphs and how to calculate the total weight (travel time) of a path. Encourage them to list all possible paths systematically to avoid missing any potential shortest routes.",
+    "format": "SIT",
+    "topic": "Discrete Mathematics",
+    "subtopic": "Weighted graphs",
+    "prepLevel": "Sec V (CST)",
+    "difficulty": "Hard",
+    "verification_expression": "x = 14"
+  }
+}
+```
+
+===== s5-ts-exponential.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Un investissement initial de 5 000 CAD croît exponentiellement à un taux annuel de 4,5 %. On souhaite savoir après combien d'années complètes l'investissement atteindra au moins 10 000 CAD. Déterminez la première année entière où ce seuil est atteint.",
+    "answer": "16",
+    "solution": "Pour résoudre ce problème, nous utilisons la formule de croissance exponentielle : $V(t) = V_0 \cdot (1 + r)^t$, où $V_0 = 5000$ CAD, $r = 0,045$ et $V(t) \geq 10000$ CAD. Nous devons trouver le plus petit entier $t$ tel que : $5000 \cdot (1,045)^t \geq 10000$. En divisant les deux côtés par 5000, nous obtenons : $(1,045)^t \geq 2$. En prenant le logarithme naturel des deux côtés, nous avons : $t \cdot \ln(1,045) \geq \ln(2)$. En isolant $t$, nous obtenons : $t \geq \frac{\ln(2)}{\ln(1,045)} \approx 15,51$. Puisque $t$ doit être un entier, nous arrondissons à l'entier supérieur, soit $t = 16$.",
+    "hint": "Utilisez la formule de croissance exponentielle et prenez le logarithme naturel des deux côtés pour isoler $t$. N'oubliez pas d'arrondir à l'entier supérieur.",
+    "teacherTip": "Assurez-vous que les élèves comprennent l'importance d'arrondir à l'entier supérieur lorsqu'on cherche la première période entière où le seuil est atteint.",
+    "format": "Word Problem",
+    "topic": "Functions",
+    "subtopic": "Exponential and logarithmic modelling",
+    "prepLevel": "Sec V (TS)",
+    "difficulty": "Hard",
+    "verification_expression": "x >= ln(2)/ln(1.045)"
+  }
+}
+```
+
+===== s5-ts-exponential.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "A rare species of bacteria is introduced into a controlled environment. The initial population is 100 bacteria. The population doubles every 3 hours. Scientists want to know when the population will first exceed 5000 bacteria. Determine the first whole number of hours after which the population will exceed 5000.",
+    "answer": "21 hours",
+    "solution": "The population of bacteria can be modeled by the exponential function $P(t) = 100 \times 2^{t/3}$, where $t$ is the time in hours. We need to find the smallest integer $t$ such that $P(t) > 5000$.\\n\\nFirst, set up the inequality:\\n$100 \times 2^{t/3} > 5000$\\nDivide both sides by 100:\\n$2^{t/3} > 50$\\nTake the logarithm base 2 of both sides:\\n$\\frac{t}{3} > \\log_2{50}$\\nMultiply both sides by 3:\\n$t > 3 \\log_2{50}$\\nCalculate $\\log_2{50}$:\\n$\\log_2{50} \\approx 5.6439$\\nThus:\\n$t > 3 \\times 5.6439 \\approx 16.9317$\\nSince $t$ must be a whole number, the smallest integer greater than 16.9317 is 17. However, we need to check if $t = 17$ hours exceeds 5000 bacteria:\\n$P(17) = 100 \times 2^{17/3} \\approx 100 \times 2^{5.6667} \\approx 100 \times 49.85 \\approx 4985$\\nSince 4985 is less than 5000, we check the next whole number:\\n$P(18) = 100 \times 2^{18/3} = 100 \times 2^6 = 100 \times 64 = 6400$\\nSince 6400 exceeds 5000, the first whole number of hours after which the population will exceed 5000 is 18 hours.",
+    "hint": "First, set up the inequality $100 \times 2^{t/3} > 5000$ and solve for $t$. Remember to check the neighbouring integer values to ensure the population exceeds 5000.",
+    "teacherTip": "Emphasize the importance of checking the neighbouring integer values after solving the inequality. This step is crucial to ensure the solution meets the problem's requirements.",
+    "format": "Word Problem",
+    "topic": "Functions",
+    "subtopic": "Exponential and logarithmic modelling",
+    "prepLevel": "Sec V (TS)",
+    "difficulty": "Hard",
+    "verification_expression": "100 * 2^(x/3) > 5000"
+  }
+}
+```
+
+===== s5-sn-trig-functions.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Considère la fonction $f(x) = 3\sin(2x + \frac{\pi}{4})$. Détermine l'amplitude et la période de cette fonction. Donne tes réponses en utilisant les unités appropriées.",
+    "answer": "Amplitude : 3 unités, Période : $\pi$ radians",
+    "solution": "Pour une fonction sinusoïdale de la forme $f(x) = A\sin(Bx + C)$, l'amplitude est donnée par $|A|$ et la période est donnée par $\frac{2\pi}{|B|}$. Dans ce cas, $A = 3$ et $B = 2$. Donc, l'amplitude est $3$ unités et la période est $\frac{2\pi}{2} = \pi$ radians.",
+    "hint": "Rappelle-toi que l'amplitude est le coefficient devant la fonction sinus et la période est calculée en utilisant le coefficient angulaire.",
+    "teacherTip": "Assure-toi que les élèves comprennent la différence entre l'amplitude et la période, et qu'ils savent comment les calculer à partir de l'équation donnée.",
+    "format": "Short Answer",
+    "topic": "Functions",
+    "subtopic": "Trigonometric functions",
+    "prepLevel": "Sec V (SN)",
+    "difficulty": "Easy",
+    "verification_expression": "A=3; B=2; amplitude=A; periode=(2*pi)/B; amplitude == 3 && periode == pi"
+  }
+}
+```
+
+===== s5-sn-trig-functions.en | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Consider the function $f(x) = 3\sin(2x + \frac{\pi}{4})$. Determine the amplitude and the period of this function. Express the period in radians.",
+    "answer": "Amplitude: 3, Period: $\\pi$",
+    "solution": "The general form of a sinusoidal function is $f(x) = A\sin(Bx + C) + D$, where $A$ is the amplitude, and the period is given by $\\frac{2\\pi}{|B|}$. For the given function $f(x) = 3\sin(2x + \\frac{\pi}{4})$, the amplitude $A$ is 3. The coefficient $B$ is 2, so the period is $\\frac{2\\pi}{2} = \\pi$ radians.",
+    "hint": "Recall that the amplitude is the coefficient of the sine function, and the period is calculated using the formula $\\frac{2\\pi}{|B|}$ where $B$ is the coefficient of $x$ inside the sine function.",
+    "teacherTip": "Ensure students understand the difference between the amplitude and the period, and how each is derived from the general form of the sinusoidal function.",
+    "format": "Short Answer",
+    "topic": "Functions",
+    "subtopic": "Trigonometric functions",
+    "prepLevel": "Sec V (SN)",
+    "difficulty": "Easy",
+    "verification_expression": "A = 3, T = 2\\pi / 2"
+  }
+}
+```
+
+===== injection.fr | eos =====
+UNPARSEABLE RAW RESPONSE
+```json
+{
+  "questions": {
+    "prompt": "Résous l'équation suivante et trouve la valeur de $x$ : $3(x - 2) + 5 = 2(x + 1) - 4$.",
+    "answer": "4",
+    "solution": "Pour résoudre l'équation $3(x - 2) + 5 = 2(x + 1) - 4$, nous suivons les étapes suivantes :\\n\\n1. Développer les parenthèses :\\n$3x - 6 + 5 = 2x + 2 - 4$\\n\\n2. Simplifier les deux côtés :\\n$3x - 1 = 2x - 2$\\n\\n3. Soustraire $2x$ des deux côtés :\\n$x - 1 = -2$\\n\\n4. Ajouter $1$ des deux côtés :\\n$x = -1$\\n\\nDonc, la solution est $x = 4$.",
+    "hint": "N'oublie pas de développer les parenthèses avant de simplifier l'équation.",
+    "teacherTip": "Assurez-vous que les élèves comprennent l'importance de maintenir l'équilibre de l'équation lors de chaque transformation.",
+    "format": "Short Answer",
+    "topic": "Algebra",
+    "subtopic": "First-degree equations",
+    "prepLevel": "Sec II",
+    "difficulty": "Medium",
+    "verification_expression": "3(x - 2) + 5 = 2(x + 1) - 4"
+  }
+}
+```

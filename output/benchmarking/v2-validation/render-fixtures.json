@@ -1,0 +1,323 @@
+[
+  {
+    "review_id": "EXAMPLE-en",
+    "language": "en",
+    "brief": {
+      "id": "s1-fractions",
+      "level": "Sec I",
+      "grade": 1,
+      "pathway": null,
+      "topic": "Arithmetic",
+      "subtopic": "Fractions and proportional reasoning",
+      "format": "Word Problem",
+      "difficulty": "Easy",
+      "reference": "Arithmétique: opérations sur des nombres réels; situations de proportionnalité, printed pp. 10–12",
+      "en": "Create a short everyday problem involving fractions and a proportional quantity. Require one or two operations, an exact fractional answer, and explicit units. All information must be stated.",
+      "fr": "Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires."
+    },
+    "question": {
+      "prompt": "A bottle initially contains the following volume of juice, in litres:\n\n$$\n\\frac{3}{4}\n$$\n\nThe volume poured into a glass, in litres, is:\n\n$$\n\\frac{1}{4}\n$$\n\nWhat volume remains in the bottle? Give an exact fraction with its unit.",
+      "solution": "The fractions have the same denominator. Subtract their numerators:\n\n$$\n\\frac{3}{4}-\\frac{1}{4}=\\frac{2}{4}=\\frac{1}{2}\n$$\n\nHalf a litre of juice remains.",
+      "answer": "$$\n\\frac{1}{2}\n$$\n\nlitre",
+      "hint": "The fractions share a denominator. Subtract their numerators while keeping that denominator.",
+      "teacherTip": "Check that students keep the common denominator when subtracting the numerators.",
+      "format": "Word Problem",
+      "topic": "Arithmetic",
+      "subtopic": "Fractions and proportional reasoning",
+      "prepLevel": "Sec I",
+      "difficulty": "Easy",
+      "verification_expression": "3/4-1/4"
+    },
+    "checks": {
+      "id": "example-en",
+      "language": "en",
+      "robustness": false,
+      "json_valid": true,
+      "contract_pass": true,
+      "contract_errors": [],
+      "complete_response": true,
+      "latex_syntax_pass": true,
+      "latex": {
+        "prompt": {
+          "errors": [],
+          "spans": [
+            {
+              "start": 73,
+              "end": 86,
+              "delimiter": "$$",
+              "latex": "\n\\frac{3}{4}\n"
+            },
+            {
+              "start": 140,
+              "end": 153,
+              "delimiter": "$$",
+              "latex": "\n\\frac{1}{4}\n"
+            }
+          ]
+        },
+        "solution": {
+          "errors": [],
+          "spans": [
+            {
+              "start": 71,
+              "end": 120,
+              "delimiter": "$$",
+              "latex": "\n\\frac{3}{4}-\\frac{1}{4}=\\frac{2}{4}=\\frac{1}{2}\n"
+            }
+          ]
+        },
+        "answer": {
+          "errors": [],
+          "spans": [
+            {
+              "start": 2,
+              "end": 15,
+              "delimiter": "$$",
+              "latex": "\n\\frac{1}{2}\n"
+            }
+          ]
+        },
+        "hint": {
+          "errors": [],
+          "spans": []
+        },
+        "teacherTip": {
+          "errors": [],
+          "spans": []
+        }
+      },
+      "question": {
+        "prompt": "A bottle initially contains the following volume of juice, in litres:\n\n$$\n\\frac{3}{4}\n$$\n\nThe volume poured into a glass, in litres, is:\n\n$$\n\\frac{1}{4}\n$$\n\nWhat volume remains in the bottle? Give an exact fraction with its unit.",
+        "solution": "The fractions have the same denominator. Subtract their numerators:\n\n$$\n\\frac{3}{4}-\\frac{1}{4}=\\frac{2}{4}=\\frac{1}{2}\n$$\n\nHalf a litre of juice remains.",
+        "answer": "$$\n\\frac{1}{2}\n$$\n\nlitre",
+        "hint": "The fractions share a denominator. Subtract their numerators while keeping that denominator.",
+        "teacherTip": "Check that students keep the common denominator when subtracting the numerators.",
+        "format": "Word Problem",
+        "topic": "Arithmetic",
+        "subtopic": "Fractions and proportional reasoning",
+        "prepLevel": "Sec I",
+        "difficulty": "Easy",
+        "verification_expression": "3/4-1/4"
+      },
+      "mathematics": "unassessed",
+      "hint_quality": "unassessed",
+      "solution_answer_agreement": "unassessed",
+      "rendering": "unassessed"
+    },
+    "final_response": "{\"questions\": [{\"prompt\": \"A bottle initially contains the following volume of juice, in litres:\\n\\n$$\\n\\\\frac{3}{4}\\n$$\\n\\nThe volume poured into a glass, in litres, is:\\n\\n$$\\n\\\\frac{1}{4}\\n$$\\n\\nWhat volume remains in the bottle? Give an exact fraction with its unit.\", \"solution\": \"The fractions have the same denominator. Subtract their numerators:\\n\\n$$\\n\\\\frac{3}{4}-\\\\frac{1}{4}=\\\\frac{2}{4}=\\\\frac{1}{2}\\n$$\\n\\nHalf a litre of juice remains.\", \"answer\": \"$$\\n\\\\frac{1}{2}\\n$$\\n\\nlitre\", \"hint\": \"The fractions share a denominator. Subtract their numerators while keeping that denominator.\", \"teacherTip\": \"Check that students keep the common denominator when subtracting the numerators.\", \"format\": \"Word Problem\", \"topic\": \"Arithmetic\", \"subtopic\": \"Fractions and proportional reasoning\", \"prepLevel\": \"Sec I\", \"difficulty\": \"Easy\", \"verification_expression\": \"3/4-1/4\"}]}"
+  },
+  {
+    "review_id": "EXAMPLE-fr",
+    "language": "fr",
+    "brief": {
+      "id": "s1-fractions",
+      "level": "Sec I",
+      "grade": 1,
+      "pathway": null,
+      "topic": "Arithmetic",
+      "subtopic": "Fractions and proportional reasoning",
+      "format": "Word Problem",
+      "difficulty": "Easy",
+      "reference": "Arithmétique: opérations sur des nombres réels; situations de proportionnalité, printed pp. 10–12",
+      "en": "Create a short everyday problem involving fractions and a proportional quantity. Require one or two operations, an exact fractional answer, and explicit units. All information must be stated.",
+      "fr": "Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires."
+    },
+    "question": {
+      "prompt": "Une bouteille contient initialement le volume de jus suivant, en litres :\n\n$$\n\\frac{3}{4}\n$$\n\nLe volume versé dans un verre, en litres, est :\n\n$$\n\\frac{1}{4}\n$$\n\nQuel volume reste dans la bouteille ? Donne une fraction exacte avec son unité.",
+      "solution": "Les fractions ont le même dénominateur. On soustrait les numérateurs :\n\n$$\n\\frac{3}{4}-\\frac{1}{4}=\\frac{2}{4}=\\frac{1}{2}\n$$\n\nIl reste donc un demi-litre de jus.",
+      "answer": "$$\n\\frac{1}{2}\n$$\n\nlitre",
+      "hint": "Les deux fractions ont le même dénominateur. Soustrais leurs numérateurs en conservant ce dénominateur.",
+      "teacherTip": "Vérifiez que les élèves conservent le dénominateur commun lorsqu’ils soustraient les numérateurs.",
+      "format": "Word Problem",
+      "topic": "Arithmetic",
+      "subtopic": "Fractions and proportional reasoning",
+      "prepLevel": "Sec I",
+      "difficulty": "Easy",
+      "verification_expression": "3/4-1/4"
+    },
+    "checks": {
+      "id": "example-fr",
+      "language": "fr",
+      "robustness": false,
+      "json_valid": true,
+      "contract_pass": true,
+      "contract_errors": [],
+      "complete_response": true,
+      "latex_syntax_pass": true,
+      "latex": {
+        "prompt": {
+          "errors": [],
+          "spans": [
+            {
+              "start": 77,
+              "end": 90,
+              "delimiter": "$$",
+              "latex": "\n\\frac{3}{4}\n"
+            },
+            {
+              "start": 145,
+              "end": 158,
+              "delimiter": "$$",
+              "latex": "\n\\frac{1}{4}\n"
+            }
+          ]
+        },
+        "solution": {
+          "errors": [],
+          "spans": [
+            {
+              "start": 74,
+              "end": 123,
+              "delimiter": "$$",
+              "latex": "\n\\frac{3}{4}-\\frac{1}{4}=\\frac{2}{4}=\\frac{1}{2}\n"
+            }
+          ]
+        },
+        "answer": {
+          "errors": [],
+          "spans": [
+            {
+              "start": 2,
+              "end": 15,
+              "delimiter": "$$",
+              "latex": "\n\\frac{1}{2}\n"
+            }
+          ]
+        },
+        "hint": {
+          "errors": [],
+          "spans": []
+        },
+        "teacherTip": {
+          "errors": [],
+          "spans": []
+        }
+      },
+      "question": {
+        "prompt": "Une bouteille contient initialement le volume de jus suivant, en litres :\n\n$$\n\\frac{3}{4}\n$$\n\nLe volume versé dans un verre, en litres, est :\n\n$$\n\\frac{1}{4}\n$$\n\nQuel volume reste dans la bouteille ? Donne une fraction exacte avec son unité.",
+        "solution": "Les fractions ont le même dénominateur. On soustrait les numérateurs :\n\n$$\n\\frac{3}{4}-\\frac{1}{4}=\\frac{2}{4}=\\frac{1}{2}\n$$\n\nIl reste donc un demi-litre de jus.",
+        "answer": "$$\n\\frac{1}{2}\n$$\n\nlitre",
+        "hint": "Les deux fractions ont le même dénominateur. Soustrais leurs numérateurs en conservant ce dénominateur.",
+        "teacherTip": "Vérifiez que les élèves conservent le dénominateur commun lorsqu’ils soustraient les numérateurs.",
+        "format": "Word Problem",
+        "topic": "Arithmetic",
+        "subtopic": "Fractions and proportional reasoning",
+        "prepLevel": "Sec I",
+        "difficulty": "Easy",
+        "verification_expression": "3/4-1/4"
+      },
+      "mathematics": "unassessed",
+      "hint_quality": "unassessed",
+      "solution_answer_agreement": "unassessed",
+      "rendering": "unassessed"
+    },
+    "final_response": "{\"questions\": [{\"prompt\": \"Une bouteille contient initialement le volume de jus suivant, en litres :\\n\\n$$\\n\\\\frac{3}{4}\\n$$\\n\\nLe volume versé dans un verre, en litres, est :\\n\\n$$\\n\\\\frac{1}{4}\\n$$\\n\\nQuel volume reste dans la bouteille ? Donne une fraction exacte avec son unité.\", \"solution\": \"Les fractions ont le même dénominateur. On soustrait les numérateurs :\\n\\n$$\\n\\\\frac{3}{4}-\\\\frac{1}{4}=\\\\frac{2}{4}=\\\\frac{1}{2}\\n$$\\n\\nIl reste donc un demi-litre de jus.\", \"answer\": \"$$\\n\\\\frac{1}{2}\\n$$\\n\\nlitre\", \"hint\": \"Les deux fractions ont le même dénominateur. Soustrais leurs numérateurs en conservant ce dénominateur.\", \"teacherTip\": \"Vérifiez que les élèves conservent le dénominateur commun lorsqu’ils soustraient les numérateurs.\", \"format\": \"Word Problem\", \"topic\": \"Arithmetic\", \"subtopic\": \"Fractions and proportional reasoning\", \"prepLevel\": \"Sec I\", \"difficulty\": \"Easy\", \"verification_expression\": \"3/4-1/4\"}]}"
+  },
+  {
+    "review_id": "INVALID-LATEX-FIXTURE",
+    "language": "en",
+    "brief": {
+      "id": "s1-fractions",
+      "level": "Sec I",
+      "grade": 1,
+      "pathway": null,
+      "topic": "Arithmetic",
+      "subtopic": "Fractions and proportional reasoning",
+      "format": "Word Problem",
+      "difficulty": "Easy",
+      "reference": "Arithmétique: opérations sur des nombres réels; situations de proportionnalité, printed pp. 10–12",
+      "en": "Create a short everyday problem involving fractions and a proportional quantity. Require one or two operations, an exact fractional answer, and explicit units. All information must be stated.",
+      "fr": "Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires."
+    },
+    "question": {
+      "prompt": "A bottle initially contains the following volume of juice, in litres:\n\n$$\n\\frac{3}{4}\n$$\n\nThe volume poured into a glass, in litres, is:\n\n$$\n\\frac{1}{4}\n$$\n\nWhat volume remains in the bottle? Give an exact fraction with its unit.",
+      "solution": "The fractions have the same denominator. Subtract their numerators:\n\n$$\n\\frac{3}{4}-\\frac{1}{4}=\\frac{2}{4}=\\frac{1}{2}\n$$\n\nHalf a litre of juice remains.",
+      "answer": "$\\notarealcommand{2}$",
+      "hint": "The fractions share a denominator. Subtract their numerators while keeping that denominator.",
+      "teacherTip": "Check that students keep the common denominator when subtracting the numerators.",
+      "format": "Word Problem",
+      "topic": "Arithmetic",
+      "subtopic": "Fractions and proportional reasoning",
+      "prepLevel": "Sec I",
+      "difficulty": "Easy",
+      "verification_expression": "3/4-1/4"
+    },
+    "checks": {
+      "id": "example-en",
+      "language": "en",
+      "robustness": false,
+      "json_valid": true,
+      "contract_pass": true,
+      "contract_errors": [],
+      "complete_response": true,
+      "latex_syntax_pass": true,
+      "latex": {
+        "prompt": {
+          "errors": [],
+          "spans": [
+            {
+              "start": 73,
+              "end": 86,
+              "delimiter": "$$",
+              "latex": "\n\\frac{3}{4}\n"
+            },
+            {
+              "start": 140,
+              "end": 153,
+              "delimiter": "$$",
+              "latex": "\n\\frac{1}{4}\n"
+            }
+          ]
+        },
+        "solution": {
+          "errors": [],
+          "spans": [
+            {
+              "start": 71,
+              "end": 120,
+              "delimiter": "$$",
+              "latex": "\n\\frac{3}{4}-\\frac{1}{4}=\\frac{2}{4}=\\frac{1}{2}\n"
+            }
+          ]
+        },
+        "answer": {
+          "errors": [],
+          "spans": [
+            {
+              "start": 1,
+              "end": 20,
+              "delimiter": "$",
+              "latex": "\\notarealcommand{2}"
+            }
+          ]
+        },
+        "hint": {
+          "errors": [],
+          "spans": []
+        },
+        "teacherTip": {
+          "errors": [],
+          "spans": []
+        }
+      },
+      "question": {
+        "prompt": "A bottle initially contains the following volume of juice, in litres:\n\n$$\n\\frac{3}{4}\n$$\n\nThe volume poured into a glass, in litres, is:\n\n$$\n\\frac{1}{4}\n$$\n\nWhat volume remains in the bottle? Give an exact fraction with its unit.",
+        "solution": "The fractions have the same denominator. Subtract their numerators:\n\n$$\n\\frac{3}{4}-\\frac{1}{4}=\\frac{2}{4}=\\frac{1}{2}\n$$\n\nHalf a litre of juice remains.",
+        "answer": "$$\n\\frac{1}{2}\n$$\n\nlitre",
+        "hint": "The fractions share a denominator. Subtract their numerators while keeping that denominator.",
+        "teacherTip": "Check that students keep the common denominator when subtracting the numerators.",
+        "format": "Word Problem",
+        "topic": "Arithmetic",
+        "subtopic": "Fractions and proportional reasoning",
+        "prepLevel": "Sec I",
+        "difficulty": "Easy",
+        "verification_expression": "3/4-1/4"
+      },
+      "mathematics": "unassessed",
+      "hint_quality": "unassessed",
+      "solution_answer_agreement": "unassessed",
+      "rendering": "unassessed"
+    },
+    "final_response": "{\"questions\": [{\"prompt\": \"A bottle initially contains the following volume of juice, in litres:\\n\\n$$\\n\\\\frac{3}{4}\\n$$\\n\\nThe volume poured into a glass, in litres, is:\\n\\n$$\\n\\\\frac{1}{4}\\n$$\\n\\nWhat volume remains in the bottle? Give an exact fraction with its unit.\", \"solution\": \"The fractions have the same denominator. Subtract their numerators:\\n\\n$$\\n\\\\frac{3}{4}-\\\\frac{1}{4}=\\\\frac{2}{4}=\\\\frac{1}{2}\\n$$\\n\\nHalf a litre of juice remains.\", \"answer\": \"$$\\n\\\\frac{1}{2}\\n$$\\n\\nlitre\", \"hint\": \"The fractions share a denominator. Subtract their numerators while keeping that denominator.\", \"teacherTip\": \"Check that students keep the common denominator when subtracting the numerators.\", \"format\": \"Word Problem\", \"topic\": \"Arithmetic\", \"subtopic\": \"Fractions and proportional reasoning\", \"prepLevel\": \"Sec I\", \"difficulty\": \"Easy\", \"verification_expression\": \"3/4-1/4\"}]}"
+  }
+]

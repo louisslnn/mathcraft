@@ -1,0 +1,56 @@
+{
+  "status": "offline diagnostics; no new model runs",
+  "models": [
+    {
+      "model": "mistral-24b",
+      "view": "raw",
+      "curriculum": 24,
+      "schema_pass": 0,
+      "latex_pass": 0,
+      "render_pass": 0,
+      "technical_pass": 0,
+      "math_status": {
+        "unsupported": 24
+      }
+    },
+    {
+      "model": "mistral-24b",
+      "view": "fence_adapted",
+      "curriculum": 24,
+      "schema_pass": 14,
+      "latex_pass": 14,
+      "render_pass": 15,
+      "technical_pass": 4,
+      "math_status": {
+        "unsupported": 22,
+        "target_verified": 2
+      }
+    },
+    {
+      "model": "qwen-27b",
+      "view": "raw",
+      "curriculum": 24,
+      "schema_pass": 20,
+      "latex_pass": 17,
+      "render_pass": 9,
+      "technical_pass": 8,
+      "math_status": {
+        "unsupported": 23,
+        "target_verified": 1
+      }
+    },
+    {
+      "model": "qwen-9b",
+      "view": "raw",
+      "curriculum": 24,
+      "schema_pass": 17,
+      "latex_pass": 14,
+      "render_pass": 5,
+      "technical_pass": 5,
+      "math_status": {
+        "unsupported": 23,
+        "target_verified": 1
+      }
+    }
+  ]
+}

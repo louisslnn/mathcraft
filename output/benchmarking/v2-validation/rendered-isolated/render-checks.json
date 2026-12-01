@@ -1,0 +1,28 @@
+{
+  "versions": {
+    "react": "19.2.8",
+    "katex": "0.18.1"
+  },
+  "checks": [
+    {
+      "review_id": "EXAMPLE-en",
+      "assessable": true,
+      "render_pass": true,
+      "errors": []
+    },
+    {
+      "review_id": "EXAMPLE-fr",
+      "assessable": true,
+      "render_pass": true,
+      "errors": []
+    },
+    {
+      "review_id": "INVALID-LATEX-FIXTURE",
+      "assessable": true,
+      "render_pass": false,
+      "errors": [
+        "answer:KaTeX parse error: Undefined control sequence: \\notarealcommand at position 1: \\̲n̲o̲t̲a̲r̲e̲a̲l̲c̲o̲m̲m̲a̲n̲d̲{2}"
+      ]
+    }
+  ]
+}
