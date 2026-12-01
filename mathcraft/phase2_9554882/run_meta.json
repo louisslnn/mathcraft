@@ -1,0 +1,47 @@
+{
+  "started": "2026-11-16 17:43:48",
+  "host": "ng31204",
+  "python": "3.11.5",
+  "torch": "2.9.1",
+  "transformers": "5.22.2",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "models": [
+    "Qwen/Qwen3.5-9B",
+    "Qwen/Qwen2.5-Math-7B-Instruct"
+  ],
+  "temperatures": [
+    0.0,
+    0.7
+  ],
+  "top_p": 0.9,
+  "max_new_tokens": 512,
+  "seed": 0,
+  "dtype": "bfloat16",
+  "system_prompt": "You are a helpful assistant for secondary-school math teachers in Québec.",
+  "prompts": [
+    {
+      "id": "gen-alg-en",
+      "task": "generate",
+      "lang": "en",
+      "text": "Write one word problem for Secondary III students in Québec that is solved with a first-degree equation in one variable. Then give the answer and a short solution."
+    },
+    {
+      "id": "gen-alg-fr",
+      "task": "generate",
+      "lang": "fr",
+      "text": "Écris un problème écrit pour des élèves de 3e secondaire au Québec qui se résout avec une équation du premier degré à une inconnue. Donne ensuite la réponse et une courte solution."
+    },
+    {
+      "id": "gen-stats-fr",
+      "task": "generate",
+      "lang": "fr",
+      "text": "Écris une question à réponse courte sur la médiane d'une série de données pour des élèves de 3e secondaire, puis donne la réponse."
+    },
+    {
+      "id": "solve-en",
+      "task": "solve",
+      "lang": "en",
+      "text": "Solve for x: 3x + 7 = 22. Show your steps and give the final answer."
+    }
+  ]
+}
