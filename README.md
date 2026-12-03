@@ -94,7 +94,7 @@ three models' content-only Stage C outputs with the completed A/v2 baselines.
 The current evaluation scope is **human review only**; the optional LLM judge
 from the original transfer package was dropped before submission.
 [Current status and remaining evidence](midreport-human-only/README.md) records
-the user-reported completed generation jobs, the downloaded blinded audit,
+the verified completed Stage C jobs, the downloaded full evidence and audit,
 and the distinction between assistant solutions and completed human reviews.
 
 The original transfer package is retained as a frozen execution artifact,

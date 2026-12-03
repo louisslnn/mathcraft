@@ -1,0 +1,88 @@
+{
+  "status": "verified",
+  "runs": {
+    "qwen-9b": {
+      "attempts": 25,
+      "curriculum": 24,
+      "robustness": 1,
+      "allocation": {
+        "JobID": "11347917",
+        "State": "COMPLETED",
+        "ExitCode": "0:0",
+        "Elapsed": "00:16:44",
+        "AllocTRES": "billing=4000,cpu=6,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1",
+        "Start": "2026-12-02T20:09:08",
+        "End": "2026-12-02T20:25:52"
+      },
+      "evidence_sha256": "65bff8212824c9aa763f0f579384510b3077e7ab78e16b098f297d61472addf6"
+    },
+    "qwen-27b": {
+      "attempts": 25,
+      "curriculum": 24,
+      "robustness": 1,
+      "allocation": {
+        "JobID": "11347918",
+        "State": "COMPLETED",
+        "ExitCode": "0:0",
+        "Elapsed": "00:34:00",
+        "AllocTRES": "billing=8000,cpu=12,gres/gpu:a100=2,gres/gpu=2,mem=128G,node=1",
+        "Start": "2026-12-02T20:08:27",
+        "End": "2026-12-02T20:42:27"
+      },
+      "evidence_sha256": "419a6c90cc4a1bbb1d6e75b02a54fe2a254fd96a81384f63d763c6842b01f557"
+    },
+    "mistral-24b": {
+      "attempts": 25,
+      "curriculum": 24,
+      "robustness": 1,
+      "allocation": {
+        "JobID": "11347919",
+        "State": "COMPLETED",
+        "ExitCode": "0:0",
+        "Elapsed": "00:24:34",
+        "AllocTRES": "billing=8000,cpu=12,gres/gpu:a100=2,gres/gpu=2,mem=128G,node=1",
+        "Start": "2026-12-02T20:09:08",
+        "End": "2026-12-02T20:33:42"
+      },
+      "evidence_sha256": "8669282c5d9f4b20aba36bc72f743db2b13fee20263c4a1df1c60d8df7be03c5"
+    }
+  },
+  "audit": {
+    "selected": 24,
+    "unassessable": 6,
+    "local_human_reviewed": 0,
+    "downloaded_human_reviewed": 0
+  },
+  "matching_public_review_files": {
+    "student-review.csv": true,
+    "statements-first.csv": true,
+    "full-review.html": true
+  },
+  "baseline_copies_verified": true,
+  "file_sha256": {
+    "audit/audit-seal.json": "4927cdcc54bb167a90b5f0f683f3d741c3303111f16e4d3d5d389c93f59faa4c",
+    "audit/audit.json": "971be1809a0bf25fd7559d893e2f594be4368b1ed4b939255080a75596c06300",
+    "audit/control-key.json": "0e0c122292bf9bbcb361d3d9d667b85e66f755b6ac2deac0aa64c73befd6ee06",
+    "audit/full-review.html": "634bdf277720bf8ba0dcf09dae49ffac6b1c65269a9bfac1a0c51fcbb0bd47d7",
+    "audit/private-key.json": "9b74125d6a6d664a682bb43a990d7a3217f4133d9199c5bbed226fc6b8b61d02",
+    "audit/sources/mistral-24b-baseline.json": "0308f5efc03cd22f2005a0d3ecb8f5385874067d228482c70688a1bb00d503cb",
+    "audit/sources/mistral-24b-content.json": "8669282c5d9f4b20aba36bc72f743db2b13fee20263c4a1df1c60d8df7be03c5",
+    "audit/sources/qwen-27b-baseline.json": "ce7a5354e834b6b0c94d9f03b61863aea01b75a09a1fe43ea8658ed7898e21a5",
+    "audit/sources/qwen-27b-content.json": "419a6c90cc4a1bbb1d6e75b02a54fe2a254fd96a81384f63d763c6842b01f557",
+    "audit/sources/qwen-9b-baseline.json": "0caa979fe1b2cda824518b4d7ac0cdfc6d4e22f7ff33ee54213ec2de983b0742",
+    "audit/sources/qwen-9b-content.json": "65bff8212824c9aa763f0f579384510b3077e7ab78e16b098f297d61472addf6",
+    "audit/statements-first.csv": "15f2f7484ba903d5754e0bc88bc6db2037bbe7b347fc415f5920a51d79feb927",
+    "audit/student-review.csv": "fffb8ba6c1b49890d31c95acf8799c669c0f2f34f9a62ca8cc1cd6042365b94c",
+    "audit/technical.json": "90d3dd5ba8096ecc01ae5b4eb0a153bf1c37aa32eaa23795e736bbf3d68e4731",
+    "evidence/mistral-24b-c.json": "8669282c5d9f4b20aba36bc72f743db2b13fee20263c4a1df1c60d8df7be03c5",
+    "evidence/mistral-24b-v2.json": "0308f5efc03cd22f2005a0d3ecb8f5385874067d228482c70688a1bb00d503cb",
+    "evidence/qwen-27b-a.json": "ce7a5354e834b6b0c94d9f03b61863aea01b75a09a1fe43ea8658ed7898e21a5",
+    "evidence/qwen-27b-c.json": "419a6c90cc4a1bbb1d6e75b02a54fe2a254fd96a81384f63d763c6842b01f557",
+    "evidence/qwen-9b-a.json": "0caa979fe1b2cda824518b4d7ac0cdfc6d4e22f7ff33ee54213ec2de983b0742",
+    "evidence/qwen-9b-c.json": "65bff8212824c9aa763f0f579384510b3077e7ab78e16b098f297d61472addf6",
+    "logs/mc-midreport-c-mistral-24b-11347919.out": "32dd1b118453d77cf32310798ef6013710d0f51346ac2e8c5cbe7eba8fde7d73",
+    "logs/mc-midreport-c-qwen-27b-11347918.out": "45fc01bfecb4d829a887b865adbe4a8ba5a025279e89aa1ab340de9845a1eaf3",
+    "logs/mc-midreport-c-qwen-9b-11347917.out": "1aa43cf3a7aeed392689658f503d66cc1825a8a34497a511fda79ef553d8c07b",
+    "submitted-jobs.jsonl": "7cb17a34175bdf10694813da020000b4e5ceff2f0b0b60012e20bdfb7bfff67a"
+  }
+}

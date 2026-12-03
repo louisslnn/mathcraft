@@ -5,7 +5,7 @@ The user will explicitly request drafting when ready.
 
 ## Completed and available locally
 
-- Generation: the user reported that the three Stage C jobs finished and ran `collect`. Successful `prepare-work` output reported 24 selected outputs, six unassessable outputs, and unused judge-input metadata. Full Slurm state and complete Stage C exports have not yet been independently inspected in this checkout.
+- Generation: all three Stage C exports are now downloaded and locally verified. Each contains 25 recorded first attempts (24 curriculum requests and one separate robustness probe). The three parent Slurm jobs are COMPLETED with exit code 0:0. The audit contains 24 selected outputs, six unassessable outputs, and unused judge-input metadata.
 - The three supplied review files are preserved unchanged: `statements-first.csv`, `full-review.html`, and `student-review.csv`.
 - The existing v1/v2/Stage A results, frozen protocols, benchmark implementation, original transfer package, and local validation records are retained elsewhere in this repository.
 - A separate companion script, `scripts/report_midreport_human.py`, validates one student's completed CSV and produces technical and human-content summaries without running or consulting an LLM judge. It is outside the frozen pilot source fingerprint.
@@ -29,28 +29,38 @@ can remain blinded to generator/condition, but is no longer independent of the
 assistant's answers. If no human review is completed, the report must describe
 content findings as assistant diagnostics rather than human validation.
 
-## What remains before reporting final new-experiment results
+## Verified Stage C evidence and report readiness
 
-No additional GPU experiment is required. Preserve the full Stage C evidence
-exports and audit provenance on the Mac before making complete quantitative
-claims about this campaign. They are currently on Narval according to the user;
-only the three public review files have been downloaded here.
+The full evidence is now preserved under `narval-evidence/`:
 
-On your Mac, from this repository root, download into a fresh destination:
+- `evidence/`: the three Stage C exports plus the Qwen Stage A and Mistral v2 baselines.
+- `audit/`: sealed audit inputs, technical checks, six byte-preserved source bundles, private mapping and review sheets.
+- `logs/`: the three original generation job logs.
+- `submitted-jobs.jsonl`: the submission record.
 
-```bash
-mkdir midreport-human-only/narval-evidence
-scp -r narval:scratch/mathcraft/midreport-20261202/evidence midreport-human-only/narval-evidence/
-scp -r narval:scratch/mathcraft/midreport-20261202/audit midreport-human-only/narval-evidence/
-scp narval:scratch/mathcraft/midreport-20261202/submitted-jobs.jsonl midreport-human-only/narval-evidence/
-```
+| Model | Job ID | Recorded attempts | Curriculum / robustness | Slurm state | Elapsed allocation |
+|---|---|---:|---|---|---|
+| Qwen 9B | 11347917 | 25 | 24 / 1 | COMPLETED, 0:0 | 00:16:44 |
+| Qwen 27B | 11347918 | 25 | 24 / 1 | COMPLETED, 0:0 | 00:34:00 |
+| Mistral 24B | 11347919 | 25 | 24 / 1 | COMPLETED, 0:0 | 00:24:34 |
 
-Do not overwrite existing downloads or human judgments. The exported bundles
-should include all 25 attempts per model, the run identities, original outputs,
-sessions and terminal Slurm accounting. The full audit supplies the sealed
-technical checks, evidence copies and private mapping required for quantitative
-analysis. Its private mapping should remain away from the reviewer while they
-finish labels. If any export is partial, retain that fact in the report.
+The checked run identities match the frozen Stage C configuration. All per-record
+hashes, audit seals, and baseline/source copies pass validation. The three public
+review files match the original local downloads exactly. The validation record
+is `output/validation/midreport-2026-12-02/stage-c-download-validation.json`;
+it includes byte checksums for every downloaded evidence file.
+
+All execution and provenance inputs needed for the new-experiment comparison
+are now local. No additional GPU experiment is required. Completed allocations
+do not imply mathematically correct or pedagogically usable outputs: calculate
+and discuss those measures separately when drafting is requested.
+
+The remaining distinction concerns evaluation claims: both local and downloaded
+student sheets are 0/24 reviewed. A report can describe automatic technical
+results and the saved assistant diagnostics immediately. Claims of human content
+validation require actual human judgments. Do not fill those blanks using the
+assistant's identity or attribute its answers to the user. Keep the private
+mapping away from the reviewer if generator/condition blinding is still desired.
 
 After the user completes their student review, the already supplied Narval
 workflow uploads only `student-review.csv` and runs:
@@ -68,7 +78,7 @@ identity. With unfinished rows the tool reports incomplete human review.
 ## Drafting boundaries
 
 When the user requests the mid-project report, distinguish completed historical
-benchmarks, user-reported new execution, locally verified new evidence, technical
+benchmarks, locally verified Stage C execution and evidence, technical
 checks, assistant diagnostics, and any actual human assessments. Report the
 24-output content-audit denominator separately from all 24 curriculum requests
 per model/condition. Keep robustness probes separate. Missing parseable content

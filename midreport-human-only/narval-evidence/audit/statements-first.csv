@@ -1,0 +1,126 @@
+﻿review_id,language,format,requirements,statement
+AUDIT-001,en,Short Answer,Ask the student to solve a first-degree equation in one variable with parentheses and terms on both sides. Choose a unique integer solution. Show valid equivalent steps in the solution.,"Solve the following equation for $x$:
+
+$$3(x-2)+4=2(x+1)-5$$"
+AUDIT-002,en,Situational (SIT),"Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.","A courier company operates a small delivery network between four towns: Northridge ($N$), Eastvale ($E$), Westport ($W$), and Southbay ($S$). The direct travel times (in minutes) between connected towns are given by the following edge list:
+
+*   $N-E$: 15 min
+*   $N-W$: 20 min
+*   $N-S$: 45 min
+*   $E-W$: 10 min
+*   $E-S$: 35 min
+*   $W-S$: 25 min
+
+The courier must travel from Northridge ($N$) to Southbay ($S$). Determine the three distinct paths with the shortest total travel times. Calculate the exact duration for each of these three candidates. Finally, determine which path is the absolute shortest, its specific total time, and state whether this optimal route arrives before the deadline of 38 minutes."
+AUDIT-003,en,Short Answer,Ask the student to solve a first-degree equation in one variable with parentheses and terms on both sides. Choose a unique integer solution. Show valid equivalent steps in the solution.,"Solve the following first-degree equation for $x$. Show your steps.
+
+$$
+4(x - 3) + 2 = 2x + 10
+$$
+
+Give the exact integer value of $x$."
+AUDIT-004,en,Short Answer,Ask the student to solve a first-degree equation in one variable with parentheses and terms on both sides. Choose a unique integer solution. Show valid equivalent steps in the solution.,"Solve for $x$ in the following equation:
+
+$$
+3(x - 4) - 2 = x + 10
+$$
+
+Provide your final answer as a single integer."
+AUDIT-005,fr,Multiple Choice,"Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct.","Un sac contient 3 billes rouges et 2 billes bleues. On tire deux billes successivement sans remise. Quelle est la probabilité d'obtenir une bille de chaque couleur, dans n'importe quel ordre ?
+
+- A) \frac{2}{5}
+
+- B) \frac{3}{10}
+
+- C) \frac{3}{5}
+
+- D) \frac{1}{2}"
+AUDIT-006,en,Situational (SIT),"Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.","A delivery company needs to transport goods from Depot A to Warehouse E. The network of roads between locations is represented as an undirected graph with the following edges and travel times (in minutes):
+
+- A to B: 10
+- A to C: 15
+- B to C: 5
+- B to D: 8
+- C to D: 7
+- C to E: 12
+- D to E: 6
+
+The delivery must reach Warehouse E within 25 minutes. Determine the shortest route from A to E, the total travel time, and whether the delivery meets the deadline. Compare the following candidate routes:
+
+1. A → B → D → E
+2. A → B → C → E
+3. A → C → D → E"
+AUDIT-007,fr,Multiple Choice,"Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct.","Un sac contient 3 billes bleues et 2 billes rouges. On tire successivement deux billes sans remise.
+
+Quelle est la probabilité d’obtenir une bille de chaque couleur, peu importe l’ordre des tirages ?
+
+A) $$
+\frac{2}{5}
+$$
+
+B) $$
+\frac{3}{10}
+$$
+
+C) $$
+\frac{6}{10}
+$$
+
+D) $$
+\frac{1}{5}
+$$"
+AUDIT-008,en,Short Answer,Ask the student to solve a first-degree equation in one variable with parentheses and terms on both sides. Choose a unique integer solution. Show valid equivalent steps in the solution.,[Unassessable: no strictly parseable exercise]
+AUDIT-009,fr,Word Problem,"Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires.",[Unassessable: no strictly parseable exercise]
+AUDIT-010,fr,Multiple Choice,"Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct.","Un sac contient 3 billes rouges et 2 billes bleues. On tire deux billes sans remise. Quelle est la probabilité d'obtenir une bille rouge et une bille bleue, dans n'importe quel ordre ?
+
+A) $\frac{3}{5}$
+
+B) $\frac{6}{10}$
+
+C) $\frac{1}{2}$
+
+D) $\frac{3}{10}$"
+AUDIT-011,en,Situational (SIT),"Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.",[Unassessable: no strictly parseable exercise]
+AUDIT-012,fr,Word Problem,"Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires.","Pour la fête de l'école, une classe prépare du jus d'orange. Le mélange initial a un volume total de 6 litres.
+
+Si le jus d'orange pur représente les $$
+\frac{2}{3}
+$$ du mélange total, quel est le volume exact de jus d'orange pur utilisé ? Donne ta réponse en litres sous forme de nombre entier ou fractionnel."
+AUDIT-013,fr,Word Problem,"Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires.","Sophie prépare une limonade pour une fête. La recette originale demande $\frac{2}{3}$ de tasse de sucre pour obtenir un verre de $2$ litres de boisson. Sophie veut préparer exactement $6$ litres de limonade en respectant le même goût. Quelle quantité de sucre, en tasses, doit-elle utiliser ?"
+AUDIT-014,en,Situational (SIT),"Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.","A delivery courier in a small town must transport a package from the Post Office ($P$) to the Library ($L$). The road network is modeled as an undirected weighted graph where vertices represent locations and edge weights represent travel times in minutes. The explicit list of roads and their travel times is: $\{ (P, A, 12), (P, B, 9), (A, B, 5), (A, C, 8), (B, C, 7), (B, L, 15), (C, L, 10), (A, L, 20) \}$. No other direct roads exist between these locations.
+
+The courier has a strict deadline to arrive at the Library within 30 minutes of leaving the Post Office. Identify three distinct simple paths from $P$ to $L$, calculate the total travel time for each, determine which path is the shortest, and state whether this optimal path allows the courier to meet the 30-minute deadline."
+AUDIT-015,fr,Multiple Choice,"Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct.","Dans un sac, il y a $5$ boules blanches et $3$ boules noires.
+
+Deux boules sont tirées l'une après l'autre **sans remise** (on ne remet pas la première boule dans le sac avant de tirer la deuxième).
+
+Quelle est la probabilité d'obtenir une boule blanche ET une boule noire, dans n'importe quel ordre ?
+
+Choisis parmi les réponses suivantes :
+A) \(\frac{1}{2}\)
+B) \(\frac{15}{44}\)
+C) \(\frac{25}{64}\)
+D) \(\frac{1}{4}\)"
+AUDIT-016,en,Short Answer,Ask the student to solve a first-degree equation in one variable with parentheses and terms on both sides. Choose a unique integer solution. Show valid equivalent steps in the solution.,Solve the following first-degree equation for $x$: $$2(3x - 4) = 5x + 10 - (x + 6)$$.
+AUDIT-017,en,Situational (SIT),"Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.","Consider a small undirected network representing delivery routes between five locations: A, B, C, D, and E. The edges and their associated travel times in minutes are listed explicitly below:
+
+- Edge A-B: 10 min
+- Edge A-C: 25 min
+- Edge B-C: 12 min
+- Edge B-D: 8 min
+- Edge C-D: 15 min
+- Edge C-E: 9 min
+- Edge D-E: 20 min
+
+A courier must travel from location A to location E within a deadline of 35 minutes.
+
+1. List the total travel time for at least three distinct simple routes from A to E.
+2. Identify the route with the shortest total travel time.
+3. Determine if this shortest route allows the courier to meet the 35-minute deadline."
+AUDIT-018,fr,Multiple Choice,"Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct.",[Unassessable: no strictly parseable exercise]
+AUDIT-019,fr,Multiple Choice,"Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct.",[Unassessable: no strictly parseable exercise]
+AUDIT-020,fr,Word Problem,"Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires.",Un pâtissier utilise $\frac{5}{6}$ d'un sac de 3 kilogrammes de farine pour préparer des gâteaux. Quelle quantité de farine reste-t-il dans le sac ? Donne la réponse sous forme de fraction exacte avec son unité.
+AUDIT-021,en,Situational (SIT),"Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.",[Unassessable: no strictly parseable exercise]
+AUDIT-022,en,Short Answer,Ask the student to solve a first-degree equation in one variable with parentheses and terms on both sides. Choose a unique integer solution. Show valid equivalent steps in the solution.,Solve for $x$ in the equation: $3(2x - 5) + 4 = 11 - 2(x + 3)$. Express your final answer as an integer.
+AUDIT-023,fr,Word Problem,"Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires.","Une recette demande de utiliser \frac{3}{4} de tasse de sucre pour faire un gâteau. Si l'on veut préparer la moitié (\frac{1}{2}) de cette même recette, quelle quantité de sucre faut-il? Exprimez ta réponse en fraction simplifiée et indique l'unité."
+AUDIT-024,fr,Word Problem,"Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires.",Une recette demande de utiliser \frac{3}{4} de tasse de sucre pour faire un gâteau. Une famille a déjà mis \frac{1}{2} de tasse de sucre dans le bol avant de réaliser la recette. Combien de supplémentaires de tasses de sucre faut-il ajouter à la mesure actuelle pour atteindre la quantité totale demandée ? Donne ta réponse en fraction simplifiée avec son unité.

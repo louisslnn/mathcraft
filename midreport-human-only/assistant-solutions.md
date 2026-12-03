@@ -146,3 +146,10 @@ does not supply all eight rubric labels, establish technical pass rates, or clai
 an overall pedagogical pass rate. Full Stage C exports and the sealed audit are
 needed for the complete quantitative report. The student review CSV remains
 unchanged and was 0/24 complete when this note was saved.
+
+## Evidence preservation update
+
+After these diagnostics were recorded, the full Stage C exports, sealed audit,
+source copies, job logs and submission record were downloaded and verified. See
+README.md for the current evidence inventory. This preserves the original
+statement-first diagnostic scope; no new human judgments are implied.
