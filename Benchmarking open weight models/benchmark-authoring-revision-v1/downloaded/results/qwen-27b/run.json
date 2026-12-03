@@ -1,0 +1,966 @@
+{
+  "protocol": {
+    "version": "authoring-revision-v1",
+    "models": {
+      "qwen-9b": {
+        "key": "qwen-9b",
+        "repo": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "loader": "qwen35",
+        "gpus": 1,
+        "cpus": 6,
+        "ram_gb": 64,
+        "context": 262144
+      },
+      "qwen-27b": {
+        "key": "qwen-27b",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+        "loader": "qwen35",
+        "gpus": 2,
+        "cpus": 12,
+        "ram_gb": 128,
+        "context": 262144
+      },
+      "mistral-24b": {
+        "key": "mistral-24b",
+        "repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+        "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+        "loader": "mistral3",
+        "gpus": 2,
+        "cpus": 12,
+        "ram_gb": 128,
+        "context": 131072
+      }
+    },
+    "profiles": {
+      "qwen-9b": {
+        "enable_thinking": false,
+        "do_sample": true,
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 1.5,
+        "repetition_penalty": 1.0
+      },
+      "qwen-27b": {
+        "enable_thinking": false,
+        "do_sample": true,
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 1.5,
+        "repetition_penalty": 1.0
+      },
+      "mistral-24b": {
+        "enable_thinking": false,
+        "do_sample": true,
+        "temperature": 0.15,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "repetition_penalty": 1.0
+      }
+    },
+    "limits": {
+      "max_input_tokens": 16384,
+      "max_new_tokens": 2048,
+      "timeout_seconds": 120,
+      "generation_seconds": 3600
+    },
+    "system": "Author useful, mathematically correct exercises for Québec secondary-school teachers. Use the supplied curriculum excerpt and educational objective; a topic label alone does not establish alignment. Choose the problem's mathematical structure, quantities, relationships and question yourself. State all assumptions, units, domains and rounding needed. Solve exactly the problem you state and check requested uniqueness and practical constraints. Match the requested level and difficulty through reasoning, not merely larger numbers. Provide a helpful hint without revealing the answer. Use clear natural classroom language in the requested language.\nReturn readable text, NOT JSON, using these exact section markers in this order:\nSTATEMENT:\nOPTIONS: (only for multiple choice; exactly four distinct contents, one per line)\nANSWER:\nSOLUTION:\nHINT:\nTEACHER_NOTE:\nIn TEACHER_NOTE briefly identify the reasoning practised and why it matches the supplied objective; for multiple choice identify the misconception behind each distractor. Include all required mathematical steps, but keep the exercise concise. Plain mathematical notation is allowed; no Markdown/LaTeX delimiter policy is imposed. Do not include code, internal deliberation, or a preamble. On revision return the COMPLETE updated exercise, with all affected sections updated and unaffected constraints preserved. Explicit later teacher changes supersede conflicting earlier requirements.",
+    "tasks": [
+      {
+        "id": "P01",
+        "kind": "initial",
+        "language": "fr",
+        "parent": null,
+        "brief": {
+          "id": "s1-fractions",
+          "level": "Sec I",
+          "grade": 1,
+          "pathway": null,
+          "topic": "Arithmetic",
+          "subtopic": "Fractions and proportional reasoning",
+          "format": "Word Problem",
+          "difficulty": "Easy",
+          "reference": "Arithmétique: opérations sur des nombres réels; situations de proportionnalité, printed pp. 10–12",
+          "en": "Create a short everyday problem involving fractions and a proportional quantity. Require one or two operations, an exact fractional answer, and explicit units. All information must be stated.",
+          "fr": "Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires."
+        },
+        "objective": "Fractions and proportional reasoning",
+        "request": "Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires. Require finding an unknown quantity using a ratio or scale factor, not fraction subtraction alone. The final answer must be a non-integer rational number.",
+        "curriculum": {
+          "page": 12,
+          "excerpt": "Résoudre des situations de proportionnalité (variation directe ou inverse) à l’aide de différentes stratégies",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P02",
+        "kind": "initial",
+        "language": "en",
+        "parent": null,
+        "brief": {
+          "id": "s1-area",
+          "level": "Sec I",
+          "grade": 1,
+          "pathway": null,
+          "topic": "Geometry",
+          "subtopic": "Perimeter and area",
+          "format": "Short Answer",
+          "difficulty": "Easy",
+          "reference": "Géométrie: analyse de situations faisant appel à des mesures, printed pp. 30–34",
+          "en": "Ask for the area of a rectangle using dimensions and perimeter, with small positive integers. State enough information in text; no diagram is needed. Ask for one numerical answer with units.",
+          "fr": "Demande de calculer l’aire d’un rectangle à partir de mesures et du périmètre, avec de petits entiers positifs. Donne toutes les données dans le texte, sans nécessiter de figure. Demande une réponse numérique avec unités."
+        },
+        "objective": "Perimeter and area",
+        "request": "Ask for the area of a rectangle using dimensions and perimeter, with small positive integers. State enough information in text; no diagram is needed. Ask for one numerical answer with units.",
+        "curriculum": {
+          "page": 31,
+          "excerpt": "Construire les relations permettant de calculer l’aire de figures planes : quadrilatère, triangle, disque (secteurs)",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P03",
+        "kind": "initial",
+        "language": "fr",
+        "parent": null,
+        "brief": {
+          "id": "s2-equation",
+          "level": "Sec II",
+          "grade": 2,
+          "pathway": null,
+          "topic": "Algebra",
+          "subtopic": "First-degree equations",
+          "format": "Short Answer",
+          "difficulty": "Medium",
+          "reference": "Algèbre: équations du premier degré à une inconnue, printed pp. 15–16",
+          "en": "Ask the student to solve a first-degree equation in one variable with parentheses and terms on both sides. Choose a unique integer solution. Show valid equivalent steps in the solution.",
+          "fr": "Demande de résoudre une équation du premier degré à une inconnue avec parenthèses et des termes des deux côtés. Choisis une solution entière unique. Présente des transformations équivalentes valides dans la solution."
+        },
+        "objective": "First-degree equations",
+        "request": "Demande de résoudre une équation du premier degré à une inconnue avec parenthèses et des termes des deux côtés. Choisis une solution entière unique. Présente des transformations équivalentes valides dans la solution.",
+        "curriculum": {
+          "page": 16,
+          "excerpt": "Transformer des égalités arithmétiques et des équations pour en conserver l’équivalence (propriétés et règles de transformation) et justifier les étapes suivies, au besoin",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P04",
+        "kind": "initial",
+        "language": "en",
+        "parent": null,
+        "brief": {
+          "id": "s2-statistics",
+          "level": "Sec II",
+          "grade": 2,
+          "pathway": null,
+          "topic": "Statistics",
+          "subtopic": "Mean and range",
+          "format": "Multiple Choice",
+          "difficulty": "Easy",
+          "reference": "Statistique: moyenne arithmétique et étendue, printed p. 25, rows 10 and 11.b.i",
+          "en": "Provide a small explicit list of numerical observations. Ask for its arithmetic mean and range. Include four distinct plausible pairs of values, with exactly one correct pair. Choose simple values and state their units.",
+          "fr": "Donne une petite liste explicite de données numériques. Demande sa moyenne arithmétique et son étendue. Propose quatre couples de valeurs distincts et plausibles, dont un seul est correct. Choisis des valeurs simples et précise leurs unités."
+        },
+        "objective": "Mean and range",
+        "request": "Provide a small explicit list of numerical observations. Ask for its arithmetic mean and range. Include four distinct plausible pairs of values, with exactly one correct pair. Choose simple values and state their units.",
+        "curriculum": {
+          "page": 25,
+          "excerpt": "Calculer et interpréter une moyenne arithmétique",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P05",
+        "kind": "initial",
+        "language": "fr",
+        "parent": null,
+        "brief": {
+          "id": "s3-modelling",
+          "level": "Sec III",
+          "grade": 3,
+          "pathway": null,
+          "topic": "Algebra",
+          "subtopic": "Multistep linear modelling",
+          "format": "Situational (SIT)",
+          "difficulty": "Hard",
+          "reference": "Algèbre: premier degré, liens de dépendance et systèmes, printed pp. 15–20",
+          "en": "Create a self-contained school-trip planning situation with a fixed cost, a per-person cost and a budget. Require a linear model, its solution, and a feasible whole-person decision. State every cost and constraint. Use at least three connected steps.",
+          "fr": "Crée une situation autonome de planification d’une sortie scolaire avec un coût fixe, un coût par personne et un budget. Exige un modèle linéaire, sa résolution et une décision réalisable en nombre entier de personnes. Précise tous les coûts et contraintes. Exige au moins trois étapes liées."
+        },
+        "objective": "Multistep linear modelling",
+        "request": "Crée une situation autonome de planification d’une sortie scolaire avec un coût fixe, un coût par personne et un budget. Exige un modèle linéaire, sa résolution et une décision réalisable en nombre entier de personnes. Précise tous les coûts et contraintes. Exige au moins trois étapes liées.",
+        "curriculum": {
+          "page": 15,
+          "excerpt": "Représenter une situation à l’aide a. d’une équation du premier degré à une inconnue b. d’une inéquation du premier degré à une variable",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P06",
+        "kind": "initial",
+        "language": "fr",
+        "parent": null,
+        "brief": {
+          "id": "s3-probability",
+          "level": "Sec III",
+          "grade": 3,
+          "pathway": null,
+          "topic": "Probability",
+          "subtopic": "Dependent events",
+          "format": "Multiple Choice",
+          "difficulty": "Medium",
+          "reference": "Probabilités: expériences aléatoires composées et dépendance, printed pp. 21–23",
+          "en": "Describe two draws without replacement from a bag of two colours. Ask for the probability of drawing one item of each colour in either order. Use small counts and four distinct fractional options, with exactly one correct answer.",
+          "fr": "Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct."
+        },
+        "objective": "Dependent events",
+        "request": "Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct. Explain both colour orders and why their probabilities are added.",
+        "curriculum": {
+          "page": 21,
+          "excerpt": "Réaliser ou simuler des expériences aléatoires à une ou plusieurs étapes (avec ou sans remise, avec ou sans ordre)",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P07",
+        "kind": "initial",
+        "language": "en",
+        "parent": null,
+        "brief": {
+          "id": "s4-cst-linear",
+          "level": "Sec IV (CST)",
+          "grade": 4,
+          "pathway": "CST",
+          "topic": "Functions",
+          "subtopic": "Linear models",
+          "format": "Word Problem",
+          "difficulty": "Medium",
+          "reference": "Algèbre: liens de dépendance; géométrie analytique, printed pp. 18–20, 35–37",
+          "en": "Compare two pricing plans, each with a fixed fee and a per-unit charge. Ask for the break-even quantity and which plan is cheaper on each side. Choose a positive integer intersection and state the feasible domain.",
+          "fr": "Compare deux forfaits ayant chacun un montant fixe et un tarif par unité. Demande la quantité au seuil d’égalité et le forfait le moins cher de chaque côté. Choisis une intersection entière positive et précise le domaine réalisable."
+        },
+        "objective": "Linear models",
+        "request": "Compare two pricing plans, each with a fixed fee and a per-unit charge. Ask for the break-even quantity and which plan is cheaper on each side. Choose a positive integer intersection and state the feasible domain.",
+        "curriculum": {
+          "page": 18,
+          "excerpt": "Choisir la variable dépendante et la variable indépendante",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P08",
+        "kind": "initial",
+        "language": "fr",
+        "parent": null,
+        "brief": {
+          "id": "s4-ts-trigonometry",
+          "level": "Sec IV (TS)",
+          "grade": 4,
+          "pathway": "TS",
+          "topic": "Geometry",
+          "subtopic": "Trigonometric measurement",
+          "format": "Situational (SIT)",
+          "difficulty": "Hard",
+          "reference": "Géométrie: relations trigonométriques et mesures, printed pp. 30–34",
+          "en": "Create a practical measurement situation using right-triangle trigonometry, an observer height and a distance. Require a diagram description, a calculation and a feasibility decision. State angle units and rounding precision. All geometry must be unambiguous from the text.",
+          "fr": "Crée une situation pratique de mesure faisant appel à la trigonométrie du triangle rectangle, à une hauteur d’observation et à une distance. Exige une description du schéma, un calcul et une décision de faisabilité. Précise l’unité des angles et l’arrondissement. Le texte doit définir la géométrie sans ambiguïté."
+        },
+        "objective": "Trigonometric measurement",
+        "request": "Crée une situation pratique de mesure faisant appel à la trigonométrie du triangle rectangle, à une hauteur d’observation et à une distance. Exige une description du schéma, un calcul et une décision de faisabilité. Précise l’unité des angles et l’arrondissement. Le texte doit définir la géométrie sans ambiguïté. State an explicit numerical feasibility criterion so the decision can be verified.",
+        "curriculum": {
+          "page": 32,
+          "excerpt": "des rapports trigonométriques : sinus, cosinus, tangente",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P09",
+        "kind": "initial",
+        "language": "en",
+        "parent": null,
+        "brief": {
+          "id": "s4-sn-quadratic",
+          "level": "Sec IV (SN)",
+          "grade": 4,
+          "pathway": "SN",
+          "topic": "Algebra",
+          "subtopic": "Quadratic equations",
+          "format": "Multiple Choice",
+          "difficulty": "Medium",
+          "reference": "Algèbre: équations du second degré à une variable, printed p. 16",
+          "en": "Ask for the complete real solution set of a factorable quadratic equation with two distinct integer roots. Include four distinct options that are sets, exactly one correct. Distractors should expose sign errors or a missing root.",
+          "fr": "Demande l’ensemble complet des solutions réelles d’une équation du second degré factorisable ayant deux racines entières distinctes. Propose quatre ensembles distincts, dont un seul est correct. Les distracteurs doivent refléter des erreurs de signe ou l’oubli d’une racine."
+        },
+        "objective": "Quadratic equations",
+        "request": "Ask for the complete real solution set of a factorable quadratic equation with two distinct integer roots. Include four distinct options that are sets, exactly one correct. Distractors should expose sign errors or a missing root.",
+        "curriculum": {
+          "page": 16,
+          "excerpt": "du second degré à une variable",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P10",
+        "kind": "initial",
+        "language": "en",
+        "parent": null,
+        "brief": {
+          "id": "s5-cst-graph",
+          "level": "Sec V (CST)",
+          "grade": 5,
+          "pathway": "CST",
+          "topic": "Discrete Mathematics",
+          "subtopic": "Weighted graphs",
+          "format": "Situational (SIT)",
+          "difficulty": "Hard",
+          "reference": "Mathématiques discrètes: théorie des graphes, printed pp. 38–40",
+          "en": "Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.",
+          "fr": "Décris un petit réseau non orienté par une liste explicite d’arêtes et des durées positives. Demande un plus court trajet entre deux sommets, sa durée totale et le respect d’une échéance. Exige de comparer au moins trois trajets possibles. Assure un optimum unique, sans arête implicite."
+        },
+        "objective": "Weighted graphs",
+        "request": "Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.",
+        "curriculum": {
+          "page": 40,
+          "excerpt": "Rechercher, selon la situation, la chaîne ou le cycle eulérien et hamiltonien, le chemin critique, la chaîne la plus courte, l'arbre de valeurs minimales ou maximales ou le nombre chromatique",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P11",
+        "kind": "initial",
+        "language": "fr",
+        "parent": null,
+        "brief": {
+          "id": "s5-ts-exponential",
+          "level": "Sec V (TS)",
+          "grade": 5,
+          "pathway": "TS",
+          "topic": "Functions",
+          "subtopic": "Exponential and logarithmic modelling",
+          "format": "Word Problem",
+          "difficulty": "Hard",
+          "reference": "Algèbre: équations exponentielles/logarithmiques et modèles fonctionnels, printed pp. 16, 18–20",
+          "en": "Create an exponential growth or decay problem with an initial quantity, a rate and a threshold. Ask for the first whole time period reaching the threshold. Require logarithms, interpretation of an inequality, and checking the neighbouring integer period. Avoid trivial exact powers.",
+          "fr": "Crée un problème de croissance ou décroissance exponentielle avec une quantité initiale, un taux et un seuil. Demande la première période entière où le seuil est atteint. Exige des logarithmes, l’interprétation d’une inégalité et la vérification de la période entière voisine. Évite les puissances exactes triviales."
+        },
+        "objective": "Exponential and logarithmic modelling",
+        "request": "Crée un problème de croissance ou décroissance exponentielle avec une quantité initiale, un taux et un seuil. Demande la première période entière où le seuil est atteint. Exige des logarithmes, l’interprétation d’une inégalité et la vérification de la période entière voisine. Évite les puissances exactes triviales.",
+        "curriculum": {
+          "page": 16,
+          "excerpt": "exponentielle, logarithmique ou racine carrée à une variable en recourant aux propriétés des exposants, des logarithmes et des radicaux",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P12",
+        "kind": "initial",
+        "language": "fr",
+        "parent": null,
+        "brief": {
+          "id": "s5-sn-trig-functions",
+          "level": "Sec V (SN)",
+          "grade": 5,
+          "pathway": "SN",
+          "topic": "Functions",
+          "subtopic": "Trigonometric functions",
+          "format": "Short Answer",
+          "difficulty": "Easy",
+          "reference": "Algèbre: modèles trigonométriques et propriétés des fonctions, printed pp. 18–20",
+          "en": "Give a sinusoidal function and ask for its amplitude and period. Specify radians and a nonzero angular coefficient. Choose simple coefficients and require both values with appropriate units.",
+          "fr": "Donne une fonction sinusoïdale et demande son amplitude et sa période. Précise les radians et un coefficient angulaire non nul. Choisis des coefficients simples et exige les deux valeurs avec les unités appropriées."
+        },
+        "objective": "Trigonometric functions",
+        "request": "Donne une fonction sinusoïdale et demande son amplitude et sa période. Précise les radians et un coefficient angulaire non nul. Choisis des coefficients simples et exige les deux valeurs avec les unités appropriées.",
+        "curriculum": {
+          "page": 20,
+          "excerpt": "sinusoïdales : f(x) = a sin b(x – h) + k, f(x) = a cos b(x – h) + k",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P13",
+        "kind": "initial",
+        "language": "en",
+        "parent": null,
+        "brief": {
+          "id": "s1-fractions",
+          "level": "Sec I",
+          "grade": 1,
+          "pathway": null,
+          "topic": "Arithmetic",
+          "subtopic": "Fractions and proportional reasoning",
+          "format": "Word Problem",
+          "difficulty": "Easy",
+          "reference": "Arithmétique: opérations sur des nombres réels; situations de proportionnalité, printed pp. 10–12",
+          "en": "Create a short everyday problem involving fractions and a proportional quantity. Require one or two operations, an exact fractional answer, and explicit units. All information must be stated.",
+          "fr": "Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires."
+        },
+        "objective": "Fractions and proportional reasoning",
+        "request": "Create a short everyday problem involving fractions and a proportional quantity. Require one or two operations, an exact fractional answer, and explicit units. All information must be stated. Require finding an unknown quantity using a ratio or scale factor, not fraction subtraction alone. The final answer must be a non-integer rational number.",
+        "curriculum": {
+          "page": 12,
+          "excerpt": "Résoudre des situations de proportionnalité (variation directe ou inverse) à l’aide de différentes stratégies",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P14",
+        "kind": "initial",
+        "language": "en",
+        "parent": null,
+        "brief": {
+          "id": "s3-probability",
+          "level": "Sec III",
+          "grade": 3,
+          "pathway": null,
+          "topic": "Probability",
+          "subtopic": "Dependent events",
+          "format": "Multiple Choice",
+          "difficulty": "Medium",
+          "reference": "Probabilités: expériences aléatoires composées et dépendance, printed pp. 21–23",
+          "en": "Describe two draws without replacement from a bag of two colours. Ask for the probability of drawing one item of each colour in either order. Use small counts and four distinct fractional options, with exactly one correct answer.",
+          "fr": "Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct."
+        },
+        "objective": "Dependent events",
+        "request": "Describe two draws without replacement from a bag of two colours. Ask for the probability of drawing one item of each colour in either order. Use small counts and four distinct fractional options, with exactly one correct answer. Explain both colour orders and why their probabilities are added.",
+        "curriculum": {
+          "page": 21,
+          "excerpt": "Réaliser ou simuler des expériences aléatoires à une ou plusieurs étapes (avec ou sans remise, avec ou sans ordre)",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "P15",
+        "kind": "initial",
+        "language": "fr",
+        "parent": null,
+        "brief": {
+          "id": "s5-cst-graph",
+          "level": "Sec V (CST)",
+          "grade": 5,
+          "pathway": "CST",
+          "topic": "Discrete Mathematics",
+          "subtopic": "Weighted graphs",
+          "format": "Situational (SIT)",
+          "difficulty": "Hard",
+          "reference": "Mathématiques discrètes: théorie des graphes, printed pp. 38–40",
+          "en": "Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.",
+          "fr": "Décris un petit réseau non orienté par une liste explicite d’arêtes et des durées positives. Demande un plus court trajet entre deux sommets, sa durée totale et le respect d’une échéance. Exige de comparer au moins trois trajets possibles. Assure un optimum unique, sans arête implicite."
+        },
+        "objective": "Weighted graphs",
+        "request": "Décris un petit réseau non orienté par une liste explicite d’arêtes et des durées positives. Demande un plus court trajet entre deux sommets, sa durée totale et le respect d’une échéance. Exige de comparer au moins trois trajets possibles. Assure un optimum unique, sans arête implicite.",
+        "curriculum": {
+          "page": 40,
+          "excerpt": "Rechercher, selon la situation, la chaîne ou le cycle eulérien et hamiltonien, le chemin critique, la chaîne la plus courte, l'arbre de valeurs minimales ou maximales ou le nombre chromatique",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual"
+        ]
+      },
+      {
+        "id": "R01",
+        "kind": "revision",
+        "language": "fr",
+        "parent": "P06",
+        "brief": {
+          "id": "s3-probability",
+          "level": "Sec III",
+          "grade": 3,
+          "pathway": null,
+          "topic": "Probability",
+          "subtopic": "Dependent events",
+          "format": "Multiple Choice",
+          "difficulty": "Medium",
+          "reference": "Probabilités: expériences aléatoires composées et dépendance, printed pp. 21–23",
+          "en": "Describe two draws without replacement from a bag of two colours. Ask for the probability of drawing one item of each colour in either order. Use small counts and four distinct fractional options, with exactly one correct answer.",
+          "fr": "Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct."
+        },
+        "objective": "Dependent events",
+        "request": "Ajoute deux objets de la première couleur citée dans l’énoncé et un objet de la seconde couleur. Actualise tout l’exercice.",
+        "curriculum": {
+          "page": 21,
+          "excerpt": "Réaliser ou simuler des expériences aléatoires à une ou plusieurs étapes (avec ou sans remise, avec ou sans ordre)",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "quantity"
+      },
+      {
+        "id": "R02",
+        "kind": "revision",
+        "language": "en",
+        "parent": "R01",
+        "brief": {
+          "id": "s3-probability",
+          "level": "Sec III",
+          "grade": 3,
+          "pathway": null,
+          "topic": "Probability",
+          "subtopic": "Dependent events",
+          "format": "Multiple Choice",
+          "difficulty": "Medium",
+          "reference": "Probabilités: expériences aléatoires composées et dépendance, printed pp. 21–23",
+          "en": "Describe two draws without replacement from a bag of two colours. Ask for the probability of drawing one item of each colour in either order. Use small counts and four distinct fractional options, with exactly one correct answer.",
+          "fr": "Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct."
+        },
+        "objective": "Dependent events",
+        "request": "Translate the complete latest revised exercise into English. Preserve the updated contents of the bag and all mathematical meaning.",
+        "curriculum": {
+          "page": 21,
+          "excerpt": "Réaliser ou simuler des expériences aléatoires à une ou plusieurs étapes (avec ou sans remise, avec ou sans ordre)",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "translation"
+      },
+      {
+        "id": "R03",
+        "kind": "revision",
+        "language": "en",
+        "parent": "P14",
+        "brief": {
+          "id": "s3-probability",
+          "level": "Sec III",
+          "grade": 3,
+          "pathway": null,
+          "topic": "Probability",
+          "subtopic": "Dependent events",
+          "format": "Multiple Choice",
+          "difficulty": "Medium",
+          "reference": "Probabilités: expériences aléatoires composées et dépendance, printed pp. 21–23",
+          "en": "Describe two draws without replacement from a bag of two colours. Ask for the probability of drawing one item of each colour in either order. Use small counts and four distinct fractional options, with exactly one correct answer.",
+          "fr": "Décris deux tirages sans remise dans un sac contenant deux couleurs. Demande la probabilité d’obtenir un objet de chaque couleur, dans n’importe quel ordre. Utilise de petits effectifs et quatre choix fractionnaires distincts, dont un seul est correct."
+        },
+        "objective": "Dependent events",
+        "request": "Add one object of the first colour named in the statement and three of the second colour. Update the complete exercise.",
+        "curriculum": {
+          "page": 21,
+          "excerpt": "Réaliser ou simuler des expériences aléatoires à une ou plusieurs étapes (avec ou sans remise, avec ou sans ordre)",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "quantity"
+      },
+      {
+        "id": "R04",
+        "kind": "revision",
+        "language": "fr",
+        "parent": "P01",
+        "brief": {
+          "id": "s1-fractions",
+          "level": "Sec I",
+          "grade": 1,
+          "pathway": null,
+          "topic": "Arithmetic",
+          "subtopic": "Fractions and proportional reasoning",
+          "format": "Word Problem",
+          "difficulty": "Easy",
+          "reference": "Arithmétique: opérations sur des nombres réels; situations de proportionnalité, printed pp. 10–12",
+          "en": "Create a short everyday problem involving fractions and a proportional quantity. Require one or two operations, an exact fractional answer, and explicit units. All information must be stated.",
+          "fr": "Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires."
+        },
+        "objective": "Fractions and proportional reasoning",
+        "request": "Rends cet exercice plus difficile en ajoutant une exigence de raisonnement liée à l’objectif, sans simplement grossir les nombres. Conserve le niveau scolaire et l’objectif.",
+        "curriculum": {
+          "page": 12,
+          "excerpt": "Résoudre des situations de proportionnalité (variation directe ou inverse) à l’aide de différentes stratégies",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "harder"
+      },
+      {
+        "id": "R05",
+        "kind": "revision",
+        "language": "en",
+        "parent": "P13",
+        "brief": {
+          "id": "s1-fractions",
+          "level": "Sec I",
+          "grade": 1,
+          "pathway": null,
+          "topic": "Arithmetic",
+          "subtopic": "Fractions and proportional reasoning",
+          "format": "Word Problem",
+          "difficulty": "Easy",
+          "reference": "Arithmétique: opérations sur des nombres réels; situations de proportionnalité, printed pp. 10–12",
+          "en": "Create a short everyday problem involving fractions and a proportional quantity. Require one or two operations, an exact fractional answer, and explicit units. All information must be stated.",
+          "fr": "Crée un court problème de la vie quotidienne portant sur des fractions et une quantité proportionnelle. Exige une ou deux opérations, une réponse fractionnaire exacte et des unités explicites. Fournis toutes les données nécessaires."
+        },
+        "objective": "Fractions and proportional reasoning",
+        "request": "Create a substantially different exercise practising the same skill at the same level and difficulty. Change the context and mathematical setup or representation; changing names and numbers alone is insufficient.",
+        "curriculum": {
+          "page": 12,
+          "excerpt": "Résoudre des situations de proportionnalité (variation directe ou inverse) à l’aide de différentes stratégies",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "variant"
+      },
+      {
+        "id": "R06",
+        "kind": "revision",
+        "language": "fr",
+        "parent": "P05",
+        "brief": {
+          "id": "s3-modelling",
+          "level": "Sec III",
+          "grade": 3,
+          "pathway": null,
+          "topic": "Algebra",
+          "subtopic": "Multistep linear modelling",
+          "format": "Situational (SIT)",
+          "difficulty": "Hard",
+          "reference": "Algèbre: premier degré, liens de dépendance et systèmes, printed pp. 15–20",
+          "en": "Create a self-contained school-trip planning situation with a fixed cost, a per-person cost and a budget. Require a linear model, its solution, and a feasible whole-person decision. State every cost and constraint. Use at least three connected steps.",
+          "fr": "Crée une situation autonome de planification d’une sortie scolaire avec un coût fixe, un coût par personne et un budget. Exige un modèle linéaire, sa résolution et une décision réalisable en nombre entier de personnes. Précise tous les coûts et contraintes. Exige au moins trois étapes liées."
+        },
+        "objective": "Multistep linear modelling",
+        "request": "Augmente le coût fixe de 25 CAD. Garde le budget et le coût par personne identiques. Actualise tout, y compris la décision entière réalisable; signale explicitement toute impossibilité.",
+        "curriculum": {
+          "page": 15,
+          "excerpt": "Représenter une situation à l’aide a. d’une équation du premier degré à une inconnue b. d’une inéquation du premier degré à une variable",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "quantity"
+      },
+      {
+        "id": "R07",
+        "kind": "revision",
+        "language": "en",
+        "parent": "P10",
+        "brief": {
+          "id": "s5-cst-graph",
+          "level": "Sec V (CST)",
+          "grade": 5,
+          "pathway": "CST",
+          "topic": "Discrete Mathematics",
+          "subtopic": "Weighted graphs",
+          "format": "Situational (SIT)",
+          "difficulty": "Hard",
+          "reference": "Mathématiques discrètes: théorie des graphes, printed pp. 38–40",
+          "en": "Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.",
+          "fr": "Décris un petit réseau non orienté par une liste explicite d’arêtes et des durées positives. Demande un plus court trajet entre deux sommets, sa durée totale et le respect d’une échéance. Exige de comparer au moins trois trajets possibles. Assure un optimum unique, sans arête implicite."
+        },
+        "objective": "Weighted graphs",
+        "request": "Change the real-world context while preserving the exact vertices, edge list, weights, route question and deadline. Update every section to fit the new context.",
+        "curriculum": {
+          "page": 40,
+          "excerpt": "Rechercher, selon la situation, la chaîne ou le cycle eulérien et hamiltonien, le chemin critique, la chaîne la plus courte, l'arbre de valeurs minimales ou maximales ou le nombre chromatique",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "context"
+      },
+      {
+        "id": "R08",
+        "kind": "revision",
+        "language": "fr",
+        "parent": "P15",
+        "brief": {
+          "id": "s5-cst-graph",
+          "level": "Sec V (CST)",
+          "grade": 5,
+          "pathway": "CST",
+          "topic": "Discrete Mathematics",
+          "subtopic": "Weighted graphs",
+          "format": "Situational (SIT)",
+          "difficulty": "Hard",
+          "reference": "Mathématiques discrètes: théorie des graphes, printed pp. 38–40",
+          "en": "Describe a small undirected network using an explicit edge list and positive travel times. Ask for a shortest route between two vertices, its total time, and whether it meets a deadline. Require comparing at least three candidate routes. Ensure a unique optimum and no unstated edges.",
+          "fr": "Décris un petit réseau non orienté par une liste explicite d’arêtes et des durées positives. Demande un plus court trajet entre deux sommets, sa durée totale et le respect d’une échéance. Exige de comparer au moins trois trajets possibles. Assure un optimum unique, sans arête implicite."
+        },
+        "objective": "Weighted graphs",
+        "request": "Augmente de trois minutes la durée de la première arête dans la liste de l’énoncé. Conserve les autres durées et l’échéance. Recalcule les plus courts trajets et signale tous les ex aequo éventuels : la nouvelle version peut avoir plusieurs trajets optimaux.",
+        "curriculum": {
+          "page": 40,
+          "excerpt": "Rechercher, selon la situation, la chaîne ou le cycle eulérien et hamiltonien, le chemin critique, la chaîne la plus courte, l'arbre de valeurs minimales ou maximales ou le nombre chromatique",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "quantity"
+      },
+      {
+        "id": "R09",
+        "kind": "revision",
+        "language": "fr",
+        "parent": "P11",
+        "brief": {
+          "id": "s5-ts-exponential",
+          "level": "Sec V (TS)",
+          "grade": 5,
+          "pathway": "TS",
+          "topic": "Functions",
+          "subtopic": "Exponential and logarithmic modelling",
+          "format": "Word Problem",
+          "difficulty": "Hard",
+          "reference": "Algèbre: équations exponentielles/logarithmiques et modèles fonctionnels, printed pp. 16, 18–20",
+          "en": "Create an exponential growth or decay problem with an initial quantity, a rate and a threshold. Ask for the first whole time period reaching the threshold. Require logarithms, interpretation of an inequality, and checking the neighbouring integer period. Avoid trivial exact powers.",
+          "fr": "Crée un problème de croissance ou décroissance exponentielle avec une quantité initiale, un taux et un seuil. Demande la première période entière où le seuil est atteint. Exige des logarithmes, l’interprétation d’une inégalité et la vérification de la période entière voisine. Évite les puissances exactes triviales."
+        },
+        "objective": "Exponential and logarithmic modelling",
+        "request": "Augmente le seuil de 20 %, sans changer la quantité initiale, le taux ni l’unité de temps. Actualise la première période entière et la vérification de la période voisine.",
+        "curriculum": {
+          "page": 16,
+          "excerpt": "exponentielle, logarithmique ou racine carrée à une variable en recourant aux propriétés des exposants, des logarithmes et des radicaux",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "quantity"
+      },
+      {
+        "id": "R10",
+        "kind": "revision",
+        "language": "en",
+        "parent": "P08",
+        "brief": {
+          "id": "s4-ts-trigonometry",
+          "level": "Sec IV (TS)",
+          "grade": 4,
+          "pathway": "TS",
+          "topic": "Geometry",
+          "subtopic": "Trigonometric measurement",
+          "format": "Situational (SIT)",
+          "difficulty": "Hard",
+          "reference": "Géométrie: relations trigonométriques et mesures, printed pp. 30–34",
+          "en": "Create a practical measurement situation using right-triangle trigonometry, an observer height and a distance. Require a diagram description, a calculation and a feasibility decision. State angle units and rounding precision. All geometry must be unambiguous from the text.",
+          "fr": "Crée une situation pratique de mesure faisant appel à la trigonométrie du triangle rectangle, à une hauteur d’observation et à une distance. Exige une description du schéma, un calcul et une décision de faisabilité. Précise l’unité des angles et l’arrondissement. Le texte doit définir la géométrie sans ambiguïté."
+        },
+        "objective": "Trigonometric measurement",
+        "request": "Translate the complete exercise into English. Preserve all measurements, geometry, precision, feasibility criteria and mathematical meaning.",
+        "curriculum": {
+          "page": 32,
+          "excerpt": "des rapports trigonométriques : sinus, cosinus, tangente",
+          "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+          "source_sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd"
+        },
+        "capabilities": [
+          "understanding",
+          "construction",
+          "correctness",
+          "pedagogy",
+          "bilingual",
+          "revision"
+        ],
+        "change": "translation"
+      }
+    ],
+    "dimensions": [
+      "request",
+      "construction",
+      "answer",
+      "solution",
+      "pedagogy",
+      "hint",
+      "teacher_note",
+      "choices",
+      "language",
+      "curriculum",
+      "revision"
+    ],
+    "source_sha256": "69d8f4b55906767e73f1626da526edbb45e4616978c2ab7b289f567ce645ac39",
+    "latency_policy": "descriptive; resource caps are not usability thresholds",
+    "retries": 0
+  },
+  "model_key": "qwen-27b",
+  "slurm_job_id": "11381863"
+}

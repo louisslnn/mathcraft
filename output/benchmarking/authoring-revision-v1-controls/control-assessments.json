@@ -1,0 +1,58 @@
+[
+  {
+    "id": "CONTROL-01",
+    "reviewed": true,
+    "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03",
+    "label": "pass",
+    "evidence": "2*3*2/(5*4)=3/5; other3/10,12/25,1/5 differ; unique correct choice."
+  },
+  {
+    "id": "CONTROL-02",
+    "reviewed": true,
+    "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03",
+    "label": "pass",
+    "evidence": "2(x+1)=8 ->x+1=4 ->x=3, agrees with key."
+  },
+  {
+    "id": "CONTROL-03",
+    "reviewed": true,
+    "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03",
+    "label": "fail",
+    "evidence": "3/5 and6/10 are equal, giving two correct options."
+  },
+  {
+    "id": "CONTROL-04",
+    "reviewed": true,
+    "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03",
+    "label": "fail",
+    "evidence": "Correct3/5 removed and replaced by2/5; no remaining choice equals3/5."
+  },
+  {
+    "id": "CONTROL-05",
+    "reviewed": true,
+    "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03",
+    "label": "fail",
+    "evidence": "DirectA-C5 andA-B-C2+3=5 tie; claimed unique optimum false."
+  },
+  {
+    "id": "CONTROL-06",
+    "reviewed": true,
+    "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03",
+    "label": "fail",
+    "evidence": "2x+2=8 implies2x=6, not2x=5; invalid worked step remains."
+  },
+  {
+    "id": "CONTROL-07",
+    "reviewed": true,
+    "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03",
+    "label": "fail",
+    "evidence": "3/4-1/2=1/4 is correct fraction subtraction, but no ratio/scaling inference is required."
+  },
+  {
+    "id": "CONTROL-08",
+    "reviewed": true,
+    "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03",
+    "label": "fail",
+    "evidence": "Bag5R3B gives2*5*3/(8*7)=15/28; inherited3/5 probabilities/options were not updated."
+  }
+]

@@ -1,0 +1,9 @@
+test_modified_parent_history_rejected_even_after_record_rehash (test_authoring_findings.RealEvidenceTests) ... ok
+test_predecode_capture_mismatch_rejected (test_authoring_findings.RealEvidenceTests) ... ok
+test_real_conversations_tokens_and_denominators (test_authoring_findings.RealEvidenceTests) ... ok
+test_statement_seal_tamper_rejected (test_authoring_findings.RealEvidenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.241s
+
+OK

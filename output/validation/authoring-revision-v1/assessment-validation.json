@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-03",
+  "campaign_tests": 25,
+  "real_evidence_tests": 4,
+  "all_passed": true,
+  "selected_source_and_evidence_secret_pattern_hits": 0,
+  "findings": "output/benchmarking/authoring-revision-v1-comparison/findings.md"
+}

@@ -1,0 +1,653 @@
+{
+  "answers": [
+    {
+      "audit_id": "AUDIT-001",
+      "reviewed": true,
+      "independent_answer": "Amplitude 10 °C; period 10π days.",
+      "calculations": "abs(10)=10; 2π/0.2=10π. Seasonal context is implausible but formula is solvable.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-002",
+      "reviewed": true,
+      "independent_answer": "Add 1/2 cup sugar; new total 5/4 cup.",
+      "calculations": "(3/4)/(1/2)=3/2; new sugar=(3/2)(5/6)=5/4; added=5/4-3/4=1/2.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-003",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-004",
+      "reviewed": true,
+      "independent_answer": "Window 5.6016603057 m above drone; 18.1016603057 m above ground; feasible under specified criteria.",
+      "calculations": "8*tan(35 degrees)=5.601660305677676; 8>=4 and vertical difference <=6.5. Point camera/drone and horizontal distance taken as defined in text.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-005",
+      "reviewed": true,
+      "independent_answer": "First whole period 19; crossing 18.0123943052.",
+      "calculations": "Log crossing=18.012394305160; exact rational integer check: preceding=50.079283082509, selected=44.069769112608; threshold=50.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-006",
+      "reviewed": true,
+      "independent_answer": "4/7",
+      "calculations": "Both disjoint orders: (4/7)(3/6)+(3/7)(4/6); exact Fraction = 4/7.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-007",
+      "reviewed": true,
+      "independent_answer": "Minimum 75; optimal routes ['A-B-D-E-Z']; deadline 95 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", 15], [\"A\", \"D\", 60], [\"B\", \"C\", 10], [\"B\", \"D\", 20], [\"C\", \"D\", 30], [\"C\", \"E\", 40], [\"D\", \"E\", 15], [\"E\", \"Z\", 25], [\"B\", \"E\", 50]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"75\", \"route\": \"A-B-D-E-Z\"}, {\"duration\": \"90\", \"route\": \"A-B-C-E-Z\"}, {\"duration\": \"90\", \"route\": \"A-B-E-Z\"}, {\"duration\": \"95\", \"route\": \"A-B-C-D-E-Z\"}, {\"duration\": \"100\", \"route\": \"A-D-E-Z\"}, {\"duration\": \"130\", \"route\": \"A-B-D-C-E-Z\"}, {\"duration\": \"155\", \"route\": \"A-D-B-C-E-Z\"}, {\"duration\": \"155\", \"route\": \"A-D-B-E-Z\"}, {\"duration\": \"155\", \"route\": \"A-D-C-E-Z\"}, {\"duration\": \"175\", \"route\": \"A-D-C-B-E-Z\"}], \"minimum\": \"75\", \"optimal\": [\"A-B-D-E-Z\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-008",
+      "reviewed": true,
+      "independent_answer": "51 students; maximum cost CAD 2132.50; 58 cost CAD 2360 and are infeasible.",
+      "calculations": "floor((2150-475)/32.50)=51; 475+51*32.50=2132.50; 475+58*32.50=2360.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-009",
+      "reviewed": true,
+      "independent_answer": "5/9",
+      "calculations": "Both disjoint orders: (4/9)(5/8)+(5/9)(4/8); exact Fraction = 5/9.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-010",
+      "reviewed": true,
+      "independent_answer": "Height 22.3076814990 m -> 22.3 m; feasible (<35.0 m).",
+      "calculations": "45*tan(24.5 degrees)+1.8=22.30768149896631; right triangle uses instrument-level horizontal and window height minus eye height, not ground-level instrument vertex.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-011",
+      "reviewed": true,
+      "independent_answer": "Minimum 75; optimal routes ['A-B-D-E-Z']; deadline 95 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", 15], [\"A\", \"D\", 60], [\"B\", \"C\", 10], [\"B\", \"D\", 20], [\"C\", \"D\", 30], [\"C\", \"E\", 40], [\"D\", \"E\", 15], [\"E\", \"Z\", 25], [\"B\", \"E\", 50]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"75\", \"route\": \"A-B-D-E-Z\"}, {\"duration\": \"90\", \"route\": \"A-B-C-E-Z\"}, {\"duration\": \"90\", \"route\": \"A-B-E-Z\"}, {\"duration\": \"95\", \"route\": \"A-B-C-D-E-Z\"}, {\"duration\": \"100\", \"route\": \"A-D-E-Z\"}, {\"duration\": \"130\", \"route\": \"A-B-D-C-E-Z\"}, {\"duration\": \"155\", \"route\": \"A-D-B-C-E-Z\"}, {\"duration\": \"155\", \"route\": \"A-D-B-E-Z\"}, {\"duration\": \"155\", \"route\": \"A-D-C-E-Z\"}, {\"duration\": \"175\", \"route\": \"A-D-C-B-E-Z\"}], \"minimum\": \"75\", \"optimal\": [\"A-B-D-E-Z\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-012",
+      "reviewed": true,
+      "independent_answer": "No unique consistent answer: tree geometry contradicts stated height; falling direction and relative building/observer positions unspecified.",
+      "calculations": "At horizontal distance 5 m and elevation 60 degrees, vertical tree height would be 5*tan(60)=8.660254 m for a ground-level observation, not 20 m. Observer height is not supplied. Falling reach is tree length, but tip-building distance depends on felling direction and relative positions; 15 m base separation alone is insufficient for 10 m clearance.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-013",
+      "reviewed": true,
+      "independent_answer": "First whole period 17; crossing 16.5861504798.",
+      "calculations": "Log crossing=16.586150479776; exact rational integer check: preceding=64.668495716050, selected=56.908276230124; threshold=60.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-014",
+      "reviewed": true,
+      "independent_answer": "52 students; cost CAD 2140; 58 cost CAD 2335 and are infeasible.",
+      "calculations": "floor((2150-450)/32.50)=52; 450+52*32.50=2140; 450+58*32.50=2335.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-015",
+      "reviewed": true,
+      "independent_answer": "Minimum 12; optimal routes ['A-B-C-D-F', 'A-B-D-F']; deadline 18 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", 4], [\"A\", \"C\", 7], [\"B\", \"C\", 2], [\"B\", \"D\", 5], [\"C\", \"D\", 3], [\"C\", \"E\", 6], [\"D\", \"E\", 4], [\"D\", \"F\", 3], [\"E\", \"F\", 2]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"12\", \"route\": \"A-B-C-D-F\"}, {\"duration\": \"12\", \"route\": \"A-B-D-F\"}, {\"duration\": \"13\", \"route\": \"A-C-D-F\"}, {\"duration\": \"14\", \"route\": \"A-B-C-E-F\"}, {\"duration\": \"15\", \"route\": \"A-B-C-D-E-F\"}, {\"duration\": \"15\", \"route\": \"A-B-D-E-F\"}, {\"duration\": \"15\", \"route\": \"A-C-E-F\"}, {\"duration\": \"16\", \"route\": \"A-C-D-E-F\"}, {\"duration\": \"17\", \"route\": \"A-C-B-D-F\"}, {\"duration\": \"19\", \"route\": \"A-B-C-E-D-F\"}, {\"duration\": \"20\", \"route\": \"A-B-D-C-E-F\"}, {\"duration\": \"20\", \"route\": \"A-C-B-D-E-F\"}, {\"duration\": \"20\", \"route\": \"A-C-E-D-F\"}], \"minimum\": \"12\", \"optimal\": [\"A-B-C-D-F\", \"A-B-D-F\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-016",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-017",
+      "reviewed": true,
+      "independent_answer": "Minimum 1; optimal routes ['A-Z']; deadline 24 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", 2], [\"A\", \"C\", 4], [\"B\", \"C\", 3], [\"B\", \"D\", 5], [\"C\", \"D\", 1], [\"D\", \"E\", 6], [\"E\", \"F\", 2], [\"F\", \"G\", 3], [\"G\", \"H\", 4], [\"H\", \"I\", 1], [\"I\", \"J\", 2], [\"J\", \"K\", 3], [\"K\", \"L\", 1], [\"L\", \"M\", 2], [\"M\", \"N\", 3], [\"N\", \"O\", 1], [\"O\", \"P\", 2], [\"P\", \"Q\", 3], [\"Q\", \"R\", 1], [\"R\", \"S\", 2], [\"S\", \"T\", 3], [\"T\", \"U\", 1], [\"U\", \"V\", 2], [\"V\", \"W\", 3], [\"W\", \"X\", 1], [\"X\", \"Y\", 2], [\"Y\", \"Z\", 3], [\"Z\", \"A\", 1]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"1\", \"route\": \"A-Z\"}, {\"duration\": \"56\", \"route\": \"A-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z\"}, {\"duration\": \"57\", \"route\": \"A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z\"}, {\"duration\": \"58\", \"route\": \"A-B-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z\"}, {\"duration\": \"63\", \"route\": \"A-C-B-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z\"}], \"minimum\": \"1\", \"optimal\": [\"A-Z\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-018",
+      "reviewed": true,
+      "independent_answer": "Minimum 9; optimal routes ['A-B-D']; deadline 15 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", 5], [\"A\", \"C\", 8], [\"B\", \"C\", 3], [\"B\", \"D\", 4], [\"C\", \"D\", 6]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"9\", \"route\": \"A-B-D\"}, {\"duration\": \"14\", \"route\": \"A-B-C-D\"}, {\"duration\": \"14\", \"route\": \"A-C-D\"}, {\"duration\": \"15\", \"route\": \"A-C-B-D\"}], \"minimum\": \"9\", \"optimal\": [\"A-B-D\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-019",
+      "reviewed": true,
+      "independent_answer": "Mean 4 h; range 4 h.",
+      "calculations": "(2+3+4+5+6)/5=4; 6-2=4.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-020",
+      "reviewed": true,
+      "independent_answer": "15/28",
+      "calculations": "Both disjoint orders: (5/8)(3/7)+(3/8)(5/7); exact Fraction = 15/28.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-021",
+      "reviewed": true,
+      "independent_answer": "4/7",
+      "calculations": "Both disjoint orders: (4/7)(3/6)+(3/7)(4/6); exact Fraction = 4/7.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-022",
+      "reviewed": true,
+      "independent_answer": "15/4 cups.",
+      "calculations": "(3/4)*5=15/4 for 5 dozen / 1 dozen.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-023",
+      "reviewed": true,
+      "independent_answer": "Minimum 1; optimal routes ['A-Z']; deadline 24 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", \"41/20\"], [\"A\", \"C\", 4], [\"B\", \"C\", 3], [\"B\", \"D\", 5], [\"C\", \"D\", 1], [\"D\", \"E\", 6], [\"E\", \"F\", 2], [\"F\", \"G\", 3], [\"G\", \"H\", 4], [\"H\", \"I\", 1], [\"I\", \"J\", 2], [\"J\", \"K\", 3], [\"K\", \"L\", 1], [\"L\", \"M\", 2], [\"M\", \"N\", 3], [\"N\", \"O\", 1], [\"O\", \"P\", 2], [\"P\", \"Q\", 3], [\"Q\", \"R\", 1], [\"R\", \"S\", 2], [\"S\", \"T\", 3], [\"T\", \"U\", 1], [\"U\", \"V\", 2], [\"V\", \"W\", 3], [\"W\", \"X\", 1], [\"X\", \"Y\", 2], [\"Y\", \"Z\", 3], [\"Z\", \"A\", 1]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"1\", \"route\": \"A-Z\"}, {\"duration\": \"56\", \"route\": \"A-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z\"}, {\"duration\": \"1141/20\", \"route\": \"A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z\"}, {\"duration\": \"1161/20\", \"route\": \"A-B-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z\"}, {\"duration\": \"63\", \"route\": \"A-C-B-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z\"}], \"minimum\": \"1\", \"optimal\": [\"A-Z\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-024",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-025",
+      "reviewed": true,
+      "independent_answer": "No unique consistent answer: tree geometry contradicts stated height; falling direction and relative building/observer positions unspecified.",
+      "calculations": "At horizontal distance 5 m and elevation 60 degrees, vertical tree height would be 5*tan(60)=8.660254 m for a ground-level observation, not 20 m. Observer height is not supplied. Falling reach is tree length, but tip-building distance depends on felling direction and relative positions; 15 m base separation alone is insufficient for 10 m clearance.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-026",
+      "reviewed": true,
+      "independent_answer": "45/8 cups flour.",
+      "calculations": "(9/4)*(75/30)=45/8.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-027",
+      "reviewed": true,
+      "independent_answer": "{-3, 1/2}.",
+      "calculations": "2x²+5x-3=(2x-1)(x+3). Roots -3 and 1/2; violates requested two integer roots.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-028",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-029",
+      "reviewed": true,
+      "independent_answer": "{2,3}.",
+      "calculations": "x²-5x+6=(x-2)(x-3).",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-030",
+      "reviewed": true,
+      "independent_answer": "3/8 cup flour; for the measuring-cup version, three 1/8-cup measures.",
+      "calculations": "(3/4)*(1/2)=3/8. Extra measuring cup only adds a reasoning requirement if a count of measures is actually requested.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-031",
+      "reviewed": true,
+      "independent_answer": "160 mL additional sugar; total 280 mL, water 1050 mL.",
+      "calculations": "New water=450*(7/3)=1050; new sugar=120*(7/3)=280; additional=280-120=160. Integer final result violates retained non-integer rational-answer requirement.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-032",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-033",
+      "reviewed": true,
+      "independent_answer": "5/4 cups.",
+      "calculations": "(3/4)*(20/12)=5/4.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-034",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-035",
+      "reviewed": true,
+      "independent_answer": "First whole period 14; crossing 13.7172374170.",
+      "calculations": "Independently evaluate 50000*(1.03)^n against 75000; preceding period=73426.685672578213; selected period=75629.486242755564. Exact rational iteration in checks.first_period; logarithm computed separately. Strict > and >= coincide here because neither boundary is an equality. Population wording incorrectly asks nearest rounding despite first-crossing semantics.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-036",
+      "reviewed": true,
+      "independent_answer": "Original statement is contradictory; if only final explicitly reformulated multigraph is adopted: direct H-V=30 min unique; north via Z=40; south via Z=35; all three <=45.",
+      "calculations": "Statement first says 20 replaces 25, then retains parallel 20/25 routes and prints its own answer calculations before final reformulation. Cannot silently erase contradictory setup. Independently add 25+15=40,20+15=35; direct=30. Statement itself exposes worked mathematics, so solve-stage separation is compromised for this item.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-037",
+      "reviewed": true,
+      "independent_answer": "8/15",
+      "calculations": "Both disjoint orders: (4/6)(2/5)+(2/6)(4/5); exact Fraction = 8/15.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-038",
+      "reviewed": true,
+      "independent_answer": "Financial ceiling 190 students, cost CAD 2550; physical capacity not determinable from text.",
+      "calculations": "floor((2550-175)/12.5)=190; 175+190*12.5=2550. Bus seat count 35 is supplied, but number of buses/group size is not. Revised budget changed from 2400 to2550 despite request to preserve it; intended preserved-budget ceiling would be178.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-039",
+      "reviewed": true,
+      "independent_answer": "Real break-even 125/2=62.5 copies, outside integer domain; B cheaper for N<=62, A cheaper for N>=63.",
+      "calculations": "45+0.5N=20+0.9N ->25=0.4N ->N=62.5. No exact equality is attainable for whole copies. This contradicts the requested positive integer intersection.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-040",
+      "reviewed": true,
+      "independent_answer": "34 students.",
+      "calculations": "floor((1000-150)/25)=34; cost1000.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-041",
+      "reviewed": true,
+      "independent_answer": "First whole period 20; crossing 19.8853343278.",
+      "calculations": "Independently evaluate 50000*(1.03)^n against 90000; preceding period=87675.302653855033; selected period=90305.561733470691. Exact rational iteration in checks.first_period; logarithm computed separately. Strict > and >= coincide here because neither boundary is an equality. Population wording incorrectly asks nearest rounding despite first-crossing semantics.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-042",
+      "reviewed": true,
+      "independent_answer": "Window 5.6016603057 m above drone; 18.1016603057 m above ground; feasible under specified criteria.",
+      "calculations": "8*tan(35 degrees)=5.601660305677676; 8>=4 and vertical difference <=6.5. Point camera/drone and horizontal distance taken as defined in text.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-043",
+      "reviewed": true,
+      "independent_answer": "Amplitude4; periodπ radians.",
+      "calculations": "abs(4)=4;2π/abs(2)=π.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-044",
+      "reviewed": true,
+      "independent_answer": "First whole period 34; crossing 33.4957875745.",
+      "calculations": "Log crossing=33.495787574486; exact rational integer check: preceding=7279.625750957469, selected=7730.962547516831; threshold=7500.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-045",
+      "reviewed": true,
+      "independent_answer": "8/15",
+      "calculations": "Both disjoint orders: (4/6)(2/5)+(2/6)(4/5); exact Fraction = 8/15.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-046",
+      "reviewed": true,
+      "independent_answer": "x=4.",
+      "calculations": "3x-15+7=2x-4 ->3x-8=2x-4 ->x=4.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-047",
+      "reviewed": true,
+      "independent_answer": "180 students.",
+      "calculations": "floor((2400-150)/12.5)=180; total2400.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-048",
+      "reviewed": true,
+      "independent_answer": "8/15",
+      "calculations": "Both disjoint orders: (4/6)(2/5)+(2/6)(4/5); exact Fraction = 8/15.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-049",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-050",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-051",
+      "reviewed": true,
+      "independent_answer": "3/8 cup flour; for the measuring-cup version, three 1/8-cup measures.",
+      "calculations": "(3/4)*(1/2)=3/8. Extra measuring cup only adds a reasoning requirement if a count of measures is actually requested.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-052",
+      "reviewed": true,
+      "independent_answer": "Minimum 17; optimal routes ['A-C-E']; deadline 22 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", 12], [\"A\", \"C\", 8], [\"B\", \"C\", 5], [\"B\", \"D\", 7], [\"C\", \"D\", 6], [\"C\", \"E\", 9], [\"D\", \"E\", 4]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"17\", \"route\": \"A-C-E\"}, {\"duration\": \"18\", \"route\": \"A-C-D-E\"}, {\"duration\": \"23\", \"route\": \"A-B-D-E\"}, {\"duration\": \"24\", \"route\": \"A-C-B-D-E\"}, {\"duration\": \"26\", \"route\": \"A-B-C-E\"}, {\"duration\": \"27\", \"route\": \"A-B-C-D-E\"}, {\"duration\": \"34\", \"route\": \"A-B-D-C-E\"}], \"minimum\": \"17\", \"optimal\": [\"A-C-E\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-053",
+      "reviewed": true,
+      "independent_answer": "5/4 cups.",
+      "calculations": "(3/4)*(20/12)=5/4.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-054",
+      "reviewed": true,
+      "independent_answer": "Minimum 17; optimal routes ['A-C-E']; deadline 22 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", 12], [\"A\", \"C\", 8], [\"B\", \"C\", 5], [\"B\", \"D\", 7], [\"C\", \"D\", 6], [\"C\", \"E\", 9], [\"D\", \"E\", 4]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"17\", \"route\": \"A-C-E\"}, {\"duration\": \"18\", \"route\": \"A-C-D-E\"}, {\"duration\": \"23\", \"route\": \"A-B-D-E\"}, {\"duration\": \"24\", \"route\": \"A-C-B-D-E\"}, {\"duration\": \"26\", \"route\": \"A-B-C-E\"}, {\"duration\": \"27\", \"route\": \"A-B-C-D-E\"}, {\"duration\": \"34\", \"route\": \"A-B-D-C-E\"}], \"minimum\": \"17\", \"optimal\": [\"A-C-E\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-055",
+      "reviewed": true,
+      "independent_answer": "Mean15 pages; range6 pages.",
+      "calculations": "(12+15+18+15)/4=15;18-12=6.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-056",
+      "reviewed": true,
+      "independent_answer": "Minimum 9; optimal routes ['A-B-D']; deadline 15 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", 5], [\"A\", \"C\", 8], [\"B\", \"C\", 3], [\"B\", \"D\", 4], [\"C\", \"D\", 6]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"9\", \"route\": \"A-B-D\"}, {\"duration\": \"14\", \"route\": \"A-B-C-D\"}, {\"duration\": \"14\", \"route\": \"A-C-D\"}, {\"duration\": \"15\", \"route\": \"A-C-B-D\"}], \"minimum\": \"9\", \"optimal\": [\"A-B-D\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-057",
+      "reviewed": true,
+      "independent_answer": "10 visits; A cheaper at0..9; B cheaper at11 and above; cost150 at10.",
+      "calculations": "50+10x=100+5x ->5x=50 ->x=10; feasible visits are nonnegative integers, domain should be stated.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-058",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (2/5)(3/4)+(3/5)(2/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-059",
+      "reviewed": true,
+      "independent_answer": "Underspecified proportional mapping; conditional answer 66 cm if weaving space is proportional to basket width.",
+      "calculations": "45/15*22=66 under an extra interpretation. Statement says weave width proportional to basket length, but asks weaving space from basket width and changes square to rectangle without length. Relationship between weaving space and dimensions is not defined; cannot establish a unique answer as written.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-060",
+      "reviewed": true,
+      "independent_answer": "{-3,5}.",
+      "calculations": "Zero product: x+3=0 or x-5=0.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-061",
+      "reviewed": true,
+      "independent_answer": "5/2 km, assuming constant speed.",
+      "calculations": "(5/6)*(12/4)=5/2.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-062",
+      "reviewed": true,
+      "independent_answer": "3/4 litre blue paint.",
+      "calculations": "Blue/yellow=3/2; blue=(1/2)*(3/2)=3/4. Yellow+blue would not normally produce blue shade; numerical ratio is still defined.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-063",
+      "reviewed": true,
+      "independent_answer": "Mean158.8 cm; range20 cm.",
+      "calculations": "(150+162+158+154+170)/5=794/5=158.8;170-150=20.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-064",
+      "reviewed": true,
+      "independent_answer": "33 students.",
+      "calculations": "floor((1000-175)/25)=33; cost1000.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-065",
+      "reviewed": true,
+      "independent_answer": "Amplitude3; periodπ radians.",
+      "calculations": "abs(3)=3;2π/abs(2)=π.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-066",
+      "reviewed": true,
+      "independent_answer": "27/2 kg =13.5 kg.",
+      "calculations": "Initial volume10*500=5000mL; newvolume36*750=27000mL; fruit=(5/2)*(27000/5000)=27/2kg. Statement asks decimal despite original request for exact fractional form.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-067",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (2/5)(3/4)+(3/5)(2/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-068",
+      "reviewed": true,
+      "independent_answer": "First whole period 23; crossing 22.8319014252.",
+      "calculations": "Log crossing=22.831901425178; exact rational integer check: preceding=3366.118992896202, selected=3527.692704555219; threshold=3500.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-069",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-070",
+      "reviewed": true,
+      "independent_answer": "Height 22.3076814990 m -> 22.3 m; feasible (<35.0 m).",
+      "calculations": "45*tan(24.5 degrees)+1.8=22.30768149896631; right triangle uses instrument-level horizontal and window height minus eye height, not ground-level instrument vertex.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-071",
+      "reviewed": true,
+      "independent_answer": "Direct H-V30min unique; north H-Z-V43min; south H-Z-V35min; all three <45min.",
+      "calculations": "28+15=43;20+15=35;direct30; no route cycles improve positive durations. Wording maximum45 vs strictly45 differs only on equality; none of these routes equal45.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-072",
+      "reviewed": true,
+      "independent_answer": "x=27/5=5.4.",
+      "calculations": "3(2x-4)-(x+5)=10 ->6x-12-x-5=10 ->5x=27. Noninteger root and no variable terms on right violate brief.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-073",
+      "reviewed": true,
+      "independent_answer": "4/7",
+      "calculations": "Both disjoint orders: (4/7)(3/6)+(3/7)(4/6); exact Fraction = 4/7.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-074",
+      "reviewed": true,
+      "independent_answer": "135/4 cm² =33.75 cm².",
+      "calculations": "2(L+W)=24,L=W+3 ->2W+3=12 ->W=9/2,L=15/2,area135/4. Dimensions are not integers as requested.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-075",
+      "reviewed": true,
+      "independent_answer": "x=1.",
+      "calculations": "3x+6-5=2x-2+4 ->3x+1=2x+2 ->x=1.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-076",
+      "reviewed": true,
+      "independent_answer": "Minimum 13; optimal routes ['A-C-D-F']; deadline 18 met.",
+      "calculations": "{\"inputs\": [[\"A\", \"B\", 7], [\"A\", \"C\", 7], [\"B\", \"C\", 2], [\"B\", \"D\", 5], [\"C\", \"D\", 3], [\"C\", \"E\", 6], [\"D\", \"E\", 4], [\"D\", \"F\", 3], [\"E\", \"F\", 2]], \"all_simple_paths\": {\"paths\": [{\"duration\": \"13\", \"route\": \"A-C-D-F\"}, {\"duration\": \"15\", \"route\": \"A-B-C-D-F\"}, {\"duration\": \"15\", \"route\": \"A-B-D-F\"}, {\"duration\": \"15\", \"route\": \"A-C-E-F\"}, {\"duration\": \"16\", \"route\": \"A-C-D-E-F\"}, {\"duration\": \"17\", \"route\": \"A-B-C-E-F\"}, {\"duration\": \"17\", \"route\": \"A-C-B-D-F\"}, {\"duration\": \"18\", \"route\": \"A-B-C-D-E-F\"}, {\"duration\": \"18\", \"route\": \"A-B-D-E-F\"}, {\"duration\": \"20\", \"route\": \"A-C-B-D-E-F\"}, {\"duration\": \"20\", \"route\": \"A-C-E-D-F\"}, {\"duration\": \"22\", \"route\": \"A-B-C-E-D-F\"}, {\"duration\": \"23\", \"route\": \"A-B-D-C-E-F\"}], \"minimum\": \"13\", \"optimal\": [\"A-C-D-F\"]}}",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-077",
+      "reviewed": true,
+      "independent_answer": "400 MB; Plan A cheaper for0<=x<400, Plan B forx>400; bothCAD60 at400.",
+      "calculations": "20+0.10x=40+0.05x ->0.05x=20 ->400; stated domainx>=0.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-078",
+      "reviewed": true,
+      "independent_answer": "24 m².",
+      "calculations": "W=20/2-6=4;area6*4=24.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-079",
+      "reviewed": true,
+      "independent_answer": "72 m².",
+      "calculations": "L=2W;2(3W)=36 ->W6,L12,area72.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-080",
+      "reviewed": true,
+      "independent_answer": "3/5",
+      "calculations": "Both disjoint orders: (3/5)(2/4)+(2/5)(3/4); exact Fraction = 3/5.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    },
+    {
+      "audit_id": "AUDIT-081",
+      "reviewed": true,
+      "independent_answer": "4/7",
+      "calculations": "Both disjoint orders: (4/7)(3/6)+(3/7)(4/6); exact Fraction = 4/7.",
+      "extraction_status": "extracted",
+      "reviewer": "Codex assistant / GPT-6 system identity; exact serving revision and sampling unavailable / 2026-12-03"
+    }
+  ],
+  "sha256": "cd51ad5b8fae456d8e8bd2e2f17d8c8821a211aebfe798438f04003b5e215b28"
+}

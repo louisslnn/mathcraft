@@ -1,0 +1,13 @@
+{
+  "status": "local_checks_passed",
+  "tests": 25,
+  "test_exit_code": 0,
+  "archive_sha256": "1f13ac16cdc714e892ef006766e307aa46da71b2616edf4107e3911d50a79766",
+  "clean_package_extraction_verified": true,
+  "clean_package_tests_passed": 25,
+  "shell_syntax": "both scripts passed bash -n",
+  "curriculum_excerpts": "12 exact substrings checked against official PDF",
+  "gpu_execution": "not run; mandatory Slurm smoke test pending",
+  "empirical_comparison": "pending new model outputs and assistant assessment",
+  "historical_campaigns": "unchanged by this implementation"
+}

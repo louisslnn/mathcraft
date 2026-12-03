@@ -1,0 +1,8 @@
+{
+  "state": "terminated",
+  "reason": "worker_exit",
+  "exit_code": 0,
+  "generation_started_unix": 1796314017.7787986,
+  "ended_unix": 1796315762.7646356,
+  "wall_seconds": 2336.6677492232993
+}

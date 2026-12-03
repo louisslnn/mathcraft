@@ -1,0 +1,112 @@
+{
+  "verification": [
+    {
+      "model": "mistral-24b",
+      "export_sha256": "58e2aab3a9e6c54253659389b50c894ec99ae93f3f556aebcf9ffc32240802ca",
+      "record_hashes_verified": 25,
+      "token_captures_verified": 25,
+      "actual_conversations_verified": 25,
+      "source_identity_verified": true
+    },
+    {
+      "model": "qwen-27b",
+      "export_sha256": "79c02b4e791020a69f02856cc137bfd0a469828fb2f5f053b091922b8f821e98",
+      "record_hashes_verified": 25,
+      "token_captures_verified": 25,
+      "actual_conversations_verified": 25,
+      "source_identity_verified": true
+    },
+    {
+      "model": "qwen-9b",
+      "export_sha256": "931a44b205587cf005b1b72419bec699f3e239490bebcc61d142327d623be145",
+      "record_hashes_verified": 25,
+      "token_captures_verified": 25,
+      "actual_conversations_verified": 25,
+      "source_identity_verified": true
+    }
+  ],
+  "execution": {
+    "mistral-24b": {
+      "job_id": "11381868",
+      "attempts": 25,
+      "normal_eos": 25,
+      "length": 0,
+      "timeout": 0,
+      "load_minutes": 8.89301374355952,
+      "smoke_seconds": 14.327093682717532,
+      "scored_wall_minutes": 8.864210760593414,
+      "request_generation_sum_minutes": 7.774955534461575,
+      "mean_request_seconds": 18.65989328270778,
+      "median_request_seconds": 15.248125795274973,
+      "started": 1796314063.253334,
+      "ended": 1796314595.1059797
+    },
+    "qwen-27b": {
+      "job_id": "11381863",
+      "attempts": 25,
+      "normal_eos": 12,
+      "length": 0,
+      "timeout": 13,
+      "load_minutes": 11.946734623114269,
+      "smoke_seconds": 47.704490166157484,
+      "scored_wall_minutes": 44.139179265499116,
+      "request_generation_sum_minutes": 42.82593663737644,
+      "mean_request_seconds": 102.78224792970344,
+      "median_request_seconds": 120.03845613170415,
+      "started": 1796314137.4784162,
+      "ended": 1796316785.8291721
+    },
+    "qwen-9b": {
+      "job_id": "11381860",
+      "attempts": 25,
+      "normal_eos": 12,
+      "length": 13,
+      "timeout": 0,
+      "load_minutes": 9.071863917509715,
+      "smoke_seconds": 43.16494069667533,
+      "scored_wall_minutes": 29.08309728304545,
+      "request_generation_sum_minutes": 28.219831319060177,
+      "mean_request_seconds": 67.72759516574442,
+      "median_request_seconds": 81.57159774191678,
+      "started": 1796314017.7787986,
+      "ended": 1796315762.7646356
+    }
+  },
+  "scored_phase_span_minutes": 46.1341728925705,
+  "assessment_role": "assistant_diagnostic",
+  "controls_scope": "known-answer authored sanity checks; not blind evaluator validation",
+  "repeats_scope": "same-session recognizable duplicates; not independent reliability",
+  "frameworks": {
+    "measurement_theory": "background construct -> six defined capabilities -> rubric/calculation instruments -> output-level observations; teacher correction burden remains a proxy",
+    "ECBD": "capability, content, adaptation, assembly, evidence worksheet frozen in campaign README",
+    "LLJ_Cards": "context, criteria, prototyping, pipeline, evaluation documented with actual departures in assessment-method.md"
+  },
+  "sensitivity": {
+    "frozen_rubric": {
+      "mistral-24b": 3,
+      "qwen-27b": 7,
+      "qwen-9b": 1
+    },
+    "accept_candidate_only_graph_arguments": {
+      "mistral-24b": 5,
+      "qwen-27b": 9,
+      "qwen-9b": 1
+    },
+    "also_accept_Mistral_domain_and_implicit_harder_measurement": {
+      "mistral-24b": 7,
+      "qwen-27b": 9,
+      "qwen-9b": 1
+    },
+    "strict_translation_disallow_incidental_key_repair": {
+      "mistral-24b": 3,
+      "qwen-27b": 6,
+      "qwen-9b": 1
+    },
+    "combined_consistent_alternatives": {
+      "mistral-24b": 7,
+      "qwen-27b": 8,
+      "qwen-9b": 1
+    }
+  },
+  "sensitivity_note": "Illustrative alternative readings, not a preregistered robustness test or confidence interval. Do not combine incompatible assumptions to claim certain superiority. Applying these alternatives together consistently gives Qwen27=8, Mistral=7, Qwen9B=1; these limited sensitivity examples do not establish robustness to all reasonable teacher judgments."
+}

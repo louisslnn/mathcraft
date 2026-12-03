@@ -1,0 +1,10 @@
+JobID|State|ExitCode|Elapsed|AllocTRES|Start|End
+11381860|COMPLETED|0:0|00:39:07|billing=4000,cpu=6,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|2026-12-03T10:56:56|2026-12-03T11:36:03
+11381860.batch|COMPLETED|0:0|00:39:07|cpu=6,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|2026-12-03T10:56:56|2026-12-03T11:36:03
+11381860.extern|COMPLETED|0:0|00:39:09|billing=4000,cpu=6,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|2026-12-03T10:56:56|2026-12-03T11:36:05
+11381863|COMPLETED|0:0|00:57:07|billing=8000,cpu=12,gres/gpu:a100=2,gres/gpu=2,mem=128G,node=1|2026-12-03T10:56:03|2026-12-03T11:53:10
+11381863.batch|COMPLETED|0:0|00:57:07|cpu=12,gres/gpu:a100=2,gres/gpu=2,mem=128G,node=1|2026-12-03T10:56:03|2026-12-03T11:53:10
+11381863.extern|COMPLETED|0:0|00:57:08|billing=8000,cpu=12,gres/gpu:a100=2,gres/gpu=2,mem=128G,node=1|2026-12-03T10:56:03|2026-12-03T11:53:11
+11381868|COMPLETED|0:0|00:18:27|billing=8000,cpu=12,gres/gpu:a100=2,gres/gpu=2,mem=128G,node=1|2026-12-03T10:58:14|2026-12-03T11:16:41
+11381868.batch|COMPLETED|0:0|00:18:27|cpu=12,gres/gpu:a100=2,gres/gpu=2,mem=128G,node=1|2026-12-03T10:58:14|2026-12-03T11:16:41
+11381868.extern|COMPLETED|0:0|00:18:27|billing=8000,cpu=12,gres/gpu:a100=2,gres/gpu=2,mem=128G,node=1|2026-12-03T10:58:14|2026-12-03T11:16:41

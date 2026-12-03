@@ -1,0 +1,55 @@
+{
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf",
+  "sha256": "8aac650d907ae99881c813dde3fdf0db0baf2ba44e49fa00383bdd453d8971fd",
+  "verification": "Exact substrings of whitespace-normalized pypdf extraction, verified 2026-12-02. Excerpts establish source content, not independent certification of year/pathway table markers.",
+  "references": [
+    {
+      "page": 12,
+      "excerpt": "Résoudre des situations de proportionnalité (variation directe ou inverse) à l’aide de différentes stratégies"
+    },
+    {
+      "page": 31,
+      "excerpt": "Construire les relations permettant de calculer l’aire de figures planes : quadrilatère, triangle, disque (secteurs)"
+    },
+    {
+      "page": 16,
+      "excerpt": "Transformer des égalités arithmétiques et des équations pour en conserver l’équivalence (propriétés et règles de transformation) et justifier les étapes suivies, au besoin"
+    },
+    {
+      "page": 25,
+      "excerpt": "Calculer et interpréter une moyenne arithmétique"
+    },
+    {
+      "page": 15,
+      "excerpt": "Représenter une situation à l’aide a. d’une équation du premier degré à une inconnue b. d’une inéquation du premier degré à une variable"
+    },
+    {
+      "page": 21,
+      "excerpt": "Réaliser ou simuler des expériences aléatoires à une ou plusieurs étapes (avec ou sans remise, avec ou sans ordre)"
+    },
+    {
+      "page": 18,
+      "excerpt": "Choisir la variable dépendante et la variable indépendante"
+    },
+    {
+      "page": 32,
+      "excerpt": "des rapports trigonométriques : sinus, cosinus, tangente"
+    },
+    {
+      "page": 16,
+      "excerpt": "du second degré à une variable"
+    },
+    {
+      "page": 40,
+      "excerpt": "Rechercher, selon la situation, la chaîne ou le cycle eulérien et hamiltonien, le chemin critique, la chaîne la plus courte, l'arbre de valeurs minimales ou maximales ou le nombre chromatique"
+    },
+    {
+      "page": 16,
+      "excerpt": "exponentielle, logarithmique ou racine carrée à une variable en recourant aux propriétés des exposants, des logarithmes et des radicaux"
+    },
+    {
+      "page": 20,
+      "excerpt": "sinusoïdales : f(x) = a sin b(x – h) + k, f(x) = a cos b(x – h) + k"
+    }
+  ]
+}

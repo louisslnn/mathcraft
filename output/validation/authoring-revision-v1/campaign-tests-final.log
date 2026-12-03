@@ -1,0 +1,30 @@
+test_direct_route_and_tie (test_authoring.MathematicsTests) ... ok
+test_equivalent_and_missing_options (test_authoring.MathematicsTests) ... ok
+test_exact_algebra_and_statistics (test_authoring.MathematicsTests) ... ok
+test_exponential_adjacent_period (test_authoring.MathematicsTests) ... ok
+test_graph_revision_creates_tie (test_authoring.MathematicsTests) ... ok
+test_probability_both_orders (test_authoring.MathematicsTests) ... ok
+test_trigonometry (test_authoring.MathematicsTests) ... ok
+test_unsupported_does_not_pass (test_authoring.MathematicsTests) ... ok
+test_whole_people (test_authoring.MathematicsTests) ... ok
+test_coverage_and_dependencies (test_authoring.ProtocolTests) ... ok
+test_latest_version_history (test_authoring.ProtocolTests) ... ok
+test_only_three_non_thinking_models (test_authoring.ProtocolTests) ... ok
+test_source_closure (test_authoring.ProtocolTests) ... ok
+test_capture_precedes_decode_failure (test_authoring.RuntimeTests) ... ok
+test_hard_deadline_kills_worker_group (test_authoring.RuntimeTests) ... ok
+test_interruption_preserves_tokens_without_retry (test_authoring.RuntimeTests) ... ok
+test_parent_gate_is_availability_only (test_authoring.RuntimeTests) ... ok
+test_running_export_rejected (test_authoring.RuntimeTests) ... ok
+test_cannot_unlock_unreviewed_statements (test_authoring.WorkflowTests) ... ok
+test_eight_controls (test_authoring.WorkflowTests) ... ok
+test_incomplete_review_has_no_leader (test_authoring.WorkflowTests) ... ok
+test_repeats_excluded_from_denominator (test_authoring.WorkflowTests) ... ok
+test_statement_first (test_authoring.WorkflowTests) ... ok
+test_tampered_evidence_rejected (test_authoring.WorkflowTests) ... ok
+test_uncertain_cannot_be_usable (test_authoring.WorkflowTests) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.142s
+
+OK

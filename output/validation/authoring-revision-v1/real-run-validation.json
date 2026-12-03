@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-03",
+  "source_protocol_sha256": "69d8f4b55906767e73f1626da526edbb45e4616978c2ab7b289f567ce645ac39",
+  "verified_outputs": 75,
+  "review_rows": 81,
+  "known_controls": 8,
+  "eos_outputs": 49,
+  "capped_outputs": 26,
+  "raw_evidence_unchanged": true
+}
