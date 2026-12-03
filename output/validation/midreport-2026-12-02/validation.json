@@ -1,0 +1,45 @@
+{
+  "v1": {
+    "tests": 24,
+    "skipped": 2,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  },
+  "v2": {
+    "tests": 13,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  },
+  "v3": {
+    "tests": 38,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  },
+  "midreport": {
+    "tests": 15,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  },
+  "human_only": {
+    "tests": 3,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  },
+  "frozen_pilot_identity_unchanged": true,
+  "evidence_integrity_passed": true,
+  "source_review_sha256": {
+    "midreport-human-only/student-review.csv": "fffb8ba6c1b49890d31c95acf8799c669c0f2f34f9a62ca8cc1cd6042365b94c",
+    "midreport-human-only/full-review.html": "634bdf277720bf8ba0dcf09dae49ffac6b1c65269a9bfac1a0c51fcbb0bd47d7",
+    "midreport-human-only/statements-first.csv": "15f2f7484ba903d5754e0bc88bc6db2037bbe7b347fc415f5920a51d79feb927"
+  },
+  "whitespace_policy": "Code and authored documentation checked. Original supplied CSV/HTML retain their exact CRLF endings and generated trailing whitespace to preserve evidence hashes."
+}

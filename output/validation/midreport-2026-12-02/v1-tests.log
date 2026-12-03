@@ -1,0 +1,7 @@
+s..s...qwen-9b: smoke eos 0.10s
+Already complete; no model loaded.
+.................
+----------------------------------------------------------------------
+Ran 24 tests in 5.648s
+
+OK (skipped=2)

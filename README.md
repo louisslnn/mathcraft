@@ -86,3 +86,19 @@ test, tokenizer, and renderer validation evidence. Model weights, environments,
 caches, duplicate PDF render images, and temporary layout previews are omitted.
 The benchmark dataset's sources and license are recorded under
 `benchmarks/mathcraft/data/`.
+
+## Bounded mid-project experiment
+
+The [mid-project pilot](benchmarks/mathcraft_midreport/README.md) compares the
+three models' content-only Stage C outputs with the completed A/v2 baselines.
+The current evaluation scope is **human review only**; the optional LLM judge
+from the original transfer package was dropped before submission.
+[Current status and remaining evidence](midreport-human-only/README.md) records
+the user-reported completed generation jobs, the downloaded blinded audit,
+and the distinction between assistant solutions and completed human reviews.
+
+The original transfer package is retained as a frozen execution artifact,
+including its superseded optional judge instructions. Follow the current
+human-only workflow rather than submitting the judge. The separate
+`scripts/report_midreport_human.py` produces a report from a single student's
+completed review without changing the frozen experiment identity.

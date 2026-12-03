@@ -1,0 +1,19 @@
+{
+  "imported_files_verified": 135,
+  "campaigns": {
+    "v1": {
+      "models": 4,
+      "first_attempts": 100
+    },
+    "v2": {
+      "models": 3,
+      "first_attempts": 75
+    },
+    "v3_stage_a": {
+      "models": 2,
+      "first_attempts": 50
+    }
+  },
+  "packages_verified": 5,
+  "package_members_verified": 3435
+}

@@ -1,0 +1,46 @@
+{
+  "archive_sha256": "3db9a5a65be5971a513223d3dd86217cec371610eb19d708eda63a9f3fb1e575",
+  "extracted_to": "/var/folders/m8/cqgryy6x7vs7rvgfcgnx5pjm0000gn/T/mathcraft-midreport-extract-xsodjgo5",
+  "checks": {
+    "manifest": {
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"status\": \"verified\",\n  \"files\": 863\n}\n",
+      "stderr_tail": ""
+    },
+    "pilot_tests": {
+      "exit_code": 0,
+      "stdout_tail": "equest_id\": \"CONTROL-invalid_reasoning.en\", \"status\": \"ok\"}\n{\"request_id\": \"AUDIT-004-repeat\", \"status\": \"ok\"}\n{\"request_id\": \"AUDIT-022-repeat\", \"status\": \"ok\"}\n{\"request_id\": \"CONTROL-correct.fr\", \"status\": \"ok\"}\n{\"request_id\": \"AUDIT-010\", \"status\": \"ok\"}\n{\"request_id\": \"AUDIT-002\", \"status\": \"ok\"}\n{\"request_id\": \"AUDIT-018\", \"status\": \"ok\"}\n{\"request_id\": \"AUDIT-024-repeat\", \"status\": \"ok\"}\n{\"request_id\": \"AUDIT-003-repeat\", \"status\": \"ok\"}\n{\"request_id\": \"AUDIT-001-repeat\", \"status\": \"ok\"}\n",
+      "stderr_tail": "ompatible input and strict mode is set to 'warn': Accented Unicode text character \"\u00e8\" used in math mode [unicodeTextInMathMode]\nLaTeX-incompatible input and strict mode is set to 'warn': Accented Unicode text character \"\u00e8\" used in math mode [unicodeTextInMathMode]\nLaTeX-incompatible input and strict mode is set to 'warn': Accented Unicode text character \"\u00e8\" used in math mode [unicodeTextInMathMode]\n----------------------------------------------------------------------\nRan 15 tests in 1.675s\n\nOK\n"
+    },
+    "renderer": {
+      "ready": true,
+      "node": "v22.14.0",
+      "versions": {
+        "react": "19.2.8",
+        "react-dom": "19.2.8",
+        "react-markdown": "10.1.0",
+        "remark-math": "6.0.0",
+        "rehype-katex": "7.0.1",
+        "katex": "0.18.1",
+        "rehype-katex/katex": "0.16.47"
+      }
+    },
+    "tamper_rejected": true
+  },
+  "cluster_jobs_submitted": false,
+  "historical_suites": {
+    "v1": {
+      "tests": 24,
+      "skipped": 2
+    },
+    "v2": {
+      "tests": 13,
+      "skipped": 1
+    },
+    "v3": {
+      "tests": 38,
+      "skipped": 1
+    }
+  },
+  "original_evidence_integrity": "135 imported files, 225 original first attempts, 4 historical packages / 2572 members verified"
+}
