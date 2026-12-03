@@ -1,0 +1,7 @@
+................s.............{"id": "s1-fractions.fr", "base_seed": 551, "status": "ok", "finish_reason": "eos", "end_to_end_seconds": 0.0003885419573634863, "validated_output": true}
+{"id": "s1-fractions.en", "base_seed": 551, "status": "error", "finish_reason": null, "end_to_end_seconds": 8.254195563495159e-05, "validated_output": false}
+........
+----------------------------------------------------------------------
+Ran 38 tests in 0.084s
+
+OK (skipped=1)

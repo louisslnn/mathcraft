@@ -1,0 +1,242 @@
+{
+  "AUDIT-001": {
+    "model": "mistral-24b",
+    "condition": "baseline",
+    "id": "s2-equation.en",
+    "record_sha256": "7219cd33c0833f13afe6b8a429843dcd5ec7a8b504b7383259def5ebe353b304",
+    "evidence_sha256": "92ae4d09f93abc009a3413333560b997e511a2175a648539c89213150bf46a73",
+    "manifest_sha256": "5f202ca6b0e53bc83d3984957eebca48933059f6760b69c6f2731dbd06415e16",
+    "extraction": "outer_fence_only",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/mistral-24b-v2.json"
+  },
+  "AUDIT-002": {
+    "model": "qwen-9b",
+    "condition": "content",
+    "id": "s5-cst-graph.en",
+    "record_sha256": "eba77536e244ba33451c5059e3b79490d6db1b586e1547536b87e5edc9f36c03",
+    "evidence_sha256": "592aa69e50aa527845fe5abc81f21457fbc7201a289ca8fed63c41d4c3a5f747",
+    "manifest_sha256": "3be458b71437c999843c45a17b30ddf586fd599ac16f376c18d74375f27a4603",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-9b-c.json"
+  },
+  "AUDIT-003": {
+    "model": "qwen-27b",
+    "condition": "baseline",
+    "id": "s2-equation.en",
+    "record_sha256": "7e6d80040870e3d1137a5b088f246f7bc88c70a73b1bee46b6c7fa02870df1f7",
+    "evidence_sha256": "af94006f3ff9f8a52f30d07544e8af2dbb89166399561ef8ce7011f6e3a3905d",
+    "manifest_sha256": "beee02525bd303d8a96c19f27ed68db6ad4086fcaac66a0f178d99367ac396e4",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-27b-a.json"
+  },
+  "AUDIT-004": {
+    "model": "qwen-9b",
+    "condition": "baseline",
+    "id": "s2-equation.en",
+    "record_sha256": "65e1190bc400bb47d61ff69b5615245a551ea0aefbb16dce68cc2f1564c17640",
+    "evidence_sha256": "1c0bde3bf4c37df8d024e3b726c52e11d262ac9f4578e33435cc4e585e67711e",
+    "manifest_sha256": "87826cb24717b653a47bc86cf14700f15f8ca04fb5bd1a03aa5aeeb43dacecb4",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-9b-a.json"
+  },
+  "AUDIT-005": {
+    "model": "qwen-27b",
+    "condition": "content",
+    "id": "s3-probability.fr",
+    "record_sha256": "179c3ef79815ede8716432b2c7ea59b168c9b2edb0c87aa23710ee60514c3972",
+    "evidence_sha256": "539006bfc8fb0574e6c144f8583c997e9151f366ba7d92e4e5be30278fe27bd7",
+    "manifest_sha256": "36e9566172491fac1c044793b17ed67a473254c33983c71a46aafd91ca1737f0",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-27b-c.json"
+  },
+  "AUDIT-006": {
+    "model": "mistral-24b",
+    "condition": "baseline",
+    "id": "s5-cst-graph.en",
+    "record_sha256": "f26e29e69b46d39f95e239d9ae8099fdb59a7b7dc540963a500d73a7134a5338",
+    "evidence_sha256": "92ae4d09f93abc009a3413333560b997e511a2175a648539c89213150bf46a73",
+    "manifest_sha256": "5f202ca6b0e53bc83d3984957eebca48933059f6760b69c6f2731dbd06415e16",
+    "extraction": "outer_fence_only",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/mistral-24b-v2.json"
+  },
+  "AUDIT-007": {
+    "model": "qwen-27b",
+    "condition": "baseline",
+    "id": "s3-probability.fr",
+    "record_sha256": "b858fbd2728eb3320913284f81fa67d3f6423f05438fc321d9bdfd59d4724c2f",
+    "evidence_sha256": "af94006f3ff9f8a52f30d07544e8af2dbb89166399561ef8ce7011f6e3a3905d",
+    "manifest_sha256": "beee02525bd303d8a96c19f27ed68db6ad4086fcaac66a0f178d99367ac396e4",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-27b-a.json"
+  },
+  "AUDIT-008": {
+    "model": "mistral-24b",
+    "condition": "content",
+    "id": "s2-equation.en",
+    "record_sha256": "fbbc93159a1b8c1c0fe553f4605cbf92cd8d51d46fdfc967c370077c575f6d5b",
+    "evidence_sha256": "1ca074162d8bfcc42e1f0833c9b9da4c047c018d6d48afeb78e47e3d583a9c01",
+    "manifest_sha256": "969ccaa8cae3d6d7cae4bb8cb7460a621df680e6ea4ae4f9848af2161e564062",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/mistral-24b-c.json"
+  },
+  "AUDIT-009": {
+    "model": "mistral-24b",
+    "condition": "content",
+    "id": "s1-fractions.fr",
+    "record_sha256": "e7c86a8e3b6465fa0e829625493a231f4163cdc051791485a440d2661008b671",
+    "evidence_sha256": "1ca074162d8bfcc42e1f0833c9b9da4c047c018d6d48afeb78e47e3d583a9c01",
+    "manifest_sha256": "969ccaa8cae3d6d7cae4bb8cb7460a621df680e6ea4ae4f9848af2161e564062",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/mistral-24b-c.json"
+  },
+  "AUDIT-010": {
+    "model": "mistral-24b",
+    "condition": "baseline",
+    "id": "s3-probability.fr",
+    "record_sha256": "b97aea5b2ed3e2f1f7772b60940163fe8f6327f0c3fc15ce3bc4bcb83a6f1e28",
+    "evidence_sha256": "92ae4d09f93abc009a3413333560b997e511a2175a648539c89213150bf46a73",
+    "manifest_sha256": "5f202ca6b0e53bc83d3984957eebca48933059f6760b69c6f2731dbd06415e16",
+    "extraction": "outer_fence_only",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/mistral-24b-v2.json"
+  },
+  "AUDIT-011": {
+    "model": "qwen-9b",
+    "condition": "baseline",
+    "id": "s5-cst-graph.en",
+    "record_sha256": "83a6fb25d2198dafc81965aa7531253e58904547101377de865af92ebc2979a8",
+    "evidence_sha256": "1c0bde3bf4c37df8d024e3b726c52e11d262ac9f4578e33435cc4e585e67711e",
+    "manifest_sha256": "87826cb24717b653a47bc86cf14700f15f8ca04fb5bd1a03aa5aeeb43dacecb4",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-9b-a.json"
+  },
+  "AUDIT-012": {
+    "model": "qwen-27b",
+    "condition": "baseline",
+    "id": "s1-fractions.fr",
+    "record_sha256": "8cf6cb979c884a20c06009fb46ec15bf7e518167cc8c17d000ed6f212a528818",
+    "evidence_sha256": "af94006f3ff9f8a52f30d07544e8af2dbb89166399561ef8ce7011f6e3a3905d",
+    "manifest_sha256": "beee02525bd303d8a96c19f27ed68db6ad4086fcaac66a0f178d99367ac396e4",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-27b-a.json"
+  },
+  "AUDIT-013": {
+    "model": "qwen-27b",
+    "condition": "content",
+    "id": "s1-fractions.fr",
+    "record_sha256": "def4200c781cbca2fb7c09782242e57910f8bda331f9a6b50079832e0f46eb6f",
+    "evidence_sha256": "539006bfc8fb0574e6c144f8583c997e9151f366ba7d92e4e5be30278fe27bd7",
+    "manifest_sha256": "36e9566172491fac1c044793b17ed67a473254c33983c71a46aafd91ca1737f0",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-27b-c.json"
+  },
+  "AUDIT-014": {
+    "model": "qwen-27b",
+    "condition": "content",
+    "id": "s5-cst-graph.en",
+    "record_sha256": "f588a7cf4cd0411c41a80716996a1c5e2ec677ac7966b6849c8445db885f5e60",
+    "evidence_sha256": "539006bfc8fb0574e6c144f8583c997e9151f366ba7d92e4e5be30278fe27bd7",
+    "manifest_sha256": "36e9566172491fac1c044793b17ed67a473254c33983c71a46aafd91ca1737f0",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-27b-c.json"
+  },
+  "AUDIT-015": {
+    "model": "qwen-9b",
+    "condition": "baseline",
+    "id": "s3-probability.fr",
+    "record_sha256": "cabbc54feb5d69fa1d44faae2680db3e0cc1f478e6338d819c250b09f8244843",
+    "evidence_sha256": "1c0bde3bf4c37df8d024e3b726c52e11d262ac9f4578e33435cc4e585e67711e",
+    "manifest_sha256": "87826cb24717b653a47bc86cf14700f15f8ca04fb5bd1a03aa5aeeb43dacecb4",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-9b-a.json"
+  },
+  "AUDIT-016": {
+    "model": "qwen-27b",
+    "condition": "content",
+    "id": "s2-equation.en",
+    "record_sha256": "6e1c4e53f7b1401707a07ed99dc79645a3a5aa47d4675f3210d31bd483cb0757",
+    "evidence_sha256": "539006bfc8fb0574e6c144f8583c997e9151f366ba7d92e4e5be30278fe27bd7",
+    "manifest_sha256": "36e9566172491fac1c044793b17ed67a473254c33983c71a46aafd91ca1737f0",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-27b-c.json"
+  },
+  "AUDIT-017": {
+    "model": "qwen-27b",
+    "condition": "baseline",
+    "id": "s5-cst-graph.en",
+    "record_sha256": "474e7e6b5662d81fbab265c75f69adde7229ab923203b323a7117c6311de7327",
+    "evidence_sha256": "af94006f3ff9f8a52f30d07544e8af2dbb89166399561ef8ce7011f6e3a3905d",
+    "manifest_sha256": "beee02525bd303d8a96c19f27ed68db6ad4086fcaac66a0f178d99367ac396e4",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-27b-a.json"
+  },
+  "AUDIT-018": {
+    "model": "qwen-9b",
+    "condition": "content",
+    "id": "s3-probability.fr",
+    "record_sha256": "78ad60839f21cddd5e5d224b99711c26c4ae1d0de26317d0fb3ad7afe60825d3",
+    "evidence_sha256": "592aa69e50aa527845fe5abc81f21457fbc7201a289ca8fed63c41d4c3a5f747",
+    "manifest_sha256": "3be458b71437c999843c45a17b30ddf586fd599ac16f376c18d74375f27a4603",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-9b-c.json"
+  },
+  "AUDIT-019": {
+    "model": "mistral-24b",
+    "condition": "content",
+    "id": "s3-probability.fr",
+    "record_sha256": "42bb75cc15d0f3346975e09117fac7f4cad53088050f94f62b864c9e151af8c5",
+    "evidence_sha256": "1ca074162d8bfcc42e1f0833c9b9da4c047c018d6d48afeb78e47e3d583a9c01",
+    "manifest_sha256": "969ccaa8cae3d6d7cae4bb8cb7460a621df680e6ea4ae4f9848af2161e564062",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/mistral-24b-c.json"
+  },
+  "AUDIT-020": {
+    "model": "mistral-24b",
+    "condition": "baseline",
+    "id": "s1-fractions.fr",
+    "record_sha256": "751195da399213717d47fb0ff33060797a7412e4c9f11537cf14344bf003484b",
+    "evidence_sha256": "92ae4d09f93abc009a3413333560b997e511a2175a648539c89213150bf46a73",
+    "manifest_sha256": "5f202ca6b0e53bc83d3984957eebca48933059f6760b69c6f2731dbd06415e16",
+    "extraction": "outer_fence_only",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/mistral-24b-v2.json"
+  },
+  "AUDIT-021": {
+    "model": "mistral-24b",
+    "condition": "content",
+    "id": "s5-cst-graph.en",
+    "record_sha256": "eb72cc37d0282541b5d951e55eee4e395c24ffafd89bfde7a30d681e1c49e1d7",
+    "evidence_sha256": "1ca074162d8bfcc42e1f0833c9b9da4c047c018d6d48afeb78e47e3d583a9c01",
+    "manifest_sha256": "969ccaa8cae3d6d7cae4bb8cb7460a621df680e6ea4ae4f9848af2161e564062",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/mistral-24b-c.json"
+  },
+  "AUDIT-022": {
+    "model": "qwen-9b",
+    "condition": "content",
+    "id": "s2-equation.en",
+    "record_sha256": "5984f26f2b79d2df8df3f0e367093e7b3840d94397761a593002bb2c313c774d",
+    "evidence_sha256": "592aa69e50aa527845fe5abc81f21457fbc7201a289ca8fed63c41d4c3a5f747",
+    "manifest_sha256": "3be458b71437c999843c45a17b30ddf586fd599ac16f376c18d74375f27a4603",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-9b-c.json"
+  },
+  "AUDIT-023": {
+    "model": "qwen-9b",
+    "condition": "content",
+    "id": "s1-fractions.fr",
+    "record_sha256": "2317b059bcb2bc88d9c2be038bdb4991db24ec16983028bbaf61541195de5244",
+    "evidence_sha256": "592aa69e50aa527845fe5abc81f21457fbc7201a289ca8fed63c41d4c3a5f747",
+    "manifest_sha256": "3be458b71437c999843c45a17b30ddf586fd599ac16f376c18d74375f27a4603",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-9b-c.json"
+  },
+  "AUDIT-024": {
+    "model": "qwen-9b",
+    "condition": "baseline",
+    "id": "s1-fractions.fr",
+    "record_sha256": "01cbe378a335c8c48842a373a683924940fbc3e09bbf9f24e4b7c6b286f6e43c",
+    "evidence_sha256": "1c0bde3bf4c37df8d024e3b726c52e11d262ac9f4578e33435cc4e585e67711e",
+    "manifest_sha256": "87826cb24717b653a47bc86cf14700f15f8ca04fb5bd1a03aa5aeeb43dacecb4",
+    "extraction": "strict",
+    "source_file": "/scratch/maxrbc/mathcraft/midreport-20261202/evidence/qwen-9b-a.json"
+  }
+}

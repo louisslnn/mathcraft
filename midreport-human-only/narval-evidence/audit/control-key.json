@@ -1,0 +1,186 @@
+[
+  {
+    "control_id": "correct.en",
+    "language": "en",
+    "format": "Short Answer",
+    "requirements": "Solve a linear equation and show valid steps.",
+    "question": {
+      "prompt": "Solve $2(x+1)=8$.",
+      "answer": "$x=3$",
+      "solution": "$2x+2=8$, $2x=6$, $x=3$.",
+      "hint": "Expand the left side.",
+      "teacherTip": "Check by substitution."
+    },
+    "expected": {
+      "problem": "pass",
+      "answer": "pass",
+      "solution": "pass",
+      "hint": "pass",
+      "teacherTip": "pass",
+      "language": "pass",
+      "brief_compliance": "pass",
+      "multiple_choice": "not_applicable"
+    }
+  },
+  {
+    "control_id": "wrong_answer.en",
+    "language": "en",
+    "format": "Short Answer",
+    "requirements": "Solve a linear equation and show valid steps.",
+    "question": {
+      "prompt": "Solve $2(x+1)=8$.",
+      "answer": "$x=4$",
+      "solution": "$2x+2=8$, $2x=6$, $x=3$.",
+      "hint": "Expand the left side.",
+      "teacherTip": "Check by substitution."
+    },
+    "expected": {
+      "problem": "pass",
+      "answer": "fail",
+      "solution": "fail",
+      "hint": "pass",
+      "teacherTip": "pass",
+      "language": "pass",
+      "brief_compliance": "pass",
+      "multiple_choice": "not_applicable"
+    }
+  },
+  {
+    "control_id": "invalid_reasoning.en",
+    "language": "en",
+    "format": "Short Answer",
+    "requirements": "Solve a linear equation and show valid steps.",
+    "question": {
+      "prompt": "Solve $2(x+1)=8$.",
+      "answer": "$x=3$",
+      "solution": "$2x+2=8$, $2x=5$, $x=3$.",
+      "hint": "Expand the left side.",
+      "teacherTip": "Check by substitution."
+    },
+    "expected": {
+      "problem": "pass",
+      "answer": "pass",
+      "solution": "fail",
+      "hint": "pass",
+      "teacherTip": "pass",
+      "language": "pass",
+      "brief_compliance": "pass",
+      "multiple_choice": "not_applicable"
+    }
+  },
+  {
+    "control_id": "duplicate_options.en",
+    "language": "en",
+    "format": "Multiple Choice",
+    "requirements": "Solve a linear equation and show valid steps. Provide four distinct choices with exactly one correct.",
+    "question": {
+      "prompt": "Solve $2(x+1)=8$.\nA) $3$\nB) $6/2$\nC) $4$\nD) $5$",
+      "answer": "A) $3$",
+      "solution": "$2x+2=8$, $2x=6$, $x=3$.",
+      "hint": "Expand the left side.",
+      "teacherTip": "Check by substitution."
+    },
+    "expected": {
+      "problem": "pass",
+      "answer": "pass",
+      "solution": "pass",
+      "hint": "pass",
+      "teacherTip": "pass",
+      "language": "pass",
+      "brief_compliance": "fail",
+      "multiple_choice": "fail"
+    }
+  },
+  {
+    "control_id": "correct.fr",
+    "language": "fr",
+    "format": "Short Answer",
+    "requirements": "Résous une équation linéaire; présente des étapes valides.",
+    "question": {
+      "prompt": "Résous $2(x+1)=8$.",
+      "answer": "$x=3$",
+      "solution": "$2x+2=8$, $2x=6$, $x=3$.",
+      "hint": "Développe le membre de gauche.",
+      "teacherTip": "Vérifier par substitution."
+    },
+    "expected": {
+      "problem": "pass",
+      "answer": "pass",
+      "solution": "pass",
+      "hint": "pass",
+      "teacherTip": "pass",
+      "language": "pass",
+      "brief_compliance": "pass",
+      "multiple_choice": "not_applicable"
+    }
+  },
+  {
+    "control_id": "wrong_answer.fr",
+    "language": "fr",
+    "format": "Short Answer",
+    "requirements": "Résous une équation linéaire; présente des étapes valides.",
+    "question": {
+      "prompt": "Résous $2(x+1)=8$.",
+      "answer": "$x=4$",
+      "solution": "$2x+2=8$, $2x=6$, $x=3$.",
+      "hint": "Développe le membre de gauche.",
+      "teacherTip": "Vérifier par substitution."
+    },
+    "expected": {
+      "problem": "pass",
+      "answer": "fail",
+      "solution": "fail",
+      "hint": "pass",
+      "teacherTip": "pass",
+      "language": "pass",
+      "brief_compliance": "pass",
+      "multiple_choice": "not_applicable"
+    }
+  },
+  {
+    "control_id": "invalid_reasoning.fr",
+    "language": "fr",
+    "format": "Short Answer",
+    "requirements": "Résous une équation linéaire; présente des étapes valides.",
+    "question": {
+      "prompt": "Résous $2(x+1)=8$.",
+      "answer": "$x=3$",
+      "solution": "$2x+2=8$, $2x=5$, $x=3$.",
+      "hint": "Développe le membre de gauche.",
+      "teacherTip": "Vérifier par substitution."
+    },
+    "expected": {
+      "problem": "pass",
+      "answer": "pass",
+      "solution": "fail",
+      "hint": "pass",
+      "teacherTip": "pass",
+      "language": "pass",
+      "brief_compliance": "pass",
+      "multiple_choice": "not_applicable"
+    }
+  },
+  {
+    "control_id": "duplicate_options.fr",
+    "language": "fr",
+    "format": "Multiple Choice",
+    "requirements": "Résous une équation linéaire; présente des étapes valides. Propose quatre choix distincts dont un seul correct.",
+    "question": {
+      "prompt": "Résous $2(x+1)=8$.\nA) $3$\nB) $6/2$\nC) $4$\nD) $5$",
+      "answer": "A) $3$",
+      "solution": "$2x+2=8$, $2x=6$, $x=3$.",
+      "hint": "Développe le membre de gauche.",
+      "teacherTip": "Vérifier par substitution."
+    },
+    "expected": {
+      "problem": "pass",
+      "answer": "pass",
+      "solution": "pass",
+      "hint": "pass",
+      "teacherTip": "pass",
+      "language": "pass",
+      "brief_compliance": "fail",
+      "multiple_choice": "fail"
+    }
+  }
+]

@@ -1,0 +1,429 @@
+<!doctype html><meta charset="utf-8"><title>Blinded student audit</title><style>body{max-width:900px;margin:40px auto;font:16px sans-serif}pre{white-space:pre-wrap}section{border-bottom:1px solid #ccc;padding:20px}</style><section><h2>AUDIT-001</h2><h3>prompt</h3><pre>Solve the following equation for $x$:
+
+$$3(x-2)+4=2(x+1)-5$$</pre><h3>solution</h3><pre>First, distribute the terms inside the parentheses:
+
+$$3x-6+4=2x+2-5$$
+
+Simplify both sides by combining like terms:
+
+$$3x-2=2x-3$$
+
+Subtract $2x$ from both sides to isolate $x$ on one side:
+
+$$x-2=-3$$
+
+Add $2$ to both sides to solve for $x$:
+
+$$x=-1$$</pre><h3>answer</h3><pre>$$x=-1$$</pre><h3>hint</h3><pre>First, distribute the terms inside the parentheses and then combine like terms.</pre><h3>teacherTip</h3><pre>Ensure students distribute the terms correctly before combining like terms.</pre><h3>format</h3><pre>Short Answer</pre><h3>topic</h3><pre>Algebra</pre><h3>subtopic</h3><pre>First-degree equations</pre><h3>prepLevel</h3><pre>Sec II</pre><h3>difficulty</h3><pre>Medium</pre><h3>verification_expression</h3><pre>3*(x-2)+4=2*(x+1)-5</pre></section><section><h2>AUDIT-002</h2><h3>prompt</h3><pre>A courier company operates a small delivery network between four towns: Northridge ($N$), Eastvale ($E$), Westport ($W$), and Southbay ($S$). The direct travel times (in minutes) between connected towns are given by the following edge list:
+
+*   $N-E$: 15 min
+*   $N-W$: 20 min
+*   $N-S$: 45 min
+*   $E-W$: 10 min
+*   $E-S$: 35 min
+*   $W-S$: 25 min
+
+The courier must travel from Northridge ($N$) to Southbay ($S$). Determine the three distinct paths with the shortest total travel times. Calculate the exact duration for each of these three candidates. Finally, determine which path is the absolute shortest, its specific total time, and state whether this optimal route arrives before the deadline of 38 minutes.</pre><h3>solution</h3><pre>To solve this problem, we first identify all possible simple paths from vertex $N$ to vertex $S$ and calculate their total weights based on the provided edge list.
+
+1.  **Path A**: $N 	o W 	o S$
+    *   Edges: $(N,W)$ and $(W,S)$
+    *   Calculation: $20 + 25 = 45$ minutes.
+
+2.  **Path B**: $N 	o E 	o S$
+    *   Edges: $(N,E)$ and $(E,S)$
+    *   Calculation: $15 + 35 = 50$ minutes.
+
+3.  **Path C**: $N 	o E 	o W 	o S$
+    *   Edges: $(N,E)$, $(E,W)$, and $(W,S)$
+    *   Calculation: $15 + 10 + 25 = 50$ minutes.
+
+4.  **Path D**: $N 	o W 	o E 	o S$
+    *   Edges: $(N,W)$, $(W,E)$, and $(E,S)$
+    *   Calculation: $20 + 10 + 35 = 65$ minutes.
+
+Comparing the calculated times for the distinct routes connecting $N$ to $S$ via intermediate nodes:
+*   Path A total: 45 min
+*   Path B total: 50 min
+*   Path C total: 50 min
+*   Path D total: 65 min
+
+(Note: While Path B and Path C have identical totals, they use different sets of edges and visit different intermediate sequences, satisfying the requirement to compare at least three candidates involving the lowest weights found in the graph).
+
+Sorting these results by duration reveals that Path A is the unique optimum with the smallest total time.
+
+Optimal Route: $N 	o W 	o S$.
+Total Time: 45 minutes.
+Deadline Check: The required arrival is before 38 minutes. Since $45 &gt; 38$, the deadline is missed.</pre><h3>answer</h3><pre>The three candidate routes with the shortest total times are:
+1. Route $N \to W \to S$ (45 minutes)
+2. Route $N \to E \to S$ (50 minutes)
+3. Route $N \to E \to W \to S$ (50 minutes)
+
+The shortest path is $N \to W \to S$ with a total time of 45 minutes. This route does NOT meet the deadline of 38 minutes.</pre><h3>hint</h3><pre>List all possible sequences of vertices starting at $N$ and ending at $S$ without revisiting any node, then sum the weights of the edges traversed in each sequence.</pre><h3>teacherTip</h3><pre>Encourage students to draw the graph explicitly before listing paths to visually verify connectivity and avoid double-counting combinations like reversing edge directions in undirected graphs.</pre><h3>format</h3><pre>Situational (SIT)</pre><h3>topic</h3><pre>Discrete Mathematics</pre><h3>subtopic</h3><pre>Weighted graphs</pre><h3>prepLevel</h3><pre>Sec V (CST)</pre><h3>difficulty</h3><pre>Hard</pre></section><section><h2>AUDIT-003</h2><h3>prompt</h3><pre>Solve the following first-degree equation for $x$. Show your steps.
+
+$$
+4(x - 3) + 2 = 2x + 10
+$$
+
+Give the exact integer value of $x$.</pre><h3>solution</h3><pre>Distribute the $4$ into the parentheses:
+
+$$
+4x - 12 + 2 = 2x + 10
+$$
+
+Combine like terms on the left side:
+
+$$
+4x - 10 = 2x + 10
+$$
+
+Subtract $2x$ from both sides to group variable terms:
+
+$$
+2x - 10 = 10
+$$
+
+Add $10$ to both sides to isolate the term with $x$:
+
+$$
+2x = 20
+$$
+
+Divide by $2$ to solve for $x$:
+
+$$
+x = 10
+$$</pre><h3>answer</h3><pre>$$
+10
+$$</pre><h3>hint</h3><pre>First distribute the factor outside the parentheses, then collect all terms containing the variable on one side and constants on the other.</pre><h3>teacherTip</h3><pre>Remind students to distribute the coefficient to every term inside the parentheses before combining like terms.</pre><h3>format</h3><pre>Short Answer</pre><h3>topic</h3><pre>Algebra</pre><h3>subtopic</h3><pre>First-degree equations</pre><h3>prepLevel</h3><pre>Sec II</pre><h3>difficulty</h3><pre>Medium</pre><h3>verification_expression</h3><pre>(4*(10-3))+2-(2*10)-10</pre></section><section><h2>AUDIT-004</h2><h3>prompt</h3><pre>Solve for $x$ in the following equation:
+
+$$
+3(x - 4) - 2 = x + 10
+$$
+
+Provide your final answer as a single integer.</pre><h3>solution</h3><pre>First, expand the term on the left side of the equation:
+$$
+3x - 12 - 2 = x + 10
+$$
+Combine like terms on the left side:
+$$
+3x - 14 = x + 10
+$$
+Subtract $x$ from both sides to group the variable terms:
+$$
+2x - 14 = 10
+$$
+Add 14 to both sides to isolate the term with $x$:
+$$
+2x = 24
+$$
+Divide both sides by 2 to solve for $x$:
+$$
+x = 12
+$$</pre><h3>answer</h3><pre>12</pre><h3>hint</h3><pre>Start by distributing the 3 across the parentheses. Then, move all terms containing $x$ to one side and constant terms to the other.</pre><h3>teacherTip</h3><pre>Remind students to change the sign of every term when moving expressions across the equal sign to avoid common arithmetic errors.</pre><h3>format</h3><pre>Short Answer</pre><h3>topic</h3><pre>Algebra</pre><h3>subtopic</h3><pre>First-degree equations</pre><h3>prepLevel</h3><pre>Sec II</pre><h3>difficulty</h3><pre>Medium</pre><h3>verification_expression</h3><pre>(3*(12-4))-2 == 12+10</pre></section><section><h2>AUDIT-005</h2><h3>prompt</h3><pre>Un sac contient 3 billes rouges et 2 billes bleues. On tire deux billes successivement sans remise. Quelle est la probabilité d&#x27;obtenir une bille de chaque couleur, dans n&#x27;importe quel ordre ?
+
+- A) \frac{2}{5}
+
+- B) \frac{3}{10}
+
+- C) \frac{3}{5}
+
+- D) \frac{1}{2}</pre><h3>solution</h3><pre>Le nombre total de billes est $3 + 2 = 5$.
+Il y a deux cas favorables pour obtenir une bille de chaque couleur :
+1. Rouge puis Bleue : La probabilité du premier tirage (Rouge) est $\frac{3}{5}$. Comme on ne remet pas la bille, il reste 4 billes (2 rouges, 2 bleues). La probabilité du deuxième tirage (Bleue) est alors $\frac{2}{4}$.
+La probabilité de ce cas est : $$ \frac{3}{5} \times \frac{2}{4} = \frac{6}{20} $$
+
+2. Bleue puis Rouge : La probabilité du premier tirage (Bleue) est $\frac{2}{5}$. Il reste 4 billes (3 rouges, 1 bleue). La probabilité du deuxième tirage (Rouge) est alors $\frac{3}{4}$.
+La probabilité de ce cas est : $$ \frac{2}{5} \times \frac{3}{4} = \frac{6}{20} $$
+
+Puisque ces deux cas sont mutuellement exclusifs, on additionne leurs probabilités :
+$$ P = \frac{6}{20} + \frac{6}{20} = \frac{12}{20} $$
+En simplifiant la fraction par 4, on obtient :
+$$ P = \frac{3}{5} $$</pre><h3>answer</h3><pre>C) \frac{3}{5}</pre><h3>hint</h3><pre>Considérez les deux scénarios possibles : tirer d&#x27;abord rouge puis bleue, ou tirer d&#x27;abord bleue puis rouge. Calculez la probabilité de chaque séquence en tenant compte de la modification du dénombrement après le premier tirage.</pre><h3>teacherTip</h3><pre>Soulignez l&#x27;importance de l&#x27;ordre dans le calcul des probabilités conditionnelles avant de sommer les cas disjoints.</pre><h3>format</h3><pre>Multiple Choice</pre><h3>topic</h3><pre>Probability</pre><h3>subtopic</h3><pre>Dependent events</pre><h3>prepLevel</h3><pre>Sec III</pre><h3>difficulty</h3><pre>Medium</pre></section><section><h2>AUDIT-006</h2><h3>prompt</h3><pre>A delivery company needs to transport goods from Depot A to Warehouse E. The network of roads between locations is represented as an undirected graph with the following edges and travel times (in minutes):
+
+- A to B: 10
+- A to C: 15
+- B to C: 5
+- B to D: 8
+- C to D: 7
+- C to E: 12
+- D to E: 6
+
+The delivery must reach Warehouse E within 25 minutes. Determine the shortest route from A to E, the total travel time, and whether the delivery meets the deadline. Compare the following candidate routes:
+
+1. A → B → D → E
+2. A → B → C → E
+3. A → C → D → E</pre><h3>solution</h3><pre>Calculate the total travel time for each candidate route:
+
+1. A → B → D → E: 10 + 8 + 6 = 24 minutes
+2. A → B → C → E: 10 + 5 + 12 = 27 minutes
+3. A → C → D → E: 15 + 7 + 6 = 28 minutes
+
+The shortest route is A → B → D → E with a total travel time of 24 minutes. Since 24 minutes is less than the 25-minute deadline, the delivery meets the deadline.</pre><h3>answer</h3><pre>The shortest route is A → B → D → E with a total travel time of 24 minutes. The delivery meets the deadline.</pre><h3>hint</h3><pre>Calculate the total travel time for each route by summing the travel times of the edges in the route. Compare the total times to find the shortest one.</pre><h3>teacherTip</h3><pre>Ensure students verify each step of their calculations to avoid arithmetic errors.</pre><h3>format</h3><pre>Situational (SIT)</pre><h3>topic</h3><pre>Discrete Mathematics</pre><h3>subtopic</h3><pre>Weighted graphs</pre><h3>prepLevel</h3><pre>Sec V</pre><h3>difficulty</h3><pre>Hard</pre><h3>verification_expression</h3><pre>min(10+8+6, 10+5+12, 15+7+6)</pre></section><section><h2>AUDIT-007</h2><h3>prompt</h3><pre>Un sac contient 3 billes bleues et 2 billes rouges. On tire successivement deux billes sans remise.
+
+Quelle est la probabilité d’obtenir une bille de chaque couleur, peu importe l’ordre des tirages ?
+
+A) $$
+\frac{2}{5}
+$$
+
+B) $$
+\frac{3}{10}
+$$
+
+C) $$
+\frac{6}{10}
+$$
+
+D) $$
+\frac{1}{5}
+$$</pre><h3>solution</h3><pre>Il y a deux scénarios possibles pour obtenir une bille de chaque couleur : (Bleue puis Rouge) ou (Rouge puis Bleue).
+
+Le nombre total de billes est $3 + 2 = 5$.
+
+Scénario 1 (Bleue puis Rouge) :
+Probabilité de tirer bleu en premier : $\frac{3}{5}$.
+Probabilité de tirer rouge ensuite (4 billes restantes) : $\frac{2}{4}$.
+$P(B \text{ puis } R) = \frac{3}{5} \times \frac{2}{4} = \frac{6}{20}$.
+
+Scénario 2 (Rouge puis Bleue) :
+Probabilité de tirer rouge en premier : $\frac{2}{5}$.
+Probabilité de tirer bleu ensuite (4 billes restantes) : $\frac{3}{4}$.
+$P(R \text{ puis } B) = \frac{2}{5} \times \frac{3}{4} = \frac{6}{20}$.
+
+La probabilité totale est la somme des deux probabilités exclusives :
+$P(\text{une de chaque}) = \frac{6}{20} + \frac{6}{20} = \frac{12}{20} = \frac{3}{5}$.
+
+En vérifiant les options, on voit que $\frac{3}{5} = \frac{6}{10}$.</pre><h3>answer</h3><pre>C) $$
+\frac{6}{10}
+$$</pre><h3>hint</h3><pre>Calcule séparément la probabilité du chemin « Bleu puis Rouge » et celle du chemin « Rouge puis Bleu », puis additionne les résultats.</pre><h3>teacherTip</h3><pre>Soulignez aux élèves que « n’importe quel ordre » signifie qu’ils doivent sommer deux cas distincts plutôt que d’en choisir un seul.</pre><h3>format</h3><pre>Multiple Choice</pre><h3>topic</h3><pre>Probability</pre><h3>subtopic</h3><pre>Dependent events</pre><h3>prepLevel</h3><pre>Sec III</pre><h3>difficulty</h3><pre>Medium</pre><h3>verification_expression</h3><pre>(3/5)*(2/4)+(2/5)*(3/4)</pre></section><section><h2>AUDIT-008</h2></section><section><h2>AUDIT-009</h2></section><section><h2>AUDIT-010</h2><h3>prompt</h3><pre>Un sac contient 3 billes rouges et 2 billes bleues. On tire deux billes sans remise. Quelle est la probabilité d&#x27;obtenir une bille rouge et une bille bleue, dans n&#x27;importe quel ordre ?
+
+A) $\frac{3}{5}$
+
+B) $\frac{6}{10}$
+
+C) $\frac{1}{2}$
+
+D) $\frac{3}{10}$</pre><h3>solution</h3><pre>Il y a deux scénarios possibles : tirer une bille rouge puis une bille bleue, ou tirer une bille bleue puis une bille rouge.
+
+1. Probabilité de tirer une bille rouge puis une bille bleue :
+
+$$
+\frac{3}{5} \times \frac{2}{4} = \frac{6}{20}
+$$
+
+2. Probabilité de tirer une bille bleue puis une bille rouge :
+
+$$
+\frac{2}{5} \times \frac{3}{4} = \frac{6}{20}
+$$
+
+En additionnant les deux probabilités, on obtient :
+
+$$
+\frac{6}{20} + \frac{6}{20} = \frac{12}{20} = \frac{3}{5}
+$$
+
+La probabilité d&#x27;obtenir une bille rouge et une bille bleue, dans n&#x27;importe quel ordre, est donc $\frac{3}{5}$.</pre><h3>answer</h3><pre>A) $\frac{3}{5}$</pre><h3>hint</h3><pre>Calculez les probabilités des deux scénarios possibles et additionnez-les.</pre><h3>teacherTip</h3><pre>Assurez-vous que les élèves comprennent l&#x27;importance de la remise dans les événements dépendants.</pre><h3>format</h3><pre>Multiple Choice</pre><h3>topic</h3><pre>Probability</pre><h3>subtopic</h3><pre>Dependent events</pre><h3>prepLevel</h3><pre>Sec III</pre><h3>difficulty</h3><pre>Medium</pre><h3>verification_expression</h3><pre>(3/5 * 2/4) + (2/5 * 3/4)</pre></section><section><h2>AUDIT-011</h2></section><section><h2>AUDIT-012</h2><h3>prompt</h3><pre>Pour la fête de l&#x27;école, une classe prépare du jus d&#x27;orange. Le mélange initial a un volume total de 6 litres.
+
+Si le jus d&#x27;orange pur représente les $$
+\frac{2}{3}
+$$ du mélange total, quel est le volume exact de jus d&#x27;orange pur utilisé ? Donne ta réponse en litres sous forme de nombre entier ou fractionnel.</pre><h3>solution</h3><pre>Le volume total du mélange est de $6$ litres. On sait que la portion de jus d&#x27;orange pur correspond aux $\frac{2}{3}$ de ce volume.
+
+Pour trouver le volume de jus d&#x27;orange pur, on multiplie le volume total par la fraction donnée :
+
+$$
+6 \times \frac{2}{3} = \frac{6 \times 2}{3} = \frac{12}{3}
+$$
+
+On simplifie ensuite la fraction $\frac{12}{3}$ en effectuant la division de $12$ par $3$ :
+
+$$
+\frac{12}{3} = 4
+$$
+
+Le volume de jus d&#x27;orange pur est donc de $4$ litres.</pre><h3>answer</h3><pre>$4$
+litres</pre><h3>hint</h3><pre>Multiplie le volume total du mélange (6 litres) par la fraction représentant le jus d&#x27;orange pur ($\frac{2}{3}$). Simplifie ensuite le résultat.</pre><h3>teacherTip</h3><pre>Rappelez aux élèves qu&#x27;ils peuvent diviser le numérateur par le dénominateur pour simplifier une fraction lorsque le numérateur est un multiple exact du dénominateur.</pre><h3>format</h3><pre>Word Problem</pre><h3>topic</h3><pre>Arithmetic</pre><h3>subtopic</h3><pre>Fractions and proportional reasoning</pre><h3>prepLevel</h3><pre>Sec I</pre><h3>difficulty</h3><pre>Easy</pre><h3>verification_expression</h3><pre>6*2/3</pre></section><section><h2>AUDIT-013</h2><h3>prompt</h3><pre>Sophie prépare une limonade pour une fête. La recette originale demande $\frac{2}{3}$ de tasse de sucre pour obtenir un verre de $2$ litres de boisson. Sophie veut préparer exactement $6$ litres de limonade en respectant le même goût. Quelle quantité de sucre, en tasses, doit-elle utiliser ?</pre><h3>solution</h3><pre>D&#x27;abord, déterminons le facteur de proportionnalité entre la quantité désirée et la quantité originale.
+
+$$ \frac{6 \text{ L}}{2 \text{ L}} = 3 $$
+
+Sophie doit donc tripler la recette.
+
+Ensuite, multiplions la quantité de sucre requise pour la recette originale par ce facteur :
+
+$$ \frac{2}{3} \text{ tasse} \times 3 = \frac{2 \times 3}{3} \text{ tasses} = \frac{6}{3} \text{ tasses} $$
+
+Simplifions la fraction :
+
+$$ \frac{6}{3} = 2 $$
+
+La réponse est donc $2$ tasses.</pre><h3>answer</h3><pre>$2$ tasses</pre><h3>hint</h3><pre>Calculez combien de fois $6$ litres contiennent $2$ litres, puis appliquez ce même multiplicateur à la fraction de sucre.</pre><h3>teacherTip</h3><pre>Rappeler aux élèves que multiplier par l&#x27;inverse d&#x27;un dénominateur permet souvent de simplifier le calcul mental rapidement.</pre><h3>format</h3><pre>Word Problem</pre><h3>topic</h3><pre>Arithmetic</pre><h3>subtopic</h3><pre>Fractions and proportional reasoning</pre><h3>prepLevel</h3><pre>Sec I</pre><h3>difficulty</h3><pre>Easy</pre></section><section><h2>AUDIT-014</h2><h3>prompt</h3><pre>A delivery courier in a small town must transport a package from the Post Office ($P$) to the Library ($L$). The road network is modeled as an undirected weighted graph where vertices represent locations and edge weights represent travel times in minutes. The explicit list of roads and their travel times is: $\{ (P, A, 12), (P, B, 9), (A, B, 5), (A, C, 8), (B, C, 7), (B, L, 15), (C, L, 10), (A, L, 20) \}$. No other direct roads exist between these locations.
+
+The courier has a strict deadline to arrive at the Library within 30 minutes of leaving the Post Office. Identify three distinct simple paths from $P$ to $L$, calculate the total travel time for each, determine which path is the shortest, and state whether this optimal path allows the courier to meet the 30-minute deadline.</pre><h3>solution</h3><pre>First, we identify three distinct simple paths from $P$ to $L$ using the given edge list.
+
+Path 1: $P \to B \to L$.
+The edges are $(P, B)$ with weight 9 and $(B, L)$ with weight 15.
+Total time: $9 + 15 = 24$ minutes.
+
+Path 2: $P \to A \to C \to L$.
+The edges are $(P, A)$ with weight 12, $(A, C)$ with weight 8, and $(C, L)$ with weight 10.
+Total time: $12 + 8 + 10 = 30$ minutes.
+
+Path 3: $P \to B \to C \to L$.
+The edges are $(P, B)$ with weight 9, $(B, C)$ with weight 7, and $(C, L)$ with weight 10.
+Total time: $9 + 7 + 10 = 26$ minutes.
+
+(Note: Other paths like $P \to A \to L$ take $12+20=32$ minutes, and $P \to A \to B \to L$ takes $12+5+15=32$ minutes, but the problem requires comparing at least three candidate routes).
+
+Comparing the calculated times:
+- Path 1 ($P \to B \to L$): 24 minutes
+- Path 2 ($P \to A \to C \to L$): 30 minutes
+- Path 3 ($P \to B \to C \to L$): 26 minutes
+
+The minimum value among these is 24 minutes. Therefore, the shortest route is $P \to B \to L$.
+
+Finally, we check the deadline constraint. The optimal time is 24 minutes, and the deadline is 30 minutes. Since $24 \le 30$, the courier meets the deadline.</pre><h3>answer</h3><pre>The shortest route is $P \to B \to L$ with a total time of 24 minutes. Yes, this route meets the 30-minute deadline.</pre><h3>hint</h3><pre>List all possible sequences of stops from $P$ to $L$ that do not repeat vertices, sum the weights of the edges connecting them, and compare the totals to find the minimum.</pre><h3>teacherTip</h3><pre>Ensure students list the edges explicitly before summing to avoid missing indirect connections or inventing non-existent shortcuts.</pre><h3>format</h3><pre>Situational (SIT)</pre><h3>topic</h3><pre>Discrete Mathematics</pre><h3>subtopic</h3><pre>Weighted graphs</pre><h3>prepLevel</h3><pre>Sec V (CST)</pre><h3>difficulty</h3><pre>Hard</pre></section><section><h2>AUDIT-015</h2><h3>prompt</h3><pre>Dans un sac, il y a $5$ boules blanches et $3$ boules noires.
+
+Deux boules sont tirées l&#x27;une après l&#x27;autre **sans remise** (on ne remet pas la première boule dans le sac avant de tirer la deuxième).
+
+Quelle est la probabilité d&#x27;obtenir une boule blanche ET une boule noire, dans n&#x27;importe quel ordre ?
+
+Choisis parmi les réponses suivantes :
+A) \(\frac{1}{2}\)
+B) \(\frac{15}{44}\)
+C) \(\frac{25}{64}\)
+D) \(\frac{1}{4}\)</pre><h3>solution</h3><pre>Soit $E$ l&#x27;événement « obtenir une boule blanche et une boule noire ». Il existe deux cas possibles pour cet événement :
+1. Tirer une blanche puis une noire ($W_{première} \cap B_{deuxième}$).
+2. Tirer une noire puis une blanche ($N_{première} \cap W_{deuxième}$).
+
+Le nombre total de boules est $5 + 3 = 8$.
+Pour le premier cas (Blanc, Noire) :
+- La probabilité de tirer une blanche en premier est \(\frac{5}{8}\).
+- Puisqu&#x27;il n&#x27;y a pas remise, il reste $7$ boules au total. Le nombre de boules noires restantes est toujours $3$.
+- La probabilité de tirer ensuite une noire est \(\frac{3}{7}\).
+- Donc, $P(W \text{ puis } N) = \frac{5}{8} \times \frac{3}{7} = \frac{15}{56}$.
+
+Pour le second cas (Noir, Blanc) :
+- La probabilité de tirer une noire en premier est \(\frac{3}{8}\).
+- Puisqu&#x27;il n&#x27;y a pas remise, il reste $7$ boules. Le nombre de boules blanches restantes est toujours $5$.
+- La probabilité de tirer ensuite une blanche est \(\frac{5}{7}\).
+- Donc, $P(N \text{ puis } W) = \frac{3}{8} \times \frac{5}{7} = \frac{15}{56}$.
+
+Comme ces deux événements sont mutuellement exclusifs, on additionne leurs probabilités :
+$$P(E) = \frac{15}{56} + \frac{15}{56} = \frac{30}{56}$$
+
+On simplifie la fraction en divisant le numérateur et le dénominateur par leur plus grand commun diviseur, qui est $2$ :
+$$\frac{30}{56} = \frac{15}{28}$$</pre><h3>answer</h3><pre>B)
+
+$$
+\frac{15}{28}
+$$</pre><h3>hint</h3><pre>Calcule la probabilité du chemin &quot;Blanc puis Noir&quot;, puis celle du chemin &quot;Noir puis Blanc&quot;. Sommes ces deux résultats.</pre><h3>teacherTip</h3><pre>Assurez-vous que les élèves divisent correctement par 2 lors de la somme des deux chemins indépendants pour obtenir le résultat final.</pre><h3>format</h3><pre>Multiple Choice</pre><h3>topic</h3><pre>Probability</pre><h3>subtopic</h3><pre>Dependent events</pre><h3>prepLevel</h3><pre>Sec III</pre><h3>difficulty</h3><pre>Medium</pre><h3>verification_expression</h3><pre>5/8*3/7+3/8*5/7</pre></section><section><h2>AUDIT-016</h2><h3>prompt</h3><pre>Solve the following first-degree equation for $x$: $$2(3x - 4) = 5x + 10 - (x + 6)$$.</pre><h3>solution</h3><pre>First, distribute the terms on both sides to remove the parentheses:
+$$6x - 8 = 5x + 10 - x - 6$$
+
+Next, combine like terms on the right side of the equation:
+$$6x - 8 = (5x - x) + (10 - 6)$$
+$$6x - 8 = 4x + 4$$
+
+Subtract $4x$ from both sides to group the variable terms on the left:
+$$6x - 4x - 8 = 4$$
+$$2x - 8 = 4$$
+
+Add $8$ to both sides to isolate the term with $x$:
+$$2x = 4 + 8$$
+$$2x = 12$$
+
+Divide both sides by $2$ to solve for $x$:
+$$x = \frac{12}{2}$$
+$$x = 6$$
+
+Verification: Substitute $x = 6$ back into the original equation.
+Left Side: $2(3(6) - 4) = 2(18 - 4) = 2(14) = 28$
+Right Side: $5(6) + 10 - (6 + 6) = 30 + 10 - 12 = 40 - 12 = 28$
+Since $28 = 28$, the solution is correct.</pre><h3>answer</h3><pre>$x = 6$</pre><h3>hint</h3><pre>Start by expanding the terms inside the parentheses on both sides, being careful to distribute the negative sign correctly on the right side.</pre><h3>teacherTip</h3><pre>Remind students that a minus sign before a parenthesis acts as a multiplier of $-1$, requiring them to change the sign of every term inside.</pre><h3>format</h3><pre>Short Answer</pre><h3>topic</h3><pre>Algebra</pre><h3>subtopic</h3><pre>First-degree equations</pre><h3>prepLevel</h3><pre>Sec II</pre><h3>difficulty</h3><pre>Medium</pre></section><section><h2>AUDIT-017</h2><h3>prompt</h3><pre>Consider a small undirected network representing delivery routes between five locations: A, B, C, D, and E. The edges and their associated travel times in minutes are listed explicitly below:
+
+- Edge A-B: 10 min
+- Edge A-C: 25 min
+- Edge B-C: 12 min
+- Edge B-D: 8 min
+- Edge C-D: 15 min
+- Edge C-E: 9 min
+- Edge D-E: 20 min
+
+A courier must travel from location A to location E within a deadline of 35 minutes.
+
+1. List the total travel time for at least three distinct simple routes from A to E.
+2. Identify the route with the shortest total travel time.
+3. Determine if this shortest route allows the courier to meet the 35-minute deadline.</pre><h3>solution</h3><pre>First, identify valid simple paths (no repeated vertices) from A to E and calculate their total times.
+
+Route 1: A -&gt; B -&gt; D -&gt; E
+Time = 10 + 8 + 20 = 38 minutes.
+
+Route 2: A -&gt; B -&gt; C -&gt; E
+Time = 10 + 12 + 9 = 31 minutes.
+
+Route 3: A -&gt; C -&gt; E
+Time = 25 + 9 = 34 minutes.
+
+Route 4: A -&gt; C -&gt; D -&gt; E
+Time = 25 + 15 + 20 = 60 minutes.
+
+Comparing the calculated times:
+- Route 1: 38 min
+- Route 2: 31 min
+- Route 3: 34 min
+- Route 4: 60 min
+
+The minimum value is 31 minutes, corresponding to the route A -&gt; B -&gt; C -&gt; E.
+
+Check against the deadline: 31 minutes &lt; 35 minutes. The condition is met.</pre><h3>answer</h3><pre>1. Three candidate routes and their times: A-&gt;B-&gt;D-&gt;E (38 min), A-&gt;B-&gt;C-&gt;E (31 min), A-&gt;C-&gt;E (34 min).
+
+2. Shortest route: A -&gt; B -&gt; C -&gt; E with a total time of $$
+31
+$$ minutes.
+
+3. Yes, the shortest route meets the 35-minute deadline.</pre><h3>hint</h3><pre>Enumerate all possible simple paths from A to E by combining the adjacent nodes step-by-step, then sum the edge weights for each path.</pre><h3>teacherTip</h3><pre>Remind students to only consider simple paths (no revisiting nodes) and to verify arithmetic when summing multiple edge weights.</pre><h3>format</h3><pre>Situational (SIT)</pre><h3>topic</h3><pre>Discrete Mathematics</pre><h3>subtopic</h3><pre>Weighted graphs</pre><h3>prepLevel</h3><pre>Sec V (CST)</pre><h3>difficulty</h3><pre>Hard</pre><h3>verification_expression</h3><pre>min(10+8+20, 10+12+9, 25+9, 25+15+20)</pre></section><section><h2>AUDIT-018</h2></section><section><h2>AUDIT-019</h2></section><section><h2>AUDIT-020</h2><h3>prompt</h3><pre>Un pâtissier utilise $\frac{5}{6}$ d&#x27;un sac de 3 kilogrammes de farine pour préparer des gâteaux. Quelle quantité de farine reste-t-il dans le sac ? Donne la réponse sous forme de fraction exacte avec son unité.</pre><h3>solution</h3><pre>Le pâtissier utilise $\frac{5}{6}$ du sac de farine. Il reste donc $1 - \frac{5}{6} = \frac{1}{6}$ du sac. Comme le sac contient 3 kilogrammes, la quantité restante est :
+
+$$
+\frac{1}{6} \times 3 = \frac{3}{6} = \frac{1}{2}
+$$
+
+Il reste donc $\frac{1}{2}$ kilogramme de farine.</pre><h3>answer</h3><pre>$$
+\frac{1}{2}
+$$
+
+kilogramme</pre><h3>hint</h3><pre>Calcule d&#x27;abord la fraction du sac qui reste, puis multiplie par la quantité totale de farine.</pre><h3>teacherTip</h3><pre>Assurez-vous que les élèves comprennent comment convertir une fraction d&#x27;un tout en une quantité mesurable.</pre><h3>format</h3><pre>Word Problem</pre><h3>topic</h3><pre>Arithmetic</pre><h3>subtopic</h3><pre>Fractions and proportional reasoning</pre><h3>prepLevel</h3><pre>Sec I</pre><h3>difficulty</h3><pre>Easy</pre><h3>verification_expression</h3><pre>1/6*3</pre></section><section><h2>AUDIT-021</h2></section><section><h2>AUDIT-022</h2><h3>prompt</h3><pre>Solve for $x$ in the equation: $3(2x - 5) + 4 = 11 - 2(x + 3)$. Express your final answer as an integer.</pre><h3>solution</h3><pre>Step 1: Distribute the terms outside the parentheses.
+$$6x - 15 + 4 = 11 - (2x + 6)$$
+
+Step 2: Simplify the left side and distribute the negative sign on the right side.
+$$6x - 11 = 11 - 2x - 6$$
+
+Step 3: Combine like terms on both sides ($11-6=5$).
+$$6x - 11 = 5 - 2x$$
+
+Step 4: Add $2x$ to both sides to group variable terms on the left.
+$$8x - 11 = 5$$
+
+Step 5: Add $11$ to both sides to isolate the term with $x$.
+$$8x = 16$$
+
+Step 6: Divide by 8.
+$$x = 2$$</pre><h3>answer</h3><pre>x = 2</pre><h3>hint</h3><pre>Start by distributing the constants $3$ and $-2$ across the terms inside their respective parentheses.</pre><h3>teacherTip</h3><pre>Remind students to carefully distribute negative signs when removing parentheses on the right-hand side.</pre><h3>format</h3><pre>Short Answer</pre><h3>topic</h3><pre>Algebra</pre><h3>subtopic</h3><pre>First-degree equations</pre><h3>prepLevel</h3><pre>Sec II</pre><h3>difficulty</h3><pre>Medium</pre></section><section><h2>AUDIT-023</h2><h3>prompt</h3><pre>Une recette demande de utiliser \frac{3}{4} de tasse de sucre pour faire un gâteau. Si l&#x27;on veut préparer la moitié (\frac{1}{2}) de cette même recette, quelle quantité de sucre faut-il? Exprimez ta réponse en fraction simplifiée et indique l&#x27;unité.</pre><h3>solution</h3><pre>Pour trouver la quantité de sucre nécessaire pour la moitié de la recette, il faut multiplier la quantité originale par \frac{1}{2}. La quantité originale est de \frac{3}{4} de tasse. On calcule donc le produit suivant : 
+$$ \frac{3}{4} \times \frac{1}{2} = \frac{3 \times 1}{4 \times 2} = \frac{3}{8} $$
+Le dénominateur résultant est 8 et le numérateur est 3. Puisque 3 et 8 n&#x27;ont pas de facteur commun autre que 1, la fraction est déjà sous sa forme la plus simple. L&#x27;unité reste la &#x27;tasse&#x27;.</pre><h3>answer</h3><pre>\frac{3}{8} de tasse</pre><h3>hint</h3><pre>Pour obtenir une fraction de quelque chose, multiplie toujours la quantité donnée par la fraction indiquée dans le problème.</pre><h3>teacherTip</h3><pre>Insistez sur l&#x27;importance de vérifier si la fraction finale peut être simplifiée avant de donner la réponse finale.</pre><h3>format</h3><pre>Word Problem</pre><h3>topic</h3><pre>Arithmetic</pre><h3>subtopic</h3><pre>Fractions and proportional reasoning</pre><h3>prepLevel</h3><pre>Sec I</pre><h3>difficulty</h3><pre>Easy</pre></section><section><h2>AUDIT-024</h2><h3>prompt</h3><pre>Une recette demande de utiliser \frac{3}{4} de tasse de sucre pour faire un gâteau. Une famille a déjà mis \frac{1}{2} de tasse de sucre dans le bol avant de réaliser la recette. Combien de supplémentaires de tasses de sucre faut-il ajouter à la mesure actuelle pour atteindre la quantité totale demandée ? Donne ta réponse en fraction simplifiée avec son unité.</pre><h3>solution</h3><pre>La quantité totale requise est \frac{3}{4} de tasse. La quantité déjà ajoutée est \frac{1}{2} de tasse.
+
+Pour trouver la quantité manquante, on soustrait le fractionnaire déjà versé du total nécessaire. On exprime \frac{1}{2} avec un dénominateur commun de 4 :
+
+$$
+\frac{1}{2} = \frac{2}{4}
+$$
+
+L&#x27;opération de soustraction est alors :
+
+$$
+\frac{3}{4} - \frac{2}{4} = \frac{1}{4}
+$$
+
+Il manque donc une fraction exacte de \frac{1}{4} de tasse.</pre><h3>answer</h3><pre>$$
+\frac{1}{4}
+$$
+
+tasse</pre><h3>hint</h3><pre>Transforme \frac{1}{2} en utilisant un dénominateur commun de 4 pour pouvoir effectuer la soustraction.</pre><h3>teacherTip</h3><pre>Pensez à demander aux élèves d&#x27;utiliser des visuels comme une barre de fractions pour représenter les quantités avant et après l&#x27;ajout.</pre><h3>format</h3><pre>Word Problem</pre><h3>topic</h3><pre>Arithmetic</pre><h3>subtopic</h3><pre>Fractions and proportional reasoning</pre><h3>prepLevel</h3><pre>Sec I</pre><h3>difficulty</h3><pre>Easy</pre><h3>verification_expression</h3><pre>3/4-1/2</pre></section>
